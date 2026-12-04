@@ -7,6 +7,10 @@
 
    KH.Popover          — the hover/focus popover for journal tiles
                          (one absolutely-positioned node per page).
+   Tip popover         — every [data-tip] node on the page (the lang
+                         [[text|tip]] markup and per-item "tip" text) shows
+                         its tip in a styled popover on hover, keyboard
+                         focus or tap — wired once, by delegation.
    KH.MilestoneToaster — diffs a computed milestone set between renders
                          and toasts only newly-completed ones; the first
                          compute seeds silently so nothing fires on load.
@@ -36,9 +40,9 @@
       }
       return this.node;
     }
-    show(anchor) {
+    show(anchor, html) {
       const pop = this.element();
-      pop.innerHTML = anchor.dataset.pop || "";
+      pop.innerHTML = html != null ? html : (anchor.dataset.pop || "");
       pop.classList.add("open");
       pop.setAttribute("aria-hidden", "false");
       const rect = anchor.getBoundingClientRect(), width = pop.offsetWidth, height = pop.offsetHeight, margin = 8;
@@ -60,6 +64,37 @@
       });
     }
   }
+
+  /* ---------- tip popover ([data-tip], delegated) ----------
+     One document-level listener set serves every tip on the page, including
+     rows re-rendered later. Hover/focus shows; leaving hides; a tap toggles
+     (touch screens have no hover) and a tap elsewhere closes. The tip text
+     is escaped here — data-tip holds plain text. A [data-tip-title] adds a
+     bold heading line. */
+  const tipPopover = new Popover();
+  let tipAnchor = null;
+  const tipHtml = node => (node.dataset.tipTitle ? `<b>${esc(node.dataset.tipTitle)}</b>` : "")
+    + esc(node.dataset.tip).split("\n").join("<br>");
+  let tipShownAt = 0;
+  const showTip = node => { tipAnchor = node; tipShownAt = Date.now(); tipPopover.show(node, tipHtml(node)); };
+  const hideTip = () => { tipAnchor = null; tipPopover.hide(); };
+  const tipNode = target => (target && target.closest) ? target.closest("[data-tip]") : null;
+  document.addEventListener("mouseover", event => { const node = tipNode(event.target); if (node && node !== tipAnchor) showTip(node); });
+  document.addEventListener("mouseout", event => {
+    const node = tipNode(event.target);
+    if (node && node === tipAnchor && !node.contains(event.relatedTarget)) hideTip();
+  });
+  document.addEventListener("focusin", event => { const node = tipNode(event.target); if (node) showTip(node); });
+  document.addEventListener("focusout", event => { if (tipNode(event.target) === tipAnchor) hideTip(); });
+  document.addEventListener("click", event => {
+    const node = tipNode(event.target);
+    if (!node) { if (tipAnchor) hideTip(); return; }
+    if (event.pointerType !== "touch" && event.pointerType !== "pen") return;
+    // A tap fires an emulated mouseover just before this click, which has
+    // already opened the tip — only a later tap on the same node closes it.
+    const open = node === tipAnchor && tipPopover.node && tipPopover.node.classList.contains("open");
+    if (open && Date.now() - tipShownAt > 400) hideTip(); else showTip(node);
+  });
 
   /* ---------- completion toasts ---------- */
   class MilestoneToaster {

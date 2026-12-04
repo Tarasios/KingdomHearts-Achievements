@@ -17,16 +17,100 @@ var TRACKER_GAME = {
   "id": "kh3",
   "storeKey": "kh3_progress_v1",
   "charKey": null,
+  "dashFold": true,
   "chars": [],
   "trophyAuto": {
     "Hidden Kings": "lucky",
-    "Know Thine Enemy": "adversaries",
+    "Know Thine Enemy": {
+      "section": "adversaries",
+      "itemNot": {
+        "x": true
+      }
+    },
     "No Stone Unturned": "treasures",
     "Synthesist": "synthrecipes",
-    "One for the Books": "records",
+    "One for the Books": {
+      "section": "records",
+      "itemNot": {
+        "x": true
+      }
+    },
+    "Tall Enough to Ride": {
+      "section": "records",
+      "itemHas": {
+        "g": "Attractions"
+      },
+      "need": 1
+    },
+    "Heartbound": {
+      "section": "records",
+      "itemHas": {
+        "g": "Links"
+      },
+      "need": 1
+    },
     "Flanmeister": "flan",
+    "Salvager": {
+      "section": "gummitreasures",
+      "need": 20
+    },
+    "Stargazer": {
+      "section": "gummimissions",
+      "nameEndsWith": " Gazer"
+    },
+    "Thermosphere": {
+      "section": "gummibattles",
+      "itemHas": {
+        "name": "Clash with the Schwarzgeist"
+      }
+    },
     "Cornucopia": "ingredients",
-    "Classically Trained": "classic"
+    "Full Course": {
+      "section": "recipecol",
+      "need": 1
+    },
+    "Master Chef": "recipecol",
+    "Muscle Memory": {
+      "section": "classic",
+      "need": 1
+    },
+    "Classically Trained": "classic",
+    "Blademaster": {
+      "section": "keyblades",
+      "check": "max",
+      "need": 1
+    },
+    "Ultima Weapon": {
+      "section": "keyblades",
+      "itemHas": {
+        "name": "Ultima Weapon"
+      }
+    },
+    "All-rounder": "ezmerits",
+    "Risk-taker": {
+      "section": "promerits",
+      "sum": "pts",
+      "need": 364125
+    },
+    "Start Analysis": {
+      "section": "databattles",
+      "itemHas": {
+        "g": "Limitcut Episode"
+      },
+      "need": 1
+    },
+    "Analysis Complete": {
+      "section": "databattles",
+      "itemHas": {
+        "g": "Limitcut Episode"
+      }
+    },
+    "Beyond the Curtain": {
+      "section": "databattles",
+      "itemHas": {
+        "name": "Yozora"
+      }
+    }
   },
   "tabs": [
     {
@@ -590,7 +674,8 @@ var TRACKER_GAME = {
               "name": "13",
               "g": "The Caribbean"
             }
-          ]
+          ],
+          "groupsClosed": true
         }
       ]
     },
@@ -1242,7 +1327,13 @@ var TRACKER_GAME = {
             },
             {
               "name": "Orichalcum+",
-              "g": "The Caribbean"
+              "g": "The Caribbean",
+              "gives": [
+                {
+                  "sec": "oriplus",
+                  "name": "Exile Island chest"
+                }
+              ]
             },
             {
               "name": "Beach Party",
@@ -1590,7 +1681,13 @@ var TRACKER_GAME = {
             },
             {
               "name": "Orichalcum+",
-              "g": "The Final World"
+              "g": "The Final World",
+              "gives": [
+                {
+                  "sec": "oriplus",
+                  "name": "The Final World chest"
+                }
+              ]
             },
             {
               "name": "Map: The Stairway to the Sky",
@@ -1628,7 +1725,11 @@ var TRACKER_GAME = {
               "name": "Hungry Crystal",
               "g": "Scala ad Caelum"
             }
-          ]
+          ],
+          "groupsClosed": true,
+          "journal": {
+            "perRow": 8
+          }
         }
       ]
     },
@@ -1700,7 +1801,7 @@ var TRACKER_GAME = {
               "g": "Heartless"
             },
             {
-              "name": "Marine Ramba",
+              "name": "Marine Rumba",
               "g": "Heartless"
             },
             {
@@ -1885,11 +1986,13 @@ var TRACKER_GAME = {
             },
             {
               "name": "Dark Inferno χ",
-              "g": "Heartless"
+              "g": "Heartless",
+              "x": true
             },
             {
               "name": "Darkside",
-              "g": "Heartless"
+              "g": "Heartless",
+              "x": true
             },
             {
               "name": "Dusk",
@@ -2107,19 +2210,23 @@ var TRACKER_GAME = {
             },
             {
               "name": "Oathkeeper / Sunray Blast",
-              "g": "Shotlocks"
+              "g": "Shotlocks",
+              "x": true
             },
             {
               "name": "Oathkeeper / Stellar Inception",
-              "g": "Shotlocks"
+              "g": "Shotlocks",
+              "x": true
             },
             {
               "name": "Oblivion / Bladefury Eclipse",
-              "g": "Shotlocks"
+              "g": "Shotlocks",
+              "x": true
             },
             {
               "name": "Oblivion / Stellar Inception",
-              "g": "Shotlocks"
+              "g": "Shotlocks",
+              "x": true
             },
             {
               "name": "Pirate Ship",
@@ -2290,211 +2397,263 @@ var TRACKER_GAME = {
           "items": [
             {
               "name": "Sora",
-              "g": "Main Characters"
+              "g": "Main Characters",
+              "st": "Scala ad Caelum"
             },
             {
               "name": "Donald Duck",
-              "g": "Main Characters"
+              "g": "Main Characters",
+              "st": "Scala ad Caelum"
             },
             {
               "name": "Goofy",
-              "g": "Main Characters"
+              "g": "Main Characters",
+              "st": "Scala ad Caelum"
             },
             {
               "name": "Jiminy Cricket",
-              "g": "Main Characters"
+              "g": "Main Characters",
+              "st": "Scala ad Caelum"
             },
             {
               "name": "King Mickey",
-              "g": "Main Characters"
+              "g": "Main Characters",
+              "st": "Scala ad Caelum"
             },
             {
               "name": "Riku",
-              "g": "Main Characters"
+              "g": "Main Characters",
+              "st": "Scala ad Caelum"
             },
             {
               "name": "Kairi",
-              "g": "Main Characters"
+              "g": "Main Characters",
+              "st": "Scala ad Caelum"
             },
             {
               "name": "Aqua",
-              "g": "Main Characters"
+              "g": "Main Characters",
+              "st": "Scala ad Caelum"
             },
             {
               "name": "Ventus",
-              "g": "Main Characters"
+              "g": "Main Characters",
+              "st": "Scala ad Caelum"
             },
             {
               "name": "Terra",
-              "g": "Main Characters"
+              "g": "Main Characters",
+              "st": "Scala ad Caelum"
             },
             {
               "name": "Axel / Lea",
-              "g": "Main Characters"
+              "g": "Main Characters",
+              "st": "Scala ad Caelum"
             },
             {
               "name": "Roxas",
-              "g": "Main Characters"
+              "g": "Main Characters",
+              "st": "Scala ad Caelum"
             },
             {
               "name": "Xion",
-              "g": "Main Characters"
+              "g": "Main Characters",
+              "st": "Scala ad Caelum"
             },
             {
               "name": "Naminé",
-              "g": "Main Characters"
+              "g": "Main Characters",
+              "st": "Scala ad Caelum"
             },
             {
               "name": "Riku Replica",
-              "g": "Main Characters"
+              "g": "Main Characters",
+              "st": "Scala ad Caelum"
             },
             {
               "name": "Master Xehanort",
-              "g": "Main Characters"
+              "g": "Main Characters",
+              "st": "Scala ad Caelum"
             },
             {
               "name": "Young Xehanort",
-              "g": "Main Characters"
+              "g": "Main Characters",
+              "st": "Scala ad Caelum"
             },
             {
               "name": "Terra-Xehanort",
-              "g": "Main Characters"
+              "g": "Main Characters",
+              "st": "Scala ad Caelum"
             },
             {
               "name": "Ansem",
-              "g": "Main Characters"
+              "g": "Main Characters",
+              "st": "Scala ad Caelum"
             },
             {
               "name": "Xemnas",
-              "g": "Main Characters"
+              "g": "Main Characters",
+              "st": "Scala ad Caelum"
             },
             {
               "name": "Vanitas",
-              "g": "Main Characters"
+              "g": "Main Characters",
+              "st": "Scala ad Caelum"
             },
             {
               "name": "Xigbar",
-              "g": "Main Characters"
+              "g": "Main Characters",
+              "st": "Scala ad Caelum"
             },
             {
               "name": "Vexen/Even",
-              "g": "Main Characters"
+              "g": "Main Characters",
+              "st": "Scala ad Caelum"
             },
             {
               "name": "Saïx",
-              "g": "Main Characters"
+              "g": "Main Characters",
+              "st": "Scala ad Caelum"
             },
             {
               "name": "Demyx",
-              "g": "Main Characters"
+              "g": "Main Characters",
+              "st": "Scala ad Caelum"
             },
             {
               "name": "Luxord",
-              "g": "Main Characters"
+              "g": "Main Characters",
+              "st": "Scala ad Caelum"
             },
             {
               "name": "Marluxia",
-              "g": "Main Characters"
+              "g": "Main Characters",
+              "st": "Scala ad Caelum"
             },
             {
               "name": "Larxene",
-              "g": "Main Characters"
+              "g": "Main Characters",
+              "st": "Scala ad Caelum"
             },
             {
               "name": "Dark Riku",
-              "g": "Main Characters"
+              "g": "Main Characters",
+              "st": "Scala ad Caelum"
             },
             {
               "name": "Anti-Aqua",
-              "g": "Main Characters"
+              "g": "Main Characters",
+              "st": "Scala ad Caelum"
             },
             {
               "name": "Ansem the Wise",
-              "g": "Main Characters"
+              "g": "Main Characters",
+              "st": "Scala ad Caelum"
             },
             {
               "name": "Ienzo",
-              "g": "Main Characters"
+              "g": "Main Characters",
+              "st": "Scala ad Caelum"
             },
             {
               "name": "Dilan",
-              "g": "Main Characters"
+              "g": "Main Characters",
+              "st": "Scala ad Caelum"
             },
             {
               "name": "Aeleus",
-              "g": "Main Characters"
+              "g": "Main Characters",
+              "st": "Scala ad Caelum"
             },
             {
               "name": "Lingering Will",
-              "g": "Main Characters"
+              "g": "Main Characters",
+              "st": "Scala ad Caelum"
             },
             {
               "name": "Master Eraqus",
-              "g": "Main Characters"
+              "g": "Main Characters",
+              "st": "Scala ad Caelum"
             },
             {
               "name": "The Boy in White",
-              "g": "Main Characters"
+              "g": "Main Characters",
+              "st": "Scala ad Caelum"
             },
             {
               "name": "The Boy in Black",
-              "g": "Main Characters"
+              "g": "Main Characters",
+              "st": "Scala ad Caelum"
             },
             {
               "name": "Chirithy",
-              "g": "Main Characters"
+              "g": "Main Characters",
+              "st": "Scala ad Caelum"
             },
             {
               "name": "? ? ?",
-              "g": "Main Characters"
+              "g": "Main Characters",
+              "st": "Scala ad Caelum"
             },
             {
               "name": "Yen Sid",
-              "g": "Everyone Else"
+              "g": "Everyone Else",
+              "st": "Scala ad Caelum"
             },
             {
               "name": "Chip",
-              "g": "Everyone Else"
+              "g": "Everyone Else",
+              "st": "Scala ad Caelum"
             },
             {
               "name": "Dale",
-              "g": "Everyone Else"
+              "g": "Everyone Else",
+              "st": "Scala ad Caelum"
             },
             {
               "name": "Maleficent",
-              "g": "Everyone Else"
+              "g": "Everyone Else",
+              "st": "Scala ad Caelum"
             },
             {
               "name": "Pete",
-              "g": "Everyone Else"
+              "g": "Everyone Else",
+              "st": "Scala ad Caelum"
             },
             {
               "name": "Queen Minnie",
-              "g": "Everyone Else"
+              "g": "Everyone Else",
+              "st": "Scala ad Caelum"
             },
             {
               "name": "Daisy Duck",
-              "g": "Everyone Else"
+              "g": "Everyone Else",
+              "st": "Scala ad Caelum"
             },
             {
               "name": "Pluto",
-              "g": "Everyone Else"
+              "g": "Everyone Else",
+              "st": "Scala ad Caelum"
             },
             {
               "name": "Moogles",
-              "g": "Everyone Else"
+              "g": "Everyone Else",
+              "st": "Scala ad Caelum"
             },
             {
               "name": "Wreck-It Ralph",
-              "g": "Everyone Else"
+              "g": "Everyone Else",
+              "st": "Scala ad Caelum"
             },
             {
               "name": "Simba",
-              "g": "Everyone Else"
+              "g": "Everyone Else",
+              "st": "Scala ad Caelum"
             },
             {
               "name": "Stitch",
-              "g": "Everyone Else"
+              "g": "Everyone Else",
+              "st": "Scala ad Caelum"
             },
             {
               "name": "Ariel",
@@ -2502,361 +2661,439 @@ var TRACKER_GAME = {
             },
             {
               "name": "Hercules",
-              "g": "Olympus"
+              "g": "Olympus",
+              "st": true
             },
             {
               "name": "Megara",
-              "g": "Olympus"
+              "g": "Olympus",
+              "st": true
             },
             {
               "name": "Philoctetes",
-              "g": "Olympus"
+              "g": "Olympus",
+              "st": true
             },
             {
               "name": "Pegasus",
-              "g": "Olympus"
+              "g": "Olympus",
+              "st": true
             },
             {
               "name": "Zeus",
-              "g": "Olympus"
+              "g": "Olympus",
+              "st": true
             },
             {
               "name": "Hermes",
-              "g": "Olympus"
+              "g": "Olympus",
+              "st": true
             },
             {
               "name": "Apollo",
-              "g": "Olympus"
+              "g": "Olympus",
+              "st": true
             },
             {
               "name": "Athena",
-              "g": "Olympus"
+              "g": "Olympus",
+              "st": true
             },
             {
               "name": "Hades",
-              "g": "Olympus"
+              "g": "Olympus",
+              "st": true
             },
             {
               "name": "Rock Titan",
-              "g": "Olympus"
+              "g": "Olympus",
+              "st": true
             },
             {
               "name": "Ice Titan",
-              "g": "Olympus"
+              "g": "Olympus",
+              "st": true
             },
             {
               "name": "Lava Titan",
-              "g": "Olympus"
+              "g": "Olympus",
+              "st": true
             },
             {
               "name": "Tornado Titan",
-              "g": "Olympus"
+              "g": "Olympus",
+              "st": true
             },
             {
               "name": "Hayner",
-              "g": "Twilight Town"
+              "g": "Twilight Town",
+              "st": true
             },
             {
               "name": "Pence",
-              "g": "Twilight Town"
+              "g": "Twilight Town",
+              "st": true
             },
             {
               "name": "Olette",
-              "g": "Twilight Town"
+              "g": "Twilight Town",
+              "st": true
             },
             {
               "name": "Scrooge McDuck",
-              "g": "Twilight Town"
+              "g": "Twilight Town",
+              "st": true
             },
             {
               "name": "Little Chef",
-              "g": "Twilight Town"
+              "g": "Twilight Town",
+              "st": true
             },
             {
               "name": "Huey",
-              "g": "Twilight Town"
+              "g": "Twilight Town",
+              "st": true
             },
             {
               "name": "Dewey",
-              "g": "Twilight Town"
+              "g": "Twilight Town",
+              "st": true
             },
             {
               "name": "Louie",
-              "g": "Twilight Town"
+              "g": "Twilight Town",
+              "st": true
             },
             {
               "name": "Merlin",
-              "g": "Twilight Town"
+              "g": "Twilight Town",
+              "st": true
             },
             {
               "name": "Sora",
-              "g": "Toy Box"
+              "g": "Toy Box",
+              "st": true
             },
             {
               "name": "Donald Duck",
-              "g": "Toy Box"
+              "g": "Toy Box",
+              "st": true
             },
             {
               "name": "Goofy",
-              "g": "Toy Box"
+              "g": "Toy Box",
+              "st": true
             },
             {
               "name": "Woody",
-              "g": "Toy Box"
+              "g": "Toy Box",
+              "st": true
             },
             {
               "name": "Buzz",
-              "g": "Toy Box"
+              "g": "Toy Box",
+              "st": true
             },
             {
               "name": "Rex",
-              "g": "Toy Box"
+              "g": "Toy Box",
+              "st": true
             },
             {
               "name": "Hamm",
-              "g": "Toy Box"
+              "g": "Toy Box",
+              "st": true
             },
             {
               "name": "Little Green Men",
-              "g": "Toy Box"
+              "g": "Toy Box",
+              "st": true
             },
             {
               "name": "Green Army Men",
-              "g": "Toy Box"
+              "g": "Toy Box",
+              "st": true
             },
             {
               "name": "Rapunzel",
-              "g": "Kingdom of Corona"
+              "g": "Kingdom of Corona",
+              "st": true
             },
             {
               "name": "Flynn Rider",
-              "g": "Kingdom of Corona"
+              "g": "Kingdom of Corona",
+              "st": true
             },
             {
               "name": "Pascal",
-              "g": "Kingdom of Corona"
+              "g": "Kingdom of Corona",
+              "st": true
             },
             {
               "name": "Maximus",
-              "g": "Kingdom of Corona"
+              "g": "Kingdom of Corona",
+              "st": true
             },
             {
               "name": "Mother Gothel",
-              "g": "Kingdom of Corona"
+              "g": "Kingdom of Corona",
+              "st": true
             },
             {
               "name": "Sora",
-              "g": "Monstropolis"
+              "g": "Monstropolis",
+              "st": true
             },
             {
               "name": "Donald Duck",
-              "g": "Monstropolis"
+              "g": "Monstropolis",
+              "st": true
             },
             {
               "name": "Goofy",
-              "g": "Monstropolis"
+              "g": "Monstropolis",
+              "st": true
             },
             {
               "name": "Sulley",
-              "g": "Monstropolis"
+              "g": "Monstropolis",
+              "st": true
             },
             {
               "name": "Mike",
-              "g": "Monstropolis"
+              "g": "Monstropolis",
+              "st": true
             },
             {
               "name": "Boo",
-              "g": "Monstropolis"
+              "g": "Monstropolis",
+              "st": true
             },
             {
               "name": "Randall",
-              "g": "Monstropolis"
+              "g": "Monstropolis",
+              "st": true
             },
             {
               "name": "CDA Agent",
-              "g": "Monstropolis"
+              "g": "Monstropolis",
+              "st": true
             },
             {
               "name": "Elsa",
-              "g": "Arendelle"
+              "g": "Arendelle",
+              "st": true
             },
             {
               "name": "Anna",
-              "g": "Arendelle"
+              "g": "Arendelle",
+              "st": true
             },
             {
               "name": "Olaf",
-              "g": "Arendelle"
+              "g": "Arendelle",
+              "st": true
             },
             {
               "name": "Kristoff",
-              "g": "Arendelle"
+              "g": "Arendelle",
+              "st": true
             },
             {
               "name": "Sven",
-              "g": "Arendelle"
+              "g": "Arendelle",
+              "st": true
             },
             {
               "name": "Marshmallow",
-              "g": "Arendelle"
+              "g": "Arendelle",
+              "st": true
             },
             {
               "name": "Hans",
-              "g": "Arendelle"
+              "g": "Arendelle",
+              "st": true
             },
             {
               "name": "Sora",
-              "g": "The Caribbean"
+              "g": "The Caribbean",
+              "st": true
             },
             {
               "name": "Donald Duck",
-              "g": "The Caribbean"
+              "g": "The Caribbean",
+              "st": true
             },
             {
               "name": "Goofy",
-              "g": "The Caribbean"
+              "g": "The Caribbean",
+              "st": true
             },
             {
               "name": "Jack Sparrow",
-              "g": "The Caribbean"
+              "g": "The Caribbean",
+              "st": true
             },
             {
               "name": "Will Turner",
-              "g": "The Caribbean"
+              "g": "The Caribbean",
+              "st": true
             },
             {
               "name": "Elizabeth Swann",
-              "g": "The Caribbean"
+              "g": "The Caribbean",
+              "st": true
             },
             {
               "name": "Hector Barbossa",
-              "g": "The Caribbean"
+              "g": "The Caribbean",
+              "st": true
             },
             {
               "name": "Tia Dalma",
-              "g": "The Caribbean"
+              "g": "The Caribbean",
+              "st": true
             },
             {
               "name": "Joshamee Gibbs",
-              "g": "The Caribbean"
+              "g": "The Caribbean",
+              "st": true
             },
             {
               "name": "Cutler Beckett",
-              "g": "The Caribbean"
+              "g": "The Caribbean",
+              "st": true
             },
             {
               "name": "Davy Jones",
-              "g": "The Caribbean"
+              "g": "The Caribbean",
+              "st": true
             },
             {
               "name": "Sora",
-              "g": "San Fransokyo"
+              "g": "San Fransokyo",
+              "st": true
             },
             {
               "name": "Hiro Hamada",
-              "g": "San Fransokyo"
+              "g": "San Fransokyo",
+              "st": true
             },
             {
               "name": "Baymax",
-              "g": "San Fransokyo"
+              "g": "San Fransokyo",
+              "st": true
             },
             {
               "name": "Go Go Tamago",
-              "g": "San Fransokyo"
+              "g": "San Fransokyo",
+              "st": true
             },
             {
               "name": "Honey Lemon",
-              "g": "San Fransokyo"
+              "g": "San Fransokyo",
+              "st": true
             },
             {
               "name": "Wasabi",
-              "g": "San Fransokyo"
+              "g": "San Fransokyo",
+              "st": true
             },
             {
               "name": "Fred",
-              "g": "San Fransokyo"
+              "g": "San Fransokyo",
+              "st": true
             },
             {
               "name": "Dark Baymax",
-              "g": "San Fransokyo"
+              "g": "San Fransokyo",
+              "st": true
             },
             {
               "name": "Winnie the Pooh",
-              "g": "The Hundred Acre Wood"
+              "g": "The Hundred Acre Wood",
+              "st": true
             },
             {
               "name": "Piglet",
-              "g": "The Hundred Acre Wood"
+              "g": "The Hundred Acre Wood",
+              "st": true
             },
             {
               "name": "Rabbit",
-              "g": "The Hundred Acre Wood"
+              "g": "The Hundred Acre Wood",
+              "st": true
             },
             {
               "name": "Tigger",
-              "g": "The Hundred Acre Wood"
+              "g": "The Hundred Acre Wood",
+              "st": true
             },
             {
               "name": "Roo",
-              "g": "The Hundred Acre Wood"
+              "g": "The Hundred Acre Wood",
+              "st": true
             },
             {
               "name": "Lumpy",
-              "g": "The Hundred Acre Wood"
+              "g": "The Hundred Acre Wood",
+              "st": true
             },
             {
               "name": "Gopher",
-              "g": "The Hundred Acre Wood"
+              "g": "The Hundred Acre Wood",
+              "st": true
             },
             {
               "name": "Leon",
-              "g": "The Hundred Acre Wood"
+              "g": "Re Mind"
             },
             {
               "name": "Aerith",
-              "g": "The Hundred Acre Wood"
+              "g": "Re Mind"
             },
             {
               "name": "Yuffie",
-              "g": "The Hundred Acre Wood"
+              "g": "Re Mind"
             },
             {
               "name": "Cid",
-              "g": "The Hundred Acre Wood"
+              "g": "Re Mind"
             },
             {
               "name": "Fairy Godmother",
-              "g": "The Hundred Acre Wood"
+              "g": "Re Mind"
             },
             {
               "name": "Xehanort",
-              "g": "The Hundred Acre Wood"
+              "g": "Re Mind"
             },
             {
               "name": "? ? ?",
-              "g": "The Hundred Acre Wood"
+              "g": "Re Mind"
             },
             {
               "name": "? ? ?",
-              "g": "The Hundred Acre Wood"
+              "g": "Re Mind"
             },
             {
               "name": "? ? ?",
-              "g": "The Hundred Acre Wood"
+              "g": "Re Mind"
             },
             {
               "name": "? ? ?",
-              "g": "The Hundred Acre Wood"
+              "g": "Re Mind"
             },
             {
               "name": "? ? ?",
-              "g": "The Hundred Acre Wood"
+              "g": "Re Mind"
             },
             {
               "name": "Yozora",
-              "g": "The Hundred Acre Wood"
+              "g": "Re Mind"
             }
-          ]
+          ],
+          "groupsClosed": true
         },
         {
           "id": "glossary",
@@ -2871,61 +3108,80 @@ var TRACKER_GAME = {
           ],
           "items": [
             {
-              "name": "Keyblades"
+              "name": "Keyblades",
+              "st": "Olympus"
             },
             {
-              "name": "Keyblade Masters"
+              "name": "Keyblade Masters",
+              "st": "Olympus"
             },
             {
-              "name": "The Keyblade War"
+              "name": "The Keyblade War",
+              "st": "Olympus"
             },
             {
-              "name": "The χ-blade"
+              "name": "The χ-blade",
+              "st": "Scala ad Caelum"
             },
             {
-              "name": "Heartless"
+              "name": "Heartless",
+              "st": "Olympus"
             },
             {
-              "name": "Nobodies"
+              "name": "Nobodies",
+              "st": "Olympus"
             },
             {
-              "name": "Unversed"
+              "name": "Unversed",
+              "st": "Scala ad Caelum"
             },
             {
-              "name": "Dream Eaters"
+              "name": "Dream Eaters",
+              "st": "Olympus"
             },
             {
-              "name": "Organization XIII"
+              "name": "Organization XIII",
+              "st": "Olympus"
             },
             {
-              "name": "The Real Organization XIII"
+              "name": "The Real Organization XIII",
+              "st": "Scala ad Caelum"
             },
             {
-              "name": "The Three Realms"
+              "name": "The Three Realms",
+              "st": "Olympus"
             },
             {
-              "name": "Datascapes"
+              "name": "Datascapes",
+              "st": "Olympus"
             },
             {
-              "name": "Order"
+              "name": "Order",
+              "st": "Scala ad Caelum"
             },
             {
-              "name": "The Power of Waking"
+              "name": "The Power of Waking",
+              "st": "Olympus"
             },
             {
-              "name": "Lost Memories"
+              "name": "Lost Memories",
+              "st": "Olympus"
             },
             {
-              "name": "Ansem's Code"
+              "name": "Ansem's Code",
+              "st": "Olympus"
             },
             {
-              "name": "The Replica Program"
+              "name": "The Replica Program",
+              "st": "Scala ad Caelum"
             },
             {
-              "name": "The Black Box"
+              "name": "The Black Box",
+              "st": "Olympus"
             },
             {
-              "name": "The Old Words"
+              "name": "The Old Words",
+              "st": "Olympus"
             },
             {
               "name": "Coat that Wards Darkness"
@@ -2972,7 +3228,8 @@ var TRACKER_GAME = {
           ],
           "items": [
             {
-              "name": "Giantland"
+              "name": "Giantland",
+              "st": "Twilight Town"
             },
             {
               "name": "Mickey, The Mail Pilot"
@@ -3099,7 +3356,14 @@ var TRACKER_GAME = {
               "name": "AP Boost"
             },
             {
-              "name": "Ultima Weapon"
+              "name": "Ultima Weapon",
+              "gives": [
+                {
+                  "sec": "keyblades",
+                  "name": "Ultima Weapon",
+                  "check": "got"
+                }
+              ]
             },
             {
               "name": "Warhammer+"
@@ -3337,9 +3601,6 @@ var TRACKER_GAME = {
             },
             {
               "k": "source"
-            },
-            {
-              "k": "loc"
             }
           ],
           "items": [
@@ -3538,82 +3799,108 @@ var TRACKER_GAME = {
           ],
           "items": [
             {
-              "name": "Obtain 1 material type"
+              "name": "Obtain 1 material type",
+              "need": 1
             },
             {
-              "name": "Obtain 2 material types"
+              "name": "Obtain 2 material types",
+              "need": 2
             },
             {
-              "name": "Obtain 4 material types"
+              "name": "Obtain 4 material types",
+              "need": 4
             },
             {
-              "name": "Obtain 6 material types"
+              "name": "Obtain 6 material types",
+              "need": 6
             },
             {
-              "name": "Obtain 8 material types"
+              "name": "Obtain 8 material types",
+              "need": 8
             },
             {
-              "name": "Obtain 10 material types"
+              "name": "Obtain 10 material types",
+              "need": 10
             },
             {
-              "name": "Obtain 12 material types"
+              "name": "Obtain 12 material types",
+              "need": 12
             },
             {
-              "name": "Obtain 15 material types"
+              "name": "Obtain 15 material types",
+              "need": 15
             },
             {
-              "name": "Obtain 18 material types"
+              "name": "Obtain 18 material types",
+              "need": 18
             },
             {
-              "name": "Obtain 20 material types"
+              "name": "Obtain 20 material types",
+              "need": 20
             },
             {
-              "name": "Obtain 22 material types"
+              "name": "Obtain 22 material types",
+              "need": 22
             },
             {
-              "name": "Obtain 25 material types"
+              "name": "Obtain 25 material types",
+              "need": 25
             },
             {
-              "name": "Obtain 28 material types"
+              "name": "Obtain 28 material types",
+              "need": 28
             },
             {
-              "name": "Obtain 30 material types"
+              "name": "Obtain 30 material types",
+              "need": 30
             },
             {
-              "name": "Obtain 32 material types"
+              "name": "Obtain 32 material types",
+              "need": 32
             },
             {
-              "name": "Obtain 35 material types"
+              "name": "Obtain 35 material types",
+              "need": 35
             },
             {
-              "name": "Obtain 38 material types"
+              "name": "Obtain 38 material types",
+              "need": 38
             },
             {
-              "name": "Obtain 40 material types"
+              "name": "Obtain 40 material types",
+              "need": 40
             },
             {
-              "name": "Obtain 42 material types"
+              "name": "Obtain 42 material types",
+              "need": 42
             },
             {
-              "name": "Obtain 45 material types"
+              "name": "Obtain 45 material types",
+              "need": 45
             },
             {
-              "name": "Obtain 48 material types"
+              "name": "Obtain 48 material types",
+              "need": 48
             },
             {
-              "name": "Obtain 50 material types"
+              "name": "Obtain 50 material types",
+              "need": 50
             },
             {
-              "name": "Obtain 52 material types"
+              "name": "Obtain 52 material types",
+              "need": 52
             },
             {
-              "name": "Obtain 55 material types"
+              "name": "Obtain 55 material types",
+              "need": 55
             },
             {
-              "name": "Obtain 58 material types"
+              "name": "Obtain 58 material types",
+              "need": 58
             },
             {
-              "name": "Obtain all material types"
+              "name": "Obtain all material types",
+              "need": "all"
             },
             {
               "name": "Obtain a total of 50 materials"
@@ -3631,55 +3918,72 @@ var TRACKER_GAME = {
               "name": "Obtain a total of 1000 materials"
             },
             {
-              "name": "Obtain all  materials"
+              "name": "Obtain all  materials",
+              "need": "* Shard"
             },
             {
-              "name": "Obtain all  materials"
+              "name": "Obtain all  materials",
+              "need": "* Stone"
             },
             {
-              "name": "Obtain all  materials"
+              "name": "Obtain all  materials",
+              "need": "* Gem"
             },
             {
-              "name": "Obtain all  materials"
+              "name": "Obtain all  materials",
+              "need": "* Crystal"
             },
             {
-              "name": "Obtain all Blazing materials"
+              "name": "Obtain all Blazing materials",
+              "need": "Blazing *"
             },
             {
-              "name": "Obtain all Frost materials"
+              "name": "Obtain all Frost materials",
+              "need": "Frost *"
             },
             {
-              "name": "Obtain all Lightning materials"
+              "name": "Obtain all Lightning materials",
+              "need": "Lightning *"
             },
             {
-              "name": "Obtain all Lucid materials"
+              "name": "Obtain all Lucid materials",
+              "need": "Lucid *"
             },
             {
-              "name": "Obtain all Soothing materials"
+              "name": "Obtain all Soothing materials",
+              "need": "Soothing *"
             },
             {
-              "name": "Obtain all Pulsing materials"
+              "name": "Obtain all Pulsing materials",
+              "need": "Pulsing *"
             },
             {
-              "name": "Obtain all Writhing materials"
+              "name": "Obtain all Writhing materials",
+              "need": "Writhing *"
             },
             {
-              "name": "Obtain all Betwixt materials"
+              "name": "Obtain all Betwixt materials",
+              "need": "Betwixt *"
             },
             {
-              "name": "Obtain all Twilight materials"
+              "name": "Obtain all Twilight materials",
+              "need": "Twilight *"
             },
             {
-              "name": "Obtain all Sinister materials"
+              "name": "Obtain all Sinister materials",
+              "need": "Sinister *"
             },
             {
-              "name": "Obtain all Mythril materials"
+              "name": "Obtain all Mythril materials",
+              "need": "Mythril *"
             },
             {
-              "name": "Obtain all Wellspring materials"
+              "name": "Obtain all Wellspring materials",
+              "need": "Wellspring *"
             },
             {
-              "name": "Obtain all Hungry materials"
+              "name": "Obtain all Hungry materials",
+              "need": "Hungry *"
             },
             {
               "name": "Obtain 30 Blazing Shards"
@@ -3783,13 +4087,58 @@ var TRACKER_GAME = {
             {
               "name": "Obtain all rank S Materials"
             }
-          ]
+          ],
+          "autoCount": {
+            "from": "synthmats",
+            "key": "need"
+          }
         }
       ]
     },
     {
-      "id": "cooking",
+      "id": "sidequests",
       "sections": [
+        {
+          "id": "flan",
+          "cols": [
+            {
+              "k": "name",
+              "name": true
+            },
+            {
+              "k": "world"
+            },
+            {
+              "k": "area"
+            },
+            {
+              "k": "reward"
+            }
+          ],
+          "items": [
+            {
+              "name": "Cherry"
+            },
+            {
+              "name": "Strawberry"
+            },
+            {
+              "name": "Orange"
+            },
+            {
+              "name": "Banana"
+            },
+            {
+              "name": "Grape"
+            },
+            {
+              "name": "Honeydew"
+            },
+            {
+              "name": "Watermelon"
+            }
+          ]
+        },
         {
           "id": "ingredients",
           "cols": [
@@ -4106,58 +4455,7 @@ var TRACKER_GAME = {
               "g": "Dessert"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "flan",
-      "sections": [
-        {
-          "id": "flan",
-          "cols": [
-            {
-              "k": "name",
-              "name": true
-            },
-            {
-              "k": "world"
-            },
-            {
-              "k": "area"
-            },
-            {
-              "k": "reward"
-            }
-          ],
-          "items": [
-            {
-              "name": "Cherry"
-            },
-            {
-              "name": "Strawberry"
-            },
-            {
-              "name": "Orange"
-            },
-            {
-              "name": "Banana"
-            },
-            {
-              "name": "Grape"
-            },
-            {
-              "name": "Honeydew"
-            },
-            {
-              "name": "Watermelon"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "photo",
-      "sections": [
+        },
         {
           "id": "photo",
           "cols": [
@@ -4235,6 +4533,504 @@ var TRACKER_GAME = {
             },
             {
               "name": "Petite Ribbon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "keyblades",
+      "sections": [
+        {
+          "id": "keyblades",
+          "cols": [
+            {
+              "k": "name",
+              "name": true
+            },
+            {
+              "k": "how"
+            },
+            {
+              "k": "form"
+            }
+          ],
+          "checks": [
+            {
+              "k": "got",
+              "th": "th-keyblades-got"
+            },
+            {
+              "k": "max",
+              "th": "th-keyblades-max"
+            }
+          ],
+          "items": [
+            {
+              "name": "Kingdom Key"
+            },
+            {
+              "name": "Hero's Origin"
+            },
+            {
+              "name": "Shooting Star"
+            },
+            {
+              "name": "Favorite Deputy"
+            },
+            {
+              "name": "Ever After"
+            },
+            {
+              "name": "Happy Gear"
+            },
+            {
+              "name": "Crystal Snow"
+            },
+            {
+              "name": "Wheel of Fate"
+            },
+            {
+              "name": "Nano Gear"
+            },
+            {
+              "name": "Hunny Spout"
+            },
+            {
+              "name": "Starlight"
+            },
+            {
+              "name": "Grand Chef"
+            },
+            {
+              "name": "Classic Tone"
+            },
+            {
+              "name": "Ultima Weapon"
+            },
+            {
+              "name": "Oathkeeper"
+            },
+            {
+              "name": "Oblivion"
+            }
+          ]
+        },
+        {
+          "id": "oriplus",
+          "cols": [
+            {
+              "k": "name",
+              "name": true
+            },
+            {
+              "k": "src"
+            },
+            {
+              "k": "how"
+            }
+          ],
+          "autoCount": {
+            "from": "lucky",
+            "key": "need"
+          },
+          "items": [
+            {
+              "name": "The Final World chest"
+            },
+            {
+              "name": "Exile Island chest"
+            },
+            {
+              "name": "80 Lucky Emblems",
+              "need": 80
+            },
+            {
+              "name": "Flantastic Seven"
+            },
+            {
+              "name": "Frozen Slider crystals"
+            },
+            {
+              "name": "Omega Machina"
+            },
+            {
+              "name": "Prize postcard"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "endgame",
+      "sections": [
+        {
+          "id": "battlegates",
+          "cols": [
+            {
+              "k": "name",
+              "name": true
+            },
+            {
+              "k": "area"
+            },
+            {
+              "k": "reward"
+            }
+          ],
+          "items": [
+            {
+              "name": "Battlegate 1",
+              "g": "Olympus"
+            },
+            {
+              "name": "Battlegate 2",
+              "g": "Olympus"
+            },
+            {
+              "name": "Battlegate 3",
+              "g": "Twilight Town"
+            },
+            {
+              "name": "Battlegate 4",
+              "g": "Toy Box"
+            },
+            {
+              "name": "Battlegate 5",
+              "g": "Toy Box"
+            },
+            {
+              "name": "Battlegate 6",
+              "g": "Kingdom of Corona"
+            },
+            {
+              "name": "Battlegate 7",
+              "g": "Kingdom of Corona"
+            },
+            {
+              "name": "Battlegate 8",
+              "g": "Monstropolis"
+            },
+            {
+              "name": "Battlegate 9",
+              "g": "Arendelle"
+            },
+            {
+              "name": "Battlegate 10",
+              "g": "The Caribbean"
+            },
+            {
+              "name": "Battlegate 11",
+              "g": "San Fransokyo"
+            },
+            {
+              "name": "Battlegate 12",
+              "g": "San Fransokyo"
+            },
+            {
+              "name": "Battlegate 13",
+              "g": "The Keyblade Graveyard"
+            },
+            {
+              "name": "Battlegate 14",
+              "g": "The Keyblade Graveyard"
+            },
+            {
+              "name": "Battlegate 0",
+              "g": "The Keyblade Graveyard"
+            }
+          ]
+        },
+        {
+          "id": "databattles",
+          "cols": [
+            {
+              "k": "name",
+              "name": true
+            }
+          ],
+          "items": [
+            {
+              "name": "Data Vanitas",
+              "g": "Limitcut Episode"
+            },
+            {
+              "name": "Data Dark Riku",
+              "g": "Limitcut Episode"
+            },
+            {
+              "name": "Data Xigbar",
+              "g": "Limitcut Episode"
+            },
+            {
+              "name": "Data Saïx",
+              "g": "Limitcut Episode"
+            },
+            {
+              "name": "Data Luxord",
+              "g": "Limitcut Episode"
+            },
+            {
+              "name": "Data Marluxia",
+              "g": "Limitcut Episode"
+            },
+            {
+              "name": "Data Larxene",
+              "g": "Limitcut Episode"
+            },
+            {
+              "name": "Data Terra-Xehanort",
+              "g": "Limitcut Episode"
+            },
+            {
+              "name": "Data Young Xehanort",
+              "g": "Limitcut Episode"
+            },
+            {
+              "name": "Data Ansem",
+              "g": "Limitcut Episode"
+            },
+            {
+              "name": "Data Xemnas",
+              "g": "Limitcut Episode"
+            },
+            {
+              "name": "Data Xion",
+              "g": "Limitcut Episode"
+            },
+            {
+              "name": "Data Master Xehanort",
+              "g": "Limitcut Episode"
+            },
+            {
+              "name": "Yozora",
+              "g": "Secret Episode"
+            }
+          ]
+        },
+        {
+          "id": "ezmerits",
+          "cols": [
+            {
+              "k": "name",
+              "name": true
+            },
+            {
+              "k": "how"
+            }
+          ],
+          "items": [
+            {
+              "name": "Aerial Challenge"
+            },
+            {
+              "name": "Rage Form Challenge"
+            },
+            {
+              "name": "Link Challenge"
+            },
+            {
+              "name": "Icebreaker Challenge"
+            },
+            {
+              "name": "Gigas Challenge"
+            },
+            {
+              "name": "Sky Walk Challenge"
+            },
+            {
+              "name": "Schwarzgeist Challenge"
+            },
+            {
+              "name": "Bowling Challenge"
+            },
+            {
+              "name": "Survival Challenge"
+            }
+          ]
+        },
+        {
+          "id": "promerits",
+          "groupsClosed": true,
+          "cols": [
+            {
+              "k": "name",
+              "name": true
+            },
+            {
+              "k": "pts"
+            }
+          ],
+          "items": [
+            {
+              "name": "Rock Titan",
+              "g": "Olympus",
+              "pts": 5000
+            },
+            {
+              "name": "Ice, Lava & Tornado Titans",
+              "g": "Olympus",
+              "pts": 10000
+            },
+            {
+              "name": "Demon Tide",
+              "g": "Twilight Town",
+              "pts": 5000
+            },
+            {
+              "name": "Angelic Amber",
+              "g": "Toy Box",
+              "pts": 5000
+            },
+            {
+              "name": "King of Toys",
+              "g": "Toy Box",
+              "pts": 10000
+            },
+            {
+              "name": "Chaos Carriage",
+              "g": "Kingdom of Corona",
+              "pts": 5000
+            },
+            {
+              "name": "Grim Guardianess",
+              "g": "Kingdom of Corona",
+              "pts": 10000
+            },
+            {
+              "name": "Lump of Horror",
+              "g": "Monstropolis",
+              "pts": 10000
+            },
+            {
+              "name": "Marshmallow",
+              "g": "Arendelle",
+              "pts": 5000
+            },
+            {
+              "name": "Sköll",
+              "g": "Arendelle",
+              "pts": 10000
+            },
+            {
+              "name": "Lightning Angler",
+              "g": "The Caribbean",
+              "pts": 5000
+            },
+            {
+              "name": "Davy Jones",
+              "g": "The Caribbean",
+              "pts": 10000
+            },
+            {
+              "name": "Darkubes",
+              "g": "San Fransokyo",
+              "pts": 5000
+            },
+            {
+              "name": "Dark Baymax",
+              "g": "San Fransokyo",
+              "pts": 10000
+            },
+            {
+              "name": "Demon Tide",
+              "g": "The Keyblade Graveyard",
+              "pts": 10000
+            },
+            {
+              "name": "Young Xehanort, Ansem & Xemnas",
+              "g": "The Keyblade Graveyard",
+              "pts": 10000
+            },
+            {
+              "name": "Dark Inferno",
+              "g": "The Keyblade Graveyard",
+              "pts": 20000
+            },
+            {
+              "name": "Armored Xehanort",
+              "g": "Scala ad Caelum",
+              "pts": 10000
+            },
+            {
+              "name": "Master Xehanort",
+              "g": "Scala ad Caelum",
+              "pts": 10000
+            },
+            {
+              "name": "Armored Xehanort",
+              "g": "Re Mind",
+              "pts": 10000
+            },
+            {
+              "name": "Data Vanitas",
+              "g": "Limitcut Episode",
+              "pts": 25000
+            },
+            {
+              "name": "Data Dark Riku",
+              "g": "Limitcut Episode",
+              "pts": 25000
+            },
+            {
+              "name": "Data Xigbar",
+              "g": "Limitcut Episode",
+              "pts": 25000
+            },
+            {
+              "name": "Data Saïx",
+              "g": "Limitcut Episode",
+              "pts": 25000
+            },
+            {
+              "name": "Data Luxord",
+              "g": "Limitcut Episode",
+              "pts": 25000
+            },
+            {
+              "name": "Data Marluxia",
+              "g": "Limitcut Episode",
+              "pts": 25000
+            },
+            {
+              "name": "Data Larxene",
+              "g": "Limitcut Episode",
+              "pts": 25000
+            },
+            {
+              "name": "Data Terra-Xehanort",
+              "g": "Limitcut Episode",
+              "pts": 25000
+            },
+            {
+              "name": "Data Young Xehanort",
+              "g": "Limitcut Episode",
+              "pts": 25000
+            },
+            {
+              "name": "Data Ansem",
+              "g": "Limitcut Episode",
+              "pts": 25000
+            },
+            {
+              "name": "Data Xemnas",
+              "g": "Limitcut Episode",
+              "pts": 25000
+            },
+            {
+              "name": "Data Xion",
+              "g": "Limitcut Episode",
+              "pts": 25000
+            },
+            {
+              "name": "Data Master Xehanort",
+              "g": "Limitcut Episode",
+              "pts": 25000
+            },
+            {
+              "name": "Yozora",
+              "g": "Secret Episode",
+              "pts": 30000
             }
           ]
         }
@@ -4796,7 +5592,7 @@ var TRACKER_GAME = {
               "name": "Imp Gazer"
             },
             {
-              "name": "Bismark Gazer"
+              "name": "Bismarck Gazer"
             },
             {
               "name": "Ultros Gazer"
@@ -4834,9 +5630,221 @@ var TRACKER_GAME = {
       {
         "id": "flan",
         "key": "world"
+      },
+      "battlegates"
+    ],
+    "story": true,
+    "storyGives": {
+      "Olympus": [
+        {
+          "sec": "trophies",
+          "name": "A New Journey"
+        },
+        {
+          "sec": "trophies",
+          "name": "Clash of the Gods"
+        }
+      ],
+      "Twilight Town": [
+        {
+          "sec": "trophies",
+          "name": "A Wish at Twilight"
+        }
+      ],
+      "Toy Box": [
+        {
+          "sec": "trophies",
+          "name": "Inseparable Friends"
+        }
+      ],
+      "Kingdom of Corona": [
+        {
+          "sec": "trophies",
+          "name": "Happily Ever After"
+        }
+      ],
+      "Monstropolis": [
+        {
+          "sec": "trophies",
+          "name": "The Power of Laughter"
+        }
+      ],
+      "Arendelle": [
+        {
+          "sec": "trophies",
+          "name": "An Act of True Love"
+        }
+      ],
+      "The Caribbean": [
+        {
+          "sec": "trophies",
+          "name": "Way of the Pirate"
+        }
+      ],
+      "San Fransokyo": [
+        {
+          "sec": "trophies",
+          "name": "Making a Difference"
+        }
+      ],
+      "The Hundred Acre Wood": [
+        {
+          "sec": "trophies",
+          "name": "Home Again"
+        }
+      ],
+      "The Keyblade Graveyard": [
+        {
+          "sec": "trophies",
+          "name": "The Hearts Joined to His"
+        },
+        {
+          "sec": "trophies",
+          "name": "No Matter What"
+        }
+      ],
+      "Scala ad Caelum": [
+        {
+          "sec": "trophies",
+          "name": "The Battle to End All"
+        },
+        {
+          "sec": "trophies",
+          "name": "Another Chapter Closed"
+        }
+      ]
+    }
+  },
+  "autoChecks": [
+    {
+      "from": "battlegates",
+      "to": "reports",
+      "map": {
+        "Battlegate 1": "Secret Report 1",
+        "Battlegate 2": "Secret Report 2",
+        "Battlegate 3": "Secret Report 3",
+        "Battlegate 4": "Secret Report 4",
+        "Battlegate 5": "Secret Report 5",
+        "Battlegate 6": "Secret Report 6",
+        "Battlegate 7": "Secret Report 7",
+        "Battlegate 8": "Secret Report 8",
+        "Battlegate 9": "Secret Report 9",
+        "Battlegate 10": "Secret Report 10",
+        "Battlegate 11": "Secret Report 11",
+        "Battlegate 12": "Secret Report 12",
+        "Battlegate 13": "Secret Report 13"
       }
-    ]
-  }
+    },
+    {
+      "from": "flan",
+      "to": "records",
+      "map": {
+        "Cherry": "Cherry Flan",
+        "Strawberry": "Strawberry Flan",
+        "Orange": "Orange Flan",
+        "Banana": "Banana Flan",
+        "Grape": "Grape Flan",
+        "Watermelon": "Watermelon Flan",
+        "Honeydew": "Honeydew Flan"
+      }
+    },
+    {
+      "from": "flan",
+      "to": "adversaries",
+      "map": {
+        "Cherry": "Cherry Flan",
+        "Strawberry": "Strawberry Flan",
+        "Orange": "Orange Flan",
+        "Banana": "Banana Flan",
+        "Grape": "Grape Flan",
+        "Watermelon": "Watermelon Flan",
+        "Honeydew": "Honeydew Flan"
+      }
+    },
+    {
+      "from": "gummimissions",
+      "to": "gummiblueprints",
+      "map": {
+        "Moogle Gazer": "Moogle",
+        "Bomb Gazer": "Bomb",
+        "Cactuar Gazer": "Cactuar",
+        "Imp Gazer": "Imp",
+        "Tonberry Gazer": "Tonberry",
+        "Endymion Gazer": "Endymion",
+        "Ultros Gazer": "Ultros",
+        "Bismarck Gazer": "Bismarck",
+        "Omega Gazer": "Omega",
+        "Pro Builder": "Vega",
+        "Elite Builder": "Sirius",
+        "Master Builder": "Shooting Star"
+      }
+    },
+    {
+      "from": "gummitreasures",
+      "to": "gummiblueprints",
+      "map": {
+        "Airship": "Airship",
+        "Home Sweet Home": "Home Sweet Home",
+        "Supercar": "Supercar",
+        "Hot Rod": "Hot Rod",
+        "Question Mark": "Question Mark",
+        "Wubber Ducky": "Wubber Ducky",
+        "Craft Airplane": "Craft Airplane",
+        "Gigas": "Gigas",
+        "Necho Cat": "Necho Cat",
+        "Kooma Panda": "Kooma Panda",
+        "Sweet Wheels": "Sweet Wheels",
+        "Red Nocturne": "Red Nocturne",
+        "Palanquin": "Palanquin",
+        "Ghostabocky": "Ghostabocky",
+        "Cardboard Warrior": "Cardboard Warrior",
+        "Locomotive": "Locomotive",
+        "Stationery Squadron": "Stationery Squadron",
+        "Galleon": "Galleon",
+        "Submarine": "Submarine",
+        "Rhino Beetle": "Rhino Beetle",
+        "Golden Highwind": "Golden Highwind",
+        "Plush Sora": "Plush Sora",
+        "Schwarzgeist": "Schwarzgeist",
+        "Pavilion": "Pavilion",
+        "Dino Soarer": "Dino Soarer"
+      }
+    },
+    {
+      "from": "gummibattles",
+      "to": "oriplus",
+      "map": {
+        "Clash with the Omega Machina": "Omega Machina"
+      }
+    },
+    {
+      "from": "promerits",
+      "to": "databattles",
+      "map": {
+        "Data Vanitas": "Data Vanitas",
+        "Data Dark Riku": "Data Dark Riku",
+        "Data Xigbar": "Data Xigbar",
+        "Data Saïx": "Data Saïx",
+        "Data Luxord": "Data Luxord",
+        "Data Marluxia": "Data Marluxia",
+        "Data Larxene": "Data Larxene",
+        "Data Terra-Xehanort": "Data Terra-Xehanort",
+        "Data Young Xehanort": "Data Young Xehanort",
+        "Data Ansem": "Data Ansem",
+        "Data Xemnas": "Data Xemnas",
+        "Data Xion": "Data Xion",
+        "Data Master Xehanort": "Data Master Xehanort",
+        "Yozora": "Yozora"
+      }
+    },
+    {
+      "from": "databattles",
+      "to": "charfiles",
+      "map": {
+        "Yozora": "Yozora"
+      }
+    }
+  ]
 };
 
 (window.KH_GAMES = window.KH_GAMES || {})[TRACKER_GAME.id] = TRACKER_GAME;

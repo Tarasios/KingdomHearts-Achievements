@@ -22,18 +22,16 @@
   "gt-th-srank": "S-Rank",
   "gt-th-ex": "EX S-Rank",
   "gt-auto-badge": "auto",
-  "gt-auto-tip": "Earned automatically from %1 (S-rank)",
+  "gt-auto-tip": "Ticked automatically from %1",
   "gt-section-for": "%1 — %2",
   "page-title": "Kingdom Hearts III Re Mind — Achievement Tracker",
   "kh-title": "Kingdom Hearts III Re Mind — Achievement Tracker",
-  "kh-subtitle": "Every trophy, Gummiphone entry, treasure, synthesis item, recipe, photo mission and gummi battle in one checklist, saved in your browser. Checklist data from xenodusk's completion guide.",
+  "kh-subtitle": "Every trophy and collectible for 100% — Gummiphone, treasures, synthesis, cooking, Keyblades, Battlegates, Re Mind and gummi ship — saved in your browser. Hover a dotted name for how to get it. Checklist data from xenodusk's completion guide, checked against PowerPyx and the KH Wiki.",
   "tabbtn-trophies": "Trophies",
   "tabbtn-lucky": "Lucky Emblems",
   "tabbtn-treasures": "Treasures",
   "tabbtn-gummiphone": "Gummiphone",
   "tabbtn-synthesis": "Synthesis",
-  "tabbtn-cooking": "Cooking",
-  "tabbtn-photo": "Photos",
   "tabbtn-gummi": "Gummi Ship",
   "sec-trophies": "Trophies / Achievements",
   "sec-lucky": "Lucky Emblems (Hidden Kings)",
@@ -82,7 +80,7 @@
   "th-synthrecipes-mats": "Materials",
   "th-synthrecipes-how": "How to unlock it",
   "th-synthmats-name": "Item",
-  "th-synthmats-source": "Source",
+  "th-synthmats-source": "Dropped by / found in",
   "th-synthmats-loc": "Location",
   "th-recipecol-name": "Cuisine",
   "th-recipecol-mats": "Ingredients",
@@ -91,13 +89,13 @@
   "th-flan-name": "Flan",
   "th-flan-world": "World",
   "th-flan-area": "Area",
-  "th-flan-reward": "Target score / Reward",
+  "th-flan-reward": "Score: reward",
   "th-collector-name": "Goal",
   "th-collector-reward": "Reward",
   "th-photo-num": "#",
   "th-photo-name": "Recipe Reward",
-  "th-photo-cond": "Unlock condition",
-  "th-photo-loc": "Location",
+  "th-photo-cond": "Available after",
+  "th-photo-loc": "Photo of",
   "th-gummibattles-name": "Battle",
   "th-gummibattles-area": "Area",
   "th-gummibattles-score": "Rank A Score",
@@ -119,12 +117,62 @@
   "theme-to-day": "Day",
   "theme-to-night": "Night",
   "theme-toggle-aria": "Toggle bright theme",
+  "gt-toast-trophy": "Trophy ready: %1",
+  "gt-toast-section": "%1 — 100% complete!",
+  "gt-toast-overall": "Everything is 100% complete! 🎉",
+  "tabbtn-worlds": "Worlds",
+  "gt-worlds-title": "Collectibles by World",
+  "gt-world-complete": "✓ 100%",
+  "note-trophies": "Tip: tick “Story complete” on a world in the Worlds tab and its story trophy (plus every story-only entry of that world) ticks itself. Hover a dotted name for how to get it.",
+  "note-treasures": "Folded by world: open the one you're exploring. The Journal view shows every chest as a tile (hover for where).",
+  "note-lucky": "Photograph each emblem. 80 earns an Orichalcum+, all 90 the Proof of Promises (Oathkeeper).",
+  "note-records": "A record counts once it shows its Mickey stamp: use the shotlock / attraction / link once on an enemy. A shotlock fired below its max lock count and at max count are separate records.",
+  "note-classic": "A game counts once you set a high score in it. All 23 also earn the Classic Tone Keyblade.",
+  "note-synthrecipes": "Recipes unlock from Collector's Goals (count of material types you've found) or Photo Missions.",
+  "note-synthmats": "Tick a material once you've picked it up. Your count here fills in Collector's Goals automatically.",
+  "note-collector": "The material-type goals tick themselves from your Synthesis Materials list.",
+  "note-flan": "Each mission appears after you finish its world's story. Playing it once counts (and ticks its Game Record and Adversary entry); 3-fruit scores in all 7 earn an Orichalcum+.",
+  "note-photo": "The Moogle at any shop asks for one photo at a time; bring it to unlock the recipe reward.",
+  "note-gummimissions": "Hover a “Gazer” mission for where its constellation is. Photographing it ticks its blueprint.",
+  "tabbtn-keyblades": "Keyblades",
+  "sec-keyblades": "Keyblades (Blademaster)",
+  "th-keyblades-got": "Got",
+  "th-keyblades-max": "Max",
+  "th-keyblades-name": "Keyblade",
+  "th-keyblades-how": "How to get it",
+  "th-keyblades-form": "Formchange",
+  "note-keyblades": "“Max” = fully upgraded (Lv 10) at a Moogle Shop. Pre-order and platform-exclusive Keyblades aren't listed.",
+  "sec-oriplus": "Orichalcum+ (Ultima Weapon)",
+  "th-oriplus-name": "Source",
+  "th-oriplus-src": "Where",
+  "th-oriplus-how": "How",
+  "note-oriplus": "There are exactly 7, and Ultima Weapon needs all 7.",
+  "tabbtn-endgame": "Endgame",
+  "sec-battlegates": "Battlegates",
+  "th-battlegates-name": "Battlegate",
+  "th-battlegates-area": "Area",
+  "th-battlegates-reward": "Reward",
+  "note-battlegates": "Open after you clear the game (Battlegate 0 from your first Keyblade Graveyard visit). Gates 1–13 each give a Secret Report, ticked for you on the Gummiphone tab. Hover a gate for its difficulty and enemies.",
+  "sec-databattles": "Limitcut & Secret Episode (Analysis Complete)",
+  "th-databattles-name": "Battle",
+  "note-databattles": "Clear the Re Mind story, then load your clear data and choose Limitcut Episode. Fight in any order: Xion and Master Xehanort unlock after the other 11, and all 13 open the Secret Episode (Yozora).",
+  "sec-ezmerits": "EZ Code Merits (All-rounder)",
+  "th-ezmerits-name": "Merit",
+  "th-ezmerits-how": "Challenge",
+  "note-ezmerits": "Premium Menu challenges (pause menu → touchpad). The codes don't have to be switched on, except for Survival. Hover a merit for the easy way.",
+  "sec-promerits": "PRO Code Merits (Risk-taker)",
+  "th-promerits-name": "Boss",
+  "th-promerits-pts": "Max points",
+  "note-promerits": "Tick a boss once you've beaten it with all 13 PRO Codes on (×50 points; fewer codes earn less). Rank A needs 364,125 of 530,000 — the Trophies tab adds up your ticks. Any EZ Battle Code switched on blocks merits.",
+  "tabbtn-sidequests": "Side Quests",
+  "gt-story-complete": "Story complete",
   "items": {
     "trophies": [
       {
         "rarity": "Bronze",
         "name": "A New Journey",
-        "desc": "Begin your brand new adventure."
+        "desc": "Begin your brand new adventure.",
+        "tip": "Story — comes right after the opening Dive to the Heart."
       },
       {
         "rarity": "Bronze",
@@ -169,7 +217,8 @@
       {
         "rarity": "Bronze",
         "name": "Home Again",
-        "desc": "Adventure through the Hundred Acre Wood and complete the story."
+        "desc": "Adventure through the Hundred Acre Wood and complete the story.",
+        "tip": "Optional world, reached through Merlin's storybook in Twilight Town. Go back each time the book updates and finish all 3 of its minigames."
       },
       {
         "rarity": "Bronze",
@@ -189,192 +238,230 @@
       {
         "rarity": "Gold",
         "name": "Another Chapter Closed",
-        "desc": "Finish the game and view the ending."
+        "desc": "Finish the game and view the ending.",
+        "tip": "Beat the final boss and watch the ending. Keep the post-ending save (crown icon) to come back for clean-up."
       },
       {
         "rarity": "Gold",
         "name": "Hidden Kings",
-        "desc": "Complete the Lucky Emblems section of the Gummiphone."
+        "desc": "Complete the Lucky Emblems section of the Gummiphone.",
+        "tip": "Photograph all 90 Lucky Emblems (Lucky Emblems tab). All 90 also gives the Proof of Promises, which a Moogle Shop trades for Oathkeeper."
       },
       {
         "rarity": "Bronze",
         "name": "Know Thine Enemy",
-        "desc": "Complete the Adversaries section of the Gummiphone."
+        "desc": "Complete the Adversaries section of the Gummiphone.",
+        "tip": "Defeat at least one of every adversary. The two Re Mind entries are not required."
       },
       {
         "rarity": "Silver",
         "name": "No Stone Unturned",
-        "desc": "Complete the Treasures section of the Gummiphone."
+        "desc": "Complete the Treasures section of the Gummiphone.",
+        "tip": "Open every chest on the Treasures tab."
       },
       {
         "rarity": "Silver",
         "name": "Synthesist",
-        "desc": "Complete the Synthesis section of the Gummiphone."
+        "desc": "Complete the Synthesis section of the Gummiphone.",
+        "tip": "Synthesize all 88 Moogle Shop items. 68 recipes come from Collector's Goals (material types found), 20 from Photo Missions."
       },
       {
         "rarity": "Bronze",
         "name": "One for the Books",
-        "desc": "Complete the Game Records section of the Gummiphone."
+        "desc": "Complete the Game Records section of the Gummiphone.",
+        "tip": "Get the Mickey stamp on every Game Record: use each shotlock, attraction and link once on an enemy, and play each Flan mission and minigame once. The Oathkeeper and Oblivion shotlocks are not needed."
       },
       {
         "rarity": "Bronze",
         "name": "Tall Enough to Ride",
-        "desc": "Use an attraction to defeat enemies for the first time."
+        "desc": "Use an attraction to defeat enemies for the first time.",
+        "tip": "Finish an enemy off with an attraction yourself. Kills by teammates do not count."
       },
       {
         "rarity": "Bronze",
         "name": "Heartbound",
-        "desc": "Use a link to defeat enemies for the first time."
+        "desc": "Use a link to defeat enemies for the first time.",
+        "tip": "Finish an enemy off with a Link. The first one, Meow Wow Balloon, arrives early in Twilight Town."
       },
       {
         "rarity": "Bronze",
         "name": "Grand Mage",
-        "desc": "Cast grand magic for the first time."
+        "desc": "Cast grand magic for the first time.",
+        "tip": "Cast the same spell several times in a row until the purple Grand Magic prompt appears, then use it to defeat an enemy."
       },
       {
         "rarity": "Bronze",
         "name": "Knight",
-        "desc": "Defeat 1,000 enemies."
+        "desc": "Defeat 1,000 enemies.",
+        "tip": "Comes naturally while you play."
       },
       {
         "rarity": "Bronze",
         "name": "Bishop",
-        "desc": "Defeat 3,000 enemies."
+        "desc": "Defeat 3,000 enemies.",
+        "tip": "Comes naturally while you play."
       },
       {
         "rarity": "Silver",
         "name": "Rook",
-        "desc": "Defeat 5,000 enemies."
+        "desc": "Defeat 5,000 enemies.",
+        "tip": "Comes naturally on the way to LV 99. Battlegates speed it up."
       },
       {
         "rarity": "Silver",
         "name": "Flanmeister",
-        "desc": "Complete all of the Flantastic Seven missions."
+        "desc": "Complete all of the Flantastic Seven missions.",
+        "tip": "Play all 7 Flan missions once, at any score. Each appears after you finish that world's story."
       },
       {
         "rarity": "Bronze",
         "name": "Salvager",
-        "desc": "Use the gummi ship to obtain 20 unique treasures."
+        "desc": "Use the gummi ship to obtain 20 unique treasures.",
+        "tip": "Get 20 of the 36 gummi treasures, mostly from A-ranks in gummi battles (Gummi Ship tab)."
       },
       {
         "rarity": "Bronze",
         "name": "Stargazer",
-        "desc": "Use the gummi ship to find and photograph all the constellations."
+        "desc": "Use the gummi ship to find and photograph all the constellations.",
+        "tip": "Photograph all 9 constellations from your gummi ship. The “Gazer” rows on the Gummi Ship tab say where each one is."
       },
       {
         "rarity": "Gold",
         "name": "Thermosphere",
-        "desc": "Destroy the Schwarzgeist, menace of the Ocean Between."
+        "desc": "Destroy the Schwarzgeist, menace of the Ocean Between.",
+        "tip": "The Schwarzgeist waits in the green tornado in Misty Stream. Entering needs 200 Speed: the Endymion ship (from photographing its constellation) has it. Bring a Repair Kit."
       },
       {
         "rarity": "Bronze",
         "name": "Centurion",
-        "desc": "Score at least 12,000,000 pts. in Verum Rex: Beat of Lead."
+        "desc": "Score at least 12,000,000 pts. in Verum Rex: Beat of Lead.",
+        "tip": "Verum Rex: Beat of Lead (Toy Box, Galaxy Toys 3F). Never break your multiplier chain, and dash to the purple Gigas early: it fires twice as fast."
       },
       {
         "rarity": "Bronze",
         "name": "Festive Dancer",
-        "desc": "Score at least 70,000 pts. in the Festival Dance."
+        "desc": "Score at least 70,000 pts. in the Festival Dance.",
+        "tip": "Festival Dance (Kingdom of Corona, Thoroughfare: talk to Rapunzel). Keep the chain going and hit the pink circles for extra time."
       },
       {
         "rarity": "Bronze",
         "name": "Shield Shredder",
-        "desc": "Score at least 600,000 pts. in Frozen Slider."
+        "desc": "Score at least 600,000 pts. in Frozen Slider.",
+        "tip": "Frozen Slider (Arendelle, Mountain Ridge). Never crash: a crash resets your multiplier."
       },
       {
         "rarity": "Bronze",
         "name": "Datascraper",
-        "desc": "Get an A rank on both Flash Tracer courses."
+        "desc": "Get an A rank on both Flash Tracer courses.",
+        "tip": "Flash Tracer, San Fransokyo. An A-rank needs about 60,000 pts on Course A and about 76,000 on Course B."
       },
       {
         "rarity": "Silver",
         "name": "Dreadnought",
-        "desc": "Fully power up the Leviathan."
+        "desc": "Fully power up the Leviathan.",
+        "tip": "Raise the Leviathan to Lv 9 with crabs from sunk ships and crab barrels in The Caribbean."
       },
       {
         "rarity": "Bronze",
         "name": "True Captain",
-        "desc": "Sink 200 enemy ships in The Caribbean."
+        "desc": "Sink 200 enemy ships in The Caribbean.",
+        "tip": "Sink 200 ships in The Caribbean. It comes along with Dreadnought."
       },
       {
         "rarity": "Bronze",
         "name": "Say Cheese!",
-        "desc": "Snap your first photo."
+        "desc": "Snap your first photo.",
+        "tip": "Press the photo button (touchpad / View) and take any picture."
       },
       {
         "rarity": "Bronze",
         "name": "Lasting Memories",
-        "desc": "Hold on to 50 photos."
+        "desc": "Hold on to 50 photos.",
+        "tip": "Keep 50 photos saved at the same time. Duplicates count."
       },
       {
         "rarity": "Bronze",
         "name": "Cornucopia",
-        "desc": "Collect every type of ingredient."
+        "desc": "Collect every type of ingredient.",
+        "tip": "Collect every ingredient (Cooking tab). The fruits come from the Flantastic Seven."
       },
       {
         "rarity": "Bronze",
         "name": "Full Course",
-        "desc": "Earn your first \"Excellent\" while preparing cuisine."
+        "desc": "Earn your first \"Excellent\" while preparing cuisine.",
+        "tip": "Earn your first “Excellent” while cooking at the Bistro in Twilight Town."
       },
       {
         "rarity": "Silver",
         "name": "Master Chef",
-        "desc": "Earn an \"Excellent\" while preparing every type of cuisine."
+        "desc": "Earn an \"Excellent\" while preparing every type of cuisine.",
+        "tip": "Earn an “Excellent” on all 28 dishes (Cooking tab)."
       },
       {
         "rarity": "Bronze",
         "name": "Muscle Memory",
-        "desc": "Get a new high score in one of the Classic Kingdom games."
+        "desc": "Get a new high score in one of the Classic Kingdom games.",
+        "tip": "Set a high score in any Classic Kingdom game."
       },
       {
         "rarity": "Silver",
         "name": "Classically Trained",
-        "desc": "Get a new high score in every Classic Kingdom game."
+        "desc": "Get a new high score in every Classic Kingdom game.",
+        "tip": "Set a high score in all 23 Classic Kingdom games. Doing so also earns the Classic Tone Keyblade."
       },
       {
         "rarity": "Bronze",
         "name": "Blademaster",
-        "desc": "Obtain a Keyblade that is fully powered up."
+        "desc": "Obtain a Keyblade that is fully powered up.",
+        "tip": "Upgrade any Keyblade to Lv 10 at a Moogle Shop (Keyblades tab)."
       },
       {
         "rarity": "Silver",
         "name": "Ultima Weapon",
-        "desc": "Synthesize the Ultima Weapon."
+        "desc": "Synthesize the Ultima Weapon.",
+        "tip": "The recipe unlocks at 58 material types. Synthesizing it takes 7 Orichalcum+ (sources on the Keyblades tab)."
       },
       {
         "rarity": "Silver",
         "name": "Leveled Out",
-        "desc": "Raise Sora to LV 99."
+        "desc": "Raise Sora to LV 99.",
+        "tip": "Grind after the story. Battlegate 3 (Twilight Town, Old Mansion) is one of the fastest spots."
       },
       {
         "rarity": "Bronze",
         "name": "All-rounder",
-        "desc": "Earn all EZ Code merits."
+        "desc": "Earn all EZ Code merits.",
+        "tip": "Clear the 9 EZ Code merit challenges (Endgame tab). Only the Survival merit needs its code switched on."
       },
       {
         "rarity": "Gold",
         "name": "Risk-taker",
-        "desc": "Reach the highest PRO Code merit rank."
+        "desc": "Reach the highest PRO Code merit rank.",
+        "tip": "Reach PRO Code merit rank A: 364,125 of 530,000 points, earned by beating bosses with PRO Codes on. The Endgame tab adds them up."
       },
       {
         "rarity": "Bronze",
         "name": "Behind the Curtain",
-        "desc": "Clear KINGDOM HEARTS III Re Mind."
+        "desc": "Clear KINGDOM HEARTS III Re Mind.",
+        "tip": "Clear the Re Mind story."
       },
       {
         "rarity": "Bronze",
         "name": "Start Analysis",
-        "desc": "Eliminate One Darkness in the datascape."
+        "desc": "Eliminate One Darkness in the datascape.",
+        "tip": "Beat any Limitcut Episode data battle (Endgame tab)."
       },
       {
         "rarity": "Silver",
         "name": "Analysis Complete",
-        "desc": "Eliminate Thirteen Darknesses in the datascape."
+        "desc": "Eliminate Thirteen Darknesses in the datascape.",
+        "tip": "Beat all 13 Limitcut Episode data battles (Endgame tab)."
       },
       {
         "rarity": "Silver",
         "name": "Beyond the Curtain",
-        "desc": "Defeat Yozora."
+        "desc": "Defeat Yozora.",
+        "tip": "Beat Yozora in the Secret Episode, which unlocks after all 13 data battles."
       }
     ],
     "lucky": [
@@ -1618,7 +1705,7 @@
       {
         "name": "Orichalcum+",
         "area": "Exile Island",
-        "where": ""
+        "where": "Middle of the island (fast travel: the “X” on the map)"
       },
       {
         "name": "Beach Party",
@@ -2053,7 +2140,7 @@
       {
         "name": "Orichalcum+",
         "area": "-",
-        "where": "Available after clearing The Final World"
+        "where": "The only chest here, behind the red gate at the Keyblade Graveyard's Badlands"
       },
       {
         "name": "Map: The Stairway to the Sky",
@@ -2155,7 +2242,7 @@
         "where": "Twilight Town"
       },
       {
-        "name": "Marine Ramba",
+        "name": "Marine Rumba",
         "where": "Kingdom of Corona"
       },
       {
@@ -2340,11 +2427,11 @@
       },
       {
         "name": "Dark Inferno χ",
-        "where": "Re Mind DLC (doesn't count towards the achievement)"
+        "where": "Re Mind (not needed for the trophy)"
       },
       {
         "name": "Darkside",
-        "where": "Re Mind DLC (doesn't count towards the achievement)"
+        "where": "Re Mind (not needed for the trophy)"
       },
       {
         "name": "Dusk",
@@ -2434,499 +2521,499 @@
     "records": [
       {
         "name": "Kingdom Key / King of Hearts",
-        "how": "Use a non-maxed shotlock"
+        "how": "Below max locks"
       },
       {
         "name": "Kingdom Key / Ragnarok",
-        "how": "Use a maxed shotlock"
+        "how": "Max locks"
       },
       {
         "name": "Hero's Origin / Drain Shock",
-        "how": "Use a non-maxed shotlock"
+        "how": "Below max locks"
       },
       {
         "name": "Hero's Origin / Atomic Deluge",
-        "how": "Use a maxed shotlock"
+        "how": "Max locks"
       },
       {
         "name": "Shooting Star / Meteor Shower",
-        "how": "Use a non-maxed shotlock"
+        "how": "Below max locks"
       },
       {
         "name": "Shooting Star / Diving Barrage",
-        "how": "Use a maxed shotlock on one enemy"
+        "how": "Max locks on 1 target"
       },
       {
         "name": "Shooting Star / Cluster Cannonade",
-        "how": "Use a maxed shotlock on multiple enemies"
+        "how": "Max locks on 3+ targets"
       },
       {
         "name": "Favorite Deputy / Ghost Horde",
-        "how": "Use a non-maxed shotlock"
+        "how": "Below max locks"
       },
       {
         "name": "Favorite Deputy / Drill Dive",
-        "how": "Use a maxed shotlock"
+        "how": "Max locks"
       },
       {
         "name": "Ever After / Shimmering Drops",
-        "how": "Use a non-maxed shotlock"
+        "how": "Below max locks"
       },
       {
         "name": "Ever After / Spectral Rays",
-        "how": "Use a maxed shotlock"
+        "how": "Max locks"
       },
       {
         "name": "Happy Gear / Snakebite",
-        "how": "Use a non-maxed shotlock"
+        "how": "Below max locks"
       },
       {
         "name": "Happy Gear / Warp Trick",
-        "how": "Use a maxed shotlock"
+        "how": "Max locks"
       },
       {
         "name": "Crystal Snow / Diamond Dust",
-        "how": "Use a non-maxed shotlock"
+        "how": "Below max locks"
       },
       {
         "name": "Crystal Snow / Frozen Crescents",
-        "how": "Use a maxed shotlock"
+        "how": "Max locks"
       },
       {
         "name": "Wheel of Fate / Blade Storm",
-        "how": "Use a non-maxed shotlock"
+        "how": "Below max locks"
       },
       {
         "name": "Wheel of Fate / Flag Rampage",
-        "how": "Use a maxed shotlock"
+        "how": "Max locks"
       },
       {
         "name": "Nano Gear / Cubic Stream",
-        "how": "Use a non-maxed shotlock"
+        "how": "Below max locks"
       },
       {
         "name": "Nano Gear / Zone Connector",
-        "how": "Use a maxed shotlock"
+        "how": "Max locks"
       },
       {
         "name": "Hunny Spout / Hunny Burst",
-        "how": "Use a non-maxed shotlock"
+        "how": "Below max locks"
       },
       {
         "name": "Hunny Spout / Hunny Drizzle",
-        "how": "Use a maxed shotlock"
+        "how": "Max locks on 1 target"
       },
       {
         "name": "Hunny Spout / Sweet Surprise",
-        "how": "Use a non-maxed shotlock"
+        "how": "Max locks on 3+ targets"
       },
       {
         "name": "Grand Chef / Steam Spiral",
-        "how": "Use a maxed shotlock"
+        "how": "Below max locks"
       },
       {
         "name": "Grand Chef / Fruit Crusher",
-        "how": "Use a non-maxed shotlock"
+        "how": "Max locks"
       },
       {
         "name": "Classic Tone / Phantom Rush",
-        "how": "Use a maxed shotlock"
+        "how": "Below max locks"
       },
       {
         "name": "Classic Tone / Noise Flux",
-        "how": "Use a non-maxed shotlock"
+        "how": "Max locks"
       },
       {
         "name": "Starlight / Blades of the Round",
-        "how": "Use a maxed shotlock"
+        "how": "Below max locks"
       },
       {
         "name": "Starlight / Union Ragnarok",
-        "how": "Use a non-maxed shotlock"
+        "how": "Max locks"
       },
       {
         "name": "Ultima Weapon / Infinity Circle",
-        "how": "Use a maxed shotlock"
+        "how": "Charge the lock fully"
       },
       {
         "name": "Oathkeeper / Sunray Blast",
-        "how": "Use a non-maxed shotlock (doesn't count towards the achievement)"
+        "how": "Below max locks (not needed)"
       },
       {
         "name": "Oathkeeper / Stellar Inception",
-        "how": "Use a maxed shotlock (doesn't count towards the achievement)"
+        "how": "Max locks (not needed)"
       },
       {
         "name": "Oblivion / Bladefury Eclipse",
-        "how": "Use a non-maxed shotlock (doesn't count towards the achievement)"
+        "how": "Below max locks (not needed)"
       },
       {
         "name": "Oblivion / Stellar Inception",
-        "how": "Use a maxed shotlock (doesn't count towards the achievement)"
+        "how": "Max locks (not needed)"
       },
       {
         "name": "Pirate Ship",
-        "how": "Use this attraction once"
+        "how": "Use once on an enemy"
       },
       {
         "name": "Mad Tea Cups",
-        "how": "Use this attraction once"
+        "how": "Use once on an enemy"
       },
       {
         "name": "Blaster Blaze",
-        "how": "Use this attraction once"
+        "how": "Use once on an enemy"
       },
       {
         "name": "Magic Carousel",
-        "how": "Use this attraction once"
+        "how": "Use once on an enemy"
       },
       {
         "name": "Splash Run",
-        "how": "Use this attraction once"
+        "how": "Use once on an enemy"
       },
       {
         "name": "Meow Wow Balloon",
-        "how": "Story event after clearing Olympus"
+        "how": "Use once. Unlocked in Twilight Town (story)"
       },
       {
         "name": "8-Bit Blast",
-        "how": "Story event during Toy Box"
+        "how": "Use once. Unlocked in Toy Box (story)"
       },
       {
         "name": "King's Flare",
-        "how": "Story event during Monstropolis"
+        "how": "Use once. Unlocked in Monstropolis (story)"
       },
       {
         "name": "Plasma Encounter",
-        "how": "Story event during San Fransokyo"
+        "how": "Use once. Unlocked in San Fransokyo (story)"
       },
       {
         "name": "Sea Spectacle",
-        "how": "Large chest in The Caribbean"
+        "how": "Use once. Large chest in The Caribbean's Undersea Cavern"
       },
       {
         "name": "Cherry Flan",
-        "how": "See Flantastic Seven"
+        "how": "Play the mission once (any score)"
       },
       {
         "name": "Strawberry Flan",
-        "how": "See Flantastic Seven"
+        "how": "Play the mission once (any score)"
       },
       {
         "name": "Orange Flan",
-        "how": "See Flantastic Seven"
+        "how": "Play the mission once (any score)"
       },
       {
         "name": "Banana Flan",
-        "how": "See Flantastic Seven"
+        "how": "Play the mission once (any score)"
       },
       {
         "name": "Grape Flan",
-        "how": "See Flantastic Seven"
+        "how": "Play the mission once (any score)"
       },
       {
         "name": "Watermelon Flan",
-        "how": "See Flantastic Seven"
+        "how": "Play the mission once (any score)"
       },
       {
         "name": "Honeydew Flan",
-        "how": "See Flantastic Seven"
+        "how": "Play the mission once (any score)"
       },
       {
         "name": "Verum Rex: Beat of Lead",
-        "how": "Repeat this minigame in Toy Box"
+        "how": "Play once: Toy Box, Galaxy Toys 3F"
       },
       {
         "name": "Festival Dance",
-        "how": "Repeat this minigame in Kingdom of Corona"
+        "how": "Play once: Kingdom of Corona, Thoroughfare"
       },
       {
         "name": "Frozen Slider",
-        "how": "Repeat this minigame in Arendelle"
+        "how": "Play once: Arendelle, Mountain Ridge"
       },
       {
         "name": "Flash Tracer: Course A",
-        "how": "Repeat this minigame in San Fransokyo"
+        "how": "Play once: San Fransokyo, South District"
       },
       {
         "name": "Flash Tracer: Course B",
-        "how": "Repeat this minigame in San Fransokyo"
+        "how": "Play once: San Fransokyo, North District rooftop"
       },
       {
         "name": "Tigger's Vegetable Spree",
-        "how": "Repeat this minigame in the Hundred Acre Wood"
+        "how": "Play once: Hundred Acre Wood"
       },
       {
         "name": "Lumpy's Fruit Parade",
-        "how": "Repeat this minigame in the Hundred Acre Wood"
+        "how": "Play once: Hundred Acre Wood"
       },
       {
         "name": "Pooh's Hunny Harvest",
-        "how": "Repeat this minigame in the Hundred Acre Wood"
+        "how": "Play once: Hundred Acre Wood"
       }
     ],
     "reports": [
       {
         "name": "Secret Report 1",
-        "how": "Complete Battlegate #1 in Olympus - Courtyard"
+        "how": "Battlegate 1: Olympus, Courtyard"
       },
       {
         "name": "Secret Report 2",
-        "how": "Complete Battlegate #2 in Olympus - Apex"
+        "how": "Battlegate 2: Olympus, Apex"
       },
       {
         "name": "Secret Report 3",
-        "how": "Complete Battlegate #3 in Twilight Town - The Old Mansion"
+        "how": "Battlegate 3: Twilight Town, The Old Mansion"
       },
       {
         "name": "Secret Report 4",
-        "how": "Complete Battlegate #4 in Toy Box - Kid Korral"
+        "how": "Battlegate 4: Toy Box, Kid Korral"
       },
       {
         "name": "Secret Report 5",
-        "how": "Complete Battlegate #5 in Toy Box - Main Floor: 1F"
+        "how": "Battlegate 5: Toy Box, Main Floor: 1F"
       },
       {
         "name": "Secret Report 6",
-        "how": "Complete Battlegate #6 in Kingdom of Corona - Wetlands"
+        "how": "Battlegate 6: Kingdom of Corona, Wetlands"
       },
       {
         "name": "Secret Report 7",
-        "how": "Complete Battlegate #7 in Kingdom of Corona - Hills"
+        "how": "Battlegate 7: Kingdom of Corona, Hills"
       },
       {
         "name": "Secret Report 8",
-        "how": "Complete Battlegate #8 in Monstropolis - Tank Yard"
+        "how": "Battlegate 8: Monstropolis, Tank Yard"
       },
       {
         "name": "Secret Report 9",
-        "how": "Complete Battlegate #9 in Arendelle - Middle Tier"
+        "how": "Battlegate 9: Arendelle, Middle Tier"
       },
       {
         "name": "Secret Report 10",
-        "how": "Complete Battlegate #10 in The Caribbean - Huddled Isles"
+        "how": "Battlegate 10: The Caribbean, Huddled Isles"
       },
       {
         "name": "Secret Report 11",
-        "how": "Complete Battlegate #11 in San Fransokyo - North District"
+        "how": "Battlegate 11: San Fransokyo, North District"
       },
       {
         "name": "Secret Report 12",
-        "how": "Complete Battlegate #12 in San Fransokyo - Central District"
+        "how": "Battlegate 12: San Fransokyo, Central District"
       },
       {
         "name": "Secret Report 13",
-        "how": "Complete Battlegate #13 in Keyblade Graveyard - The Badlands"
+        "how": "Battlegate 13: Keyblade Graveyard, The Badlands"
       }
     ],
     "charfiles": [
       {
         "name": "Sora",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Donald Duck",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Goofy",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Jiminy Cricket",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "King Mickey",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Riku",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Kairi",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Aqua",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Ventus",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Terra",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Axel / Lea",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Roxas",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Xion",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Naminé",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Riku Replica",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Master Xehanort",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Young Xehanort",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Terra-Xehanort",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Ansem",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Xemnas",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Vanitas",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Xigbar",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Vexen/Even",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Saïx",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Demyx",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Luxord",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Marluxia",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Larxene",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Dark Riku",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Anti-Aqua",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Ansem the Wise",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Ienzo",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Dilan",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Aeleus",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Lingering Will",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Master Eraqus",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "The Boy in White",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "The Boy in Black",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Chirithy",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "? ? ?",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Yen Sid",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Chip",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Dale",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Maleficent",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Pete",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Queen Minnie",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Daisy Duck",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Pluto",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Moogles",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Wreck-It Ralph",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Simba",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Stitch",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Ariel",
@@ -2934,469 +3021,469 @@
       },
       {
         "name": "Hercules",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Megara",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Philoctetes",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Pegasus",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Zeus",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Hermes",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Apollo",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Athena",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Hades",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Rock Titan",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Ice Titan",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Lava Titan",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Tornado Titan",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Hayner",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Pence",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Olette",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Scrooge McDuck",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Little Chef",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Huey",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Dewey",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Louie",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Merlin",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Sora",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Donald Duck",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Goofy",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Woody",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Buzz",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Rex",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Hamm",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Little Green Men",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Green Army Men",
-        "how": ""
+        "how": "Story"
       },
       {
         "name": "Rapunzel",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Flynn Rider",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Pascal",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Maximus",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Mother Gothel",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Sora",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Donald Duck",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Goofy",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Sulley",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Mike",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Boo",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Randall",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "CDA Agent",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Elsa",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Anna",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Olaf",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Kristoff",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Sven",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Marshmallow",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Hans",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Sora",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Donald Duck",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Goofy",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Jack Sparrow",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Will Turner",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Elizabeth Swann",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Hector Barbossa",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Tia Dalma",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Joshamee Gibbs",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Cutler Beckett",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Davy Jones",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Sora",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Hiro Hamada",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Baymax",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Go Go Tamago",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Honey Lemon",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Wasabi",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Fred",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Dark Baymax",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Winnie the Pooh",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Piglet",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Rabbit",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Tigger",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Roo",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Lumpy",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Gopher",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Leon",
-        "how": "Obtained during the Limitcut Episode"
+        "how": "Limitcut Episode"
       },
       {
         "name": "Aerith",
-        "how": "Obtained during the Limitcut Episode"
+        "how": "Limitcut Episode"
       },
       {
         "name": "Yuffie",
-        "how": "Obtained during the Limitcut Episode"
+        "how": "Limitcut Episode"
       },
       {
         "name": "Cid",
-        "how": "Obtained during the Limitcut Episode"
+        "how": "Limitcut Episode"
       },
       {
         "name": "Fairy Godmother",
-        "how": "Obtained during the Limitcut Episode"
+        "how": "Limitcut Episode"
       },
       {
         "name": "Xehanort",
-        "how": "Obtained during the Limitcut Episode"
+        "how": "Limitcut Episode"
       },
       {
         "name": "? ? ?",
-        "how": "Obtained after watching the secret ending"
+        "how": "After the secret ending"
       },
       {
         "name": "? ? ?",
-        "how": "Obtained after watching the secret ending"
+        "how": "After the secret ending"
       },
       {
         "name": "? ? ?",
-        "how": "Obtained after watching the secret ending"
+        "how": "After the secret ending"
       },
       {
         "name": "? ? ?",
-        "how": "Obtained after watching the secret ending"
+        "how": "After the secret ending"
       },
       {
         "name": "? ? ?",
-        "how": "Obtained after watching the secret ending"
+        "how": "After the secret ending"
       },
       {
         "name": "Yozora",
-        "how": "Obtained during the Secret Episode"
+        "how": "Secret Episode (Yozora)"
       }
     ],
     "glossary": [
       {
         "name": "Keyblades",
-        "how": "Available from the start"
+        "how": "From the start"
       },
       {
         "name": "Keyblade Masters",
-        "how": "Available from the start"
+        "how": "From the start"
       },
       {
         "name": "The Keyblade War",
-        "how": "Available from the start"
+        "how": "From the start"
       },
       {
         "name": "The χ-blade",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Heartless",
-        "how": "Available from the start"
+        "how": "From the start"
       },
       {
         "name": "Nobodies",
-        "how": "Available from the start"
+        "how": "From the start"
       },
       {
         "name": "Unversed",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "Dream Eaters",
-        "how": "Available from the start"
+        "how": "From the start"
       },
       {
         "name": "Organization XIII",
-        "how": "Available from the start"
+        "how": "From the start"
       },
       {
         "name": "The Real Organization XIII",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "The Three Realms",
-        "how": "Available from the start"
+        "how": "From the start"
       },
       {
         "name": "Datascapes",
-        "how": "Available from the start"
+        "how": "From the start"
       },
       {
         "name": "Order",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "The Power of Waking",
-        "how": "Available from the start"
+        "how": "From the start"
       },
       {
         "name": "Lost Memories",
-        "how": "Available from the start"
+        "how": "From the start"
       },
       {
         "name": "Ansem's Code",
-        "how": "Available from the start"
+        "how": "From the start"
       },
       {
         "name": "The Replica Program",
-        "how": "Obtained during the story"
+        "how": "Story"
       },
       {
         "name": "The Black Box",
-        "how": "Available from the start"
+        "how": "From the start"
       },
       {
         "name": "The Old Words",
-        "how": "Available from the start"
+        "how": "From the start"
       },
       {
         "name": "Coat that Wards Darkness",
-        "how": "Obtained during the Re Mind DLC"
+        "how": "Re Mind story"
       },
       {
         "name": "Mark of Mastery Examination",
-        "how": "Obtained during the Re Mind DLC"
+        "how": "Re Mind story"
       },
       {
         "name": "No. i",
-        "how": "Obtained during the Re Mind DLC"
+        "how": "Re Mind story"
       },
       {
         "name": "Tear in the Fabric of Time",
-        "how": "Obtained during the Re Mind DLC"
+        "how": "Re Mind story"
       },
       {
         "name": "Young Xehanort's Experiments",
-        "how": "Obtained during the Re Mind DLC"
+        "how": "Re Mind story"
       },
       {
         "name": "Recusant's Sigil",
-        "how": "Obtained during the Re Mind DLC"
+        "how": "Re Mind story"
       },
       {
         "name": "The Promise with Terra",
-        "how": "Obtained during the Re Mind DLC"
+        "how": "Re Mind story"
       },
       {
         "name": "Dive into Sora's Dream",
-        "how": "Obtained during the Re Mind DLC"
+        "how": "Re Mind story"
       }
     ],
     "classic": [
@@ -3404,7 +3491,7 @@
         "name": "Giantland",
         "world": "Twilight Town",
         "area": "-",
-        "loc": "Story event"
+        "loc": "Story"
       },
       {
         "name": "Mickey, The Mail Pilot",
@@ -3543,744 +3630,685 @@
       {
         "name": "Mega-Potion",
         "mats": "Lucid Shard x3, Soothing Shard x3, Pulsing Shard x3, Hungry Stone x1",
-        "how": "Obtain 12 different synthesis materials"
+        "how": "12 material types"
       },
       {
         "name": "Ether",
         "mats": "Wellspring Shard x2, Lightning Shard x2, Writhing Shard x2",
-        "how": "-"
+        "how": "1 material type"
       },
       {
         "name": "Hi-Ether",
         "mats": "Wellspring Stone x3, Lightning Stone x3, Writhing Stone x3, Hungry Shard x1",
-        "how": "Obtain 12 different synthesis materials"
+        "how": "12 material types"
       },
       {
         "name": "Mega-Ether",
         "mats": "Wellspring Stone x3, Lightning Stone x3, Writhing Stone x3, Hungry Gem x1",
-        "how": "Obtain 20 different synthesis materials"
+        "how": "20 material types"
       },
       {
         "name": "Refocuser",
         "mats": "Blazing Shard x3, Lightning Shard x3, Lucid Shard x3, Hungry Shard x1",
-        "how": "Obtain 20 different synthesis materials"
+        "how": "20 material types"
       },
       {
         "name": "Hi-Refocuser",
         "mats": "Blazing Stone x3, Lightning Stone x3, Lucid Stone x3, Hungry Stone x1",
-        "how": "Obtain 32 different synthesis materials"
+        "how": "32 material types"
       },
       {
         "name": "Elixir",
         "mats": "Wellspring Crystal x3, Frost Gem x2, Sinister Stone x2, Sinister Shard x2, Hungry Gem x2",
-        "how": "Obtain 42 different synthesis materials"
+        "how": "42 material types"
       },
       {
         "name": "Megalixir",
         "mats": "Wellspring Crystal x3, Frost Crystal x2, Sinister Crystal x2, Sinister Gem x2, Hungry Crystal x2",
-        "how": "Obtain 50 different synthesis materials"
+        "how": "50 material types"
       },
       {
         "name": "Strength Boost",
         "mats": "Wellspring Gem x5, Soothing Crystal x2, Pulsing Crystal x2, Writhing Crystal x2, Hungry Crystal x1",
-        "how": "Obtain 22 different synthesis materials"
+        "how": "22 material types"
       },
       {
         "name": "Magic Boost",
         "mats": "Wellspring Gem x5, Blazing Crystal x2, Frost Crystal x2, Lightning Crystal x2, Hungry Crystal x1",
-        "how": "Obtain 22 different synthesis materials"
+        "how": "22 material types"
       },
       {
         "name": "Defense Boost",
         "mats": "Wellspring Gem x5, Lucid Crystal x2, Twilight Crystal x2, Sinister Gem x2, Hungry Crystal x1",
-        "how": "Obtain 22 different synthesis materials"
+        "how": "22 material types"
       },
       {
         "name": "AP Boost",
         "mats": "Wellspring Stone x3, Betwixt Shard x3, Twilight Shard x3, Hungry Stone x1, Hungry Shard x2",
-        "how": "Obtain 8 different synthesis materials"
+        "how": "8 material types"
       },
       {
         "name": "Ultima Weapon",
         "mats": "Orichalcum+ x7, Wellspring Crystal x2, Lucid Crystal x2, Pulsing Crystal x2",
-        "how": "Obtain 58 different synthesis materials"
+        "how": "58 material types",
+        "tip": "Orichalcum+ sources are on the Keyblades tab."
       },
       {
         "name": "Warhammer+",
         "mats": "Mythril Stone x2, Fluorite x1, Pulsing Gem x1, Hungry Shard x1",
-        "how": "Obtain 18 different synthesis materials"
+        "how": "18 material types"
       },
       {
         "name": "Astrolabe+",
         "mats": "Mythril Crystal x2, Electrum x1, Lightning Gem x2, Pulsing Gem x2, Hungry Stone x1",
-        "how": "Obtain 42 different synthesis materials"
+        "how": "42 material types"
       },
       {
         "name": "Heartless Maul",
         "mats": "Illusory Crystal x1, Damascus x2, Writhing Crystal x1, Writhing Gem x2",
-        "how": "Obtain 48 different synthesis materials"
+        "how": "48 material types"
       },
       {
         "name": "Heartless Maul+",
         "mats": "Illusory Crystal x1, Damascus x2, Writhing Crystal x1, Writhing Gem x2, Hungry Gem x2",
-        "how": "Obtain 52 different synthesis materials"
+        "how": "52 material types"
       },
       {
         "name": "Save the Queen",
         "mats": "Orichalcum x1, Frost Crystal x1, Lucid Crystal x1, Soothing Crystal x1",
-        "how": "Obtain 55 different synthesis materials"
+        "how": "55 material types"
       },
       {
         "name": "Save the Queen+",
         "mats": "Orichalcum x1, Frost Crystal x1, Lucid Crystal x1, Soothing Crystal x1, Hungry Crystal x1",
-        "how": "Obtain 58 different synthesis materials"
+        "how": "58 material types"
       },
       {
         "name": "Clockwork Shield+",
         "mats": "Mythril Stone x2, Fluorite x2, Lucid Gem x1, Hungry Shard x1",
-        "how": "Obtain 18 different synthesis materials"
+        "how": "18 material types"
       },
       {
         "name": "Aegis Shield+",
         "mats": "Mythril Gem x2, Adamantite x1, Frost Gem x2, Pulsing Gem x2, Hungry Stone x1",
-        "how": "Obtain 42 different synthesis materials"
+        "how": "42 material types"
       },
       {
         "name": "Nobody Guard",
         "mats": "Evanescent Crystal x1, Damascus x2, Betwixt Gem x2, Twilight Gem x2",
-        "how": "Obtain 48 different synthesis materials"
+        "how": "48 material types"
       },
       {
         "name": "Nobody Guard+",
         "mats": "Evanescent Crystal x1, Damascus x2, Betwixt Gem x2, Twilight Gem x2, Hungry Gem x3",
-        "how": "Obtain 52 different synthesis materials"
+        "how": "52 material types"
       },
       {
         "name": "Save the King",
         "mats": "Orichalcum x1, Blazing Crystal x1, Lightning Crystal x1, Pulsing Crystal x1",
-        "how": "Obtain 55 different synthesis materials"
+        "how": "55 material types"
       },
       {
         "name": "Save the King+",
         "mats": "Orichalcum x1, Blazing Crystal x1, Lightning Crystal x1, Pulsing Crystal x1, Hungry Crystal x1",
-        "how": "Obtain 58 different synthesis materials"
+        "how": "58 material types"
       },
       {
         "name": "Buster Band",
         "mats": "Mythril Crystal x2, Wellspring Crystal x1, Wellspring Gem x2, Twilight Gem x2",
-        "how": "Obtain 45 different synthesis materials"
+        "how": "45 material types"
       },
       {
         "name": "Buster Band+",
         "mats": "Mythril Crystal x2, Wellspring Crystal x1, Wellspring Gem x2, Twilight Gem x2, Hungry Gem x1",
-        "how": "Obtain 50 different synthesis materials"
+        "how": "50 material types"
       },
       {
         "name": "Fire Bangle",
         "mats": "Mythril Shard x3, Blazing Stone x2, Blazing Shard x5",
-        "how": "Obtain 2 different synthesis materials"
+        "how": "2 material types"
       },
       {
         "name": "Fira Bangle",
         "mats": "Mythril Shard x3, Blazing Stone x2, Blazing Shard x5, Hungry Shard x1",
-        "how": "Obtain 10 different synthesis materials"
+        "how": "10 material types"
       },
       {
         "name": "Firaga Bangle",
         "mats": "Mythril Gem x3, Blazing Gem x2, Blazing Stone x5",
-        "how": "Obtain 25 different synthesis materials"
+        "how": "25 material types"
       },
       {
         "name": "Firaza Bangle",
         "mats": "Mythril Gem x3, Blazing Gem x2, Blazing Stone x5, Hungry Stone x1",
-        "how": "Obtain 38 different synthesis materials"
+        "how": "38 material types"
       },
       {
         "name": "Fire Chain",
         "mats": "Orichalcum x1, Blazing Stone x3, Sinister Stone x1, Sinister Shard x2",
-        "how": "Complete Photo Mission #8"
+        "how": "Photo Mission #8"
       },
       {
         "name": "Blizzard Choker",
         "mats": "Mythril Shard x3, Frost Stone x2, Frost Shard x5",
-        "how": "Obtain 4 different synthesis materials"
+        "how": "4 material types"
       },
       {
         "name": "Blizzara Choker",
         "mats": "Mythril Shard x3, Frost Stone x2, Frost Shard x5, Hungry Shard x1",
-        "how": "Obtain 10 different synthesis materials"
+        "how": "10 material types"
       },
       {
         "name": "Blizzaga Choker",
         "mats": "Mythril Gem x3, Frost Gem x2, Frost Stone x5",
-        "how": "Obtain 25 different synthesis materials"
+        "how": "25 material types"
       },
       {
         "name": "Blizzaza Choker",
         "mats": "Mythril Gem x3, Frost Gem x2, Frost Stone x5, Hungry Stone x1",
-        "how": "Obtain 38 different synthesis materials"
+        "how": "38 material types"
       },
       {
         "name": "Blizzard Chain",
         "mats": "Orichalcum x1, Frost Stone x3, Sinister Stone x1, Sinister Shard x2",
-        "how": "Complete Photo Mission #12"
+        "how": "Photo Mission #12"
       },
       {
         "name": "Thunder Trinket",
         "mats": "Mythril Shard x3, Lightning Stone x2, Lightning Shard x5",
-        "how": "Obtain 4 different synthesis materials"
+        "how": "4 material types"
       },
       {
         "name": "Thundara Trinket",
         "mats": "Mythril Shard x3, Lightning Stone x2, Lightning Shard x5, Hungry Shard x1",
-        "how": "Obtain 10 different synthesis materials"
+        "how": "10 material types"
       },
       {
         "name": "Thundaga Trinket",
         "mats": "Mythril Gem x3, Lightning Gem x2, Lightning Stone x5",
-        "how": "Obtain 25 different synthesis materials"
+        "how": "25 material types"
       },
       {
         "name": "Thundaza Trinket",
         "mats": "Mythril Gem x3, Lightning Gem x2, Lightning Stone x5, Hungry Stone x1",
-        "how": "Obtain 38 different synthesis materials"
+        "how": "38 material types"
       },
       {
         "name": "Thunder Chain",
         "mats": "Orichalcum x1, Lightning Stone x3, Sinister Stone x1, Sinister Shard x2",
-        "how": "Complete Photo Mission #9"
+        "how": "Photo Mission #9"
       },
       {
         "name": "Shadow Anklet",
         "mats": "Mythril Shard x3, Writhing Stone x2, Writhing Shard x5",
-        "how": "Obtain 2 different synthesis materials"
+        "how": "2 material types"
       },
       {
         "name": "Dark Anklet",
         "mats": "Mythril Stone x3, Writhing Stone x2, Writhing Shard x5, Hungry Shard x1",
-        "how": "Obtain 15 different synthesis materials"
+        "how": "15 material types"
       },
       {
         "name": "Midnight Anklet",
         "mats": "Mythril Gem x3, Writhing Gem x2, Writhing Stone x5",
-        "how": "Obtain 28 different synthesis materials"
+        "how": "28 material types"
       },
       {
         "name": "Chaos Anklet",
         "mats": "Mythril Gem x3, Writhing Gem x2, Writhing Stone x5, Hungry Stone x1",
-        "how": "Obtain 40 different synthesis materials"
+        "how": "40 material types"
       },
       {
         "name": "Dark Chain",
         "mats": "Orichalcum x1, Writhing Stone x3, Sinister Stone x1, Sinister Shard x2",
-        "how": "Complete Photo Mission #19"
+        "how": "Photo Mission #19"
       },
       {
         "name": "Elven Bandanna",
         "mats": "Mythril Shard x3, Soothing Stone x2, Soothing Shard x5",
-        "how": "Obtain 4 different synthesis materials"
+        "how": "4 material types"
       },
       {
         "name": "Divine Bandanna",
         "mats": "Mythril Gem x3, Soothing Gem x2, Soothing Stone x5",
-        "how": "Obtain 28 different synthesis materials"
+        "how": "28 material types"
       },
       {
         "name": "Aqua Chaplet",
         "mats": "Orichalcum x1, Soothing Stone x3, Sinister Stone x1, Sinister Shard x2",
-        "how": "Complete Photo Mission #18"
+        "how": "Photo Mission #18"
       },
       {
         "name": "Wind Fan",
         "mats": "Mythril Shard x3, Lucid Stone x2, Lucid Shard x5",
-        "how": "Obtain 8 different synthesis materials"
+        "how": "8 material types"
       },
       {
         "name": "Storm Fan",
         "mats": "Mythril Gem x3, Lucid Gem x2, Lucid Stone x5",
-        "how": "Obtain 28 different synthesis materials"
+        "how": "28 material types"
       },
       {
         "name": "Aero Armlet",
         "mats": "Orichalcum x1, Lucid Stone x3, Sinister Stone x1, Sinister Shard x2",
-        "how": "Complete Photo Mission #17"
+        "how": "Photo Mission #17"
       },
       {
         "name": "Acrisius",
         "mats": "Mythril Crystal x3, Blazing Crystal x1, Frost Crystal x1, Lightning Crystal x1",
-        "how": "Obtain 40 different synthesis materials"
+        "how": "40 material types"
       },
       {
         "name": "Acrisius+",
         "mats": "Mythril Crystal x3, Blazing Crystal x1, Frost Crystal x1, Lightning Crystal x1, Hungry Gem x1",
-        "how": "Obtain 50 different synthesis materials"
+        "how": "50 material types"
       },
       {
         "name": "Cosmic Chain",
         "mats": "Orichalcum x1, Lucid Crystal x1, Soothing Crystal x1, Writhing Crystal x1, Hungry Crystal x1",
-        "how": "Obtain 55 different synthesis materials"
+        "how": "55 material types"
       },
       {
         "name": "Petite Ribbon",
         "mats": "Orichalcum x1, Sinister Crystal x1, Betwixt Crystal x1, Hungry Crystal x1, Hungry Shard x3",
-        "how": "Complete Photo Mission #20"
+        "how": "Photo Mission #20"
       },
       {
         "name": "Firefighter Rosette",
         "mats": "Mythril Stone x2, Wellspring Shard x2, Blazing Shard x6",
-        "how": "Complete Photo Mission #1"
+        "how": "Photo Mission #1"
       },
       {
         "name": "Umbrella Rosette",
         "mats": "Mythril Stone x2, Wellspring Shard x2, Soothing Shard x6",
-        "how": "Complete Photo Mission #2"
+        "how": "Photo Mission #2"
       },
       {
         "name": "Mask Rosette",
         "mats": "Mythril Stone x2, Wellspring Shard x2, Lucid Shard x6",
-        "how": "Complete Photo Mission #3"
+        "how": "Photo Mission #3"
       },
       {
         "name": "Snowman Rosette",
         "mats": "Mythril Stone x2, Wellspring Shard x2, Frost Shard x6",
-        "how": "Complete Photo Mission #13"
+        "how": "Photo Mission #13"
       },
       {
         "name": "Insulator Rosette",
         "mats": "Mythril Stone x2, Wellspring Shard x2, Lightning Shard x6",
-        "how": "Complete Photo Mission #11"
+        "how": "Photo Mission #11"
       },
       {
         "name": "Ability Ring+",
         "mats": "Mythril Shard x2, Lucid Shard x6",
-        "how": "Obtain 2 different synthesis materials"
+        "how": "2 material types"
       },
       {
         "name": "Technician's Ring+",
         "mats": "Mythril Stone x2, Lucid Stone x6",
-        "how": "Obtain 12 different synthesis materials"
+        "how": "12 material types"
       },
       {
         "name": "Skill Ring+",
         "mats": "Mythril Gem x2, Lucid Gem x6",
-        "how": "Obtain 18 different synthesis materials"
+        "how": "18 material types"
       },
       {
         "name": "Cosmic Ring",
         "mats": "Mythril Crystal x2, Lucid Gem x3, Pulsing Gem x3, Hungry Gem x2",
-        "how": "Complete Photo Mission #4"
+        "how": "Photo Mission #4"
       },
       {
         "name": "Phantom Ring",
         "mats": "Mythril Crystal x2, Pulsing Gem x1, Pulsing Stone x3",
-        "how": "Obtain 35 different synthesis materials"
+        "how": "35 material types"
       },
       {
         "name": "Orichalcum Ring",
         "mats": "Orichalcum x1, Pulsing Crystal x1, Pulsing Gem x3",
-        "how": "Obtain 45 different synthesis materials"
+        "how": "45 material types"
       },
       {
         "name": "Sorcerer's Ring",
         "mats": "Mythril Crystal x2, Sinister Gem x1, Sinister Stone x3",
-        "how": "Obtain 35 different synthesis materials"
+        "how": "35 material types"
       },
       {
         "name": "Wisdom Ring",
         "mats": "Orichalcum x1, Sinister Crystal x1, Sinister Gem x3",
-        "how": "Obtain 45 different synthesis materials"
+        "how": "45 material types"
       },
       {
         "name": "Soldier's Earring",
         "mats": "Mythril Stone x2, Pulsing Stone x3, Pulsing Shard x6",
-        "how": "Complete Photo Mission #5"
+        "how": "Photo Mission #5"
       },
       {
         "name": "Fencer's Earring",
         "mats": "Mythril Gem x3, Pulsing Gem x3, Pulsing Stone x6",
-        "how": "Complete Photo Mission #14"
+        "how": "Photo Mission #14"
       },
       {
         "name": "Mage's Earring",
         "mats": "Mythril Stone x2, Blazing Stone x3, Lightning Stone x3, Soothing Stone x3",
-        "how": "Complete Photo Mission #6"
+        "how": "Photo Mission #6"
       },
       {
         "name": "Slayer's Earring",
         "mats": "Mythril Gem x3, Blazing Gem x3, Lightning Gem x3, Soothing Gem x3",
-        "how": "Complete Photo Mission #15"
+        "how": "Photo Mission #15"
       },
       {
         "name": "Moon Amulet",
         "mats": "Mythril Stone x2, Pulsing Stone x3, Writhing Stone x3",
-        "how": "Complete Photo Mission #7"
+        "how": "Photo Mission #7"
       },
       {
         "name": "Star Charm",
         "mats": "Mythril Gem x3, Pulsing Gem x3, Writhing Gem x3",
-        "how": "Complete Photo Mission #16"
+        "how": "Photo Mission #16"
       },
       {
         "name": "Draw Ring",
         "mats": "Mythril Shard x3, Pulsing Shard x5, Betwixt Stone x1, Twilight Stone x1",
-        "how": "Complete Photo Mission #10"
+        "how": "Photo Mission #10"
       },
       {
         "name": "Blazing Crystal",
         "mats": "Wellspring Crystal x1, Blazing Gem x2, Blazing Stone x3, Blazing Shard x5",
-        "how": "Obtain 30 different synthesis materials"
+        "how": "30 material types"
       },
       {
         "name": "Frost Crystal",
         "mats": "Wellspring Crystal x1, Frost Gem x2, Frost Stone x3, Frost Shard x5",
-        "how": "Obtain 30 different synthesis materials"
+        "how": "30 material types"
       },
       {
         "name": "Lightning Crystal",
         "mats": "Wellspring Crystal x1, Lightning Gem x2, Lightning Stone x3, Lightning Shard x5",
-        "how": "Obtain 30 different synthesis materials"
+        "how": "30 material types"
       },
       {
         "name": "Lucid Crystal",
         "mats": "Wellspring Crystal x1, Lucid Gem x2, Lucid Stone x3, Lucid Shard x5",
-        "how": "Obtain 32 different synthesis materials"
+        "how": "32 material types"
       },
       {
         "name": "Pulsing Crystal",
         "mats": "Wellspring Crystal x1, Pulsing Gem x2, Pulsing Stone x3, Pulsing Shard x5",
-        "how": "Obtain 30 different synthesis materials"
+        "how": "30 material types"
       },
       {
         "name": "Writhing Crystal",
         "mats": "Wellspring Crystal x1, Writhing Gem x2, Writhing Stone x3, Writhing Shard x5",
-        "how": "Obtain 35 different synthesis materials"
+        "how": "35 material types"
       },
       {
         "name": "Mythril Shard",
         "mats": "Betwixt Shard x1, Twilight Shard x1",
-        "how": "Obtain 6 different synthesis materials"
+        "how": "6 material types"
       },
       {
         "name": "Mythril Stone",
         "mats": "Betwixt Stone x1, Twilight Stone x1",
-        "how": "Obtain 15 different synthesis materials"
+        "how": "15 material types"
       },
       {
         "name": "Mythril Gem",
         "mats": "Betwixt Gem x1, Twilight Gem x1",
-        "how": "Obtain 32 different synthesis materials"
+        "how": "32 material types"
       },
       {
         "name": "Mythril Crystal",
         "mats": "Betwixt Crystal x1, Twilight Crystal x1",
-        "how": "Obtain 42 different synthesis materials"
+        "how": "42 material types"
       },
       {
         "name": "Soothing Crystal",
         "mats": "Wellspring Crystal x1, Soothing Gem x2, Soothing Stone x3, Soothing Shard x5",
-        "how": "Obtain 32 different synthesis materials"
+        "how": "32 material types"
       }
     ],
     "synthmats": [
       {
         "name": "Blazing Shard",
-        "source": "Flame Core, Bizarre Archer, and more",
-        "loc": "See Enemies"
+        "source": "Flame Core, Bizarre Archer, and more"
       },
       {
         "name": "Blazing Stone",
-        "source": "Flame Core, Vermilion Samba, and more",
-        "loc": "See Enemies"
+        "source": "Flame Core, Vermilion Samba, and more"
       },
       {
         "name": "Blazing Gem",
-        "source": "Vermilion Samba, Sea Sprite (Red)",
-        "loc": "See Enemies"
+        "source": "Vermilion Samba, Sea Sprite (Red)"
       },
       {
         "name": "Blazing Crystal",
-        "source": "High Soldier",
-        "loc": "See Enemies"
+        "source": "High Soldier"
       },
       {
         "name": "Frost Shard",
-        "source": "Winterhorn, Arendelle",
-        "loc": "See Enemies"
+        "source": "Winterhorn"
       },
       {
         "name": "Frost Stone",
-        "source": "Winterhorn, Frost Serpent (Wings), Sea Sprite (Blue)",
-        "loc": "See Enemies"
+        "source": "Winterhorn, Frost Serpent (Wings), Sea Sprite (Blue)"
       },
       {
         "name": "Frost Gem",
-        "source": "Frost Serpent (Wings), Sea Sprite (Blue)",
-        "loc": "See Enemies"
+        "source": "Frost Serpent (Wings), Sea Sprite (Blue)"
       },
       {
         "name": "Frost Crystal",
-        "source": "Frost Serpent",
-        "loc": "See Enemies"
+        "source": "Frost Serpent"
       },
       {
         "name": "Lightning Shard",
-        "source": "Soldier, Bizarre Archer, and more",
-        "loc": "See Enemies"
+        "source": "Soldier, Bizarre Archer, and more"
       },
       {
         "name": "Lightning Stone",
-        "source": "Gold Beat, Marionette, and more",
-        "loc": "See Enemies"
+        "source": "Gold Beat, Marionette, and more"
       },
       {
         "name": "Lightning Gem",
-        "source": "Gold Beat, Sea Sprite (Yellow), and more",
-        "loc": "See Enemies"
+        "source": "Gold Beat, Sea Sprite (Yellow), and more"
       },
       {
         "name": "Lightning Crystal",
-        "source": "Tireblade",
-        "loc": "See Enemies"
+        "source": "Tireblade"
       },
       {
         "name": "Lucid Shard",
-        "source": "Air Soldier, Puffball",
-        "loc": "See Enemies"
+        "source": "Air Soldier, Puffball"
       },
       {
         "name": "Lucid Stone",
-        "source": "Air Soldier, Malachite Bolero, and more",
-        "loc": "See Enemies"
+        "source": "Air Soldier, Malachite Bolero, and more"
       },
       {
         "name": "Lucid Gem",
-        "source": "Malachite Bolero, Chief Puff, Vaporfly",
-        "loc": "See Enemies"
+        "source": "Malachite Bolero, Chief Puff, Vaporfly"
       },
       {
         "name": "Lucid Crystal",
-        "source": "Anchor Raider",
-        "loc": "See Enemies"
+        "source": "Anchor Raider"
       },
       {
         "name": "Pulsing Shard",
-        "source": "Earth Core, Soldier, Powerwild",
-        "loc": "See Enemies"
+        "source": "Earth Core, Soldier, Powerwild"
       },
       {
         "name": "Pulsing Stone",
-        "source": "Earth Core, Soldier, and more",
-        "loc": "See Enemies"
+        "source": "Earth Core, Soldier, and more"
       },
       {
         "name": "Pulsing Gem",
-        "source": "Satyr, Pogo Shovel, and more",
-        "loc": "See Enemies"
+        "source": "Satyr, Pogo Shovel, and more"
       },
       {
         "name": "Pulsing Crystal",
-        "source": "Helmed Body",
-        "loc": "See Enemies"
+        "source": "Helmed Body"
       },
       {
         "name": "Writhing Shard",
-        "source": "Shadow, Fluttering, and more",
-        "loc": "See Enemies"
+        "source": "Shadow, Fluttering, and more"
       },
       {
         "name": "Writhing Stone",
-        "source": "Shadow, Neoshadow, and more",
-        "loc": "See Enemies"
+        "source": "Shadow, Neoshadow, and more"
       },
       {
         "name": "Writhing Gem",
-        "source": "Neoshadow, Fluttering, and more",
-        "loc": "See Enemies"
+        "source": "Neoshadow, Fluttering, and more"
       },
       {
         "name": "Writhing Crystal",
-        "source": "Mechanitaur",
-        "loc": "See Enemies"
+        "source": "Mechanitaur"
       },
       {
         "name": "Betwixt Shard",
-        "source": "Sniper, Reaper, and more",
-        "loc": "See Enemies"
+        "source": "Sniper, Reaper, and more"
       },
       {
         "name": "Betwixt Stone",
-        "source": "Sniper, Reaper, and more",
-        "loc": "See Enemies"
+        "source": "Sniper, Reaper, and more"
       },
       {
         "name": "Betwixt Gem",
-        "source": "Reaper, Ninja, and more",
-        "loc": "See Enemies"
+        "source": "Reaper, Ninja, and more"
       },
       {
         "name": "Betwixt Crystal",
-        "source": "Ninja, Berserker, and more",
-        "loc": "See Enemies"
+        "source": "Ninja, Berserker, and more"
       },
       {
         "name": "Twilight Shard",
-        "source": "Dusk, and other nobodies",
-        "loc": "See Enemies"
+        "source": "Dusk, and other nobodies"
       },
       {
         "name": "Twilight Stone",
-        "source": "Dusk, and other nobodies",
-        "loc": "See Enemies"
+        "source": "Dusk, and other nobodies"
       },
       {
         "name": "Twilight Gem",
-        "source": "Gambler, and other nobodies",
-        "loc": "See Enemies"
+        "source": "Gambler, and other nobodies"
       },
       {
         "name": "Twilight Crystal",
-        "source": "Gambler, and other nobodies",
-        "loc": "See Enemies"
+        "source": "Gambler, and other nobodies"
       },
       {
         "name": "Mythril Shard",
-        "source": "Synthesis Treasures",
-        "loc": "See Synthesis Recipes or Treasures"
+        "source": "Synthesis, or treasure chests"
       },
       {
         "name": "Mythril Stone",
-        "source": "Synthesis Treasures",
-        "loc": "See Synthesis Recipes or Treasures"
+        "source": "Synthesis, or treasure chests"
       },
       {
         "name": "Mythril Gem",
-        "source": "Synthesis Treasures",
-        "loc": "See Synthesis Recipes or Treasures"
+        "source": "Synthesis, or treasure chests"
       },
       {
         "name": "Mythril Crystal",
-        "source": "Synthesis Treasures",
-        "loc": "See Synthesis Recipes or Treasures"
+        "source": "Synthesis, or treasure chests"
       },
       {
         "name": "Sinister Shard",
-        "source": "Flood",
-        "loc": "See Enemies"
+        "source": "Flood"
       },
       {
         "name": "Sinister Stone",
-        "source": "Flowersnake",
-        "loc": "See Enemies"
+        "source": "Flowersnake"
       },
       {
         "name": "Sinister Gem",
-        "source": "Flowersnake, Turtletoad",
-        "loc": "See Enemies"
+        "source": "Flowersnake, Turtletoad"
       },
       {
         "name": "Sinister Crystal",
-        "source": "Spiked Turtletoad",
-        "loc": "See Enemies"
+        "source": "Spiked Turtletoad"
       },
       {
         "name": "Soothing Shard",
-        "source": "Water Core, Toy Trooper, and more",
-        "loc": "See Enemies"
+        "source": "Water Core, Toy Trooper, and more"
       },
       {
         "name": "Soothing Stone",
-        "source": "Water Core, Marine Rumba, and more",
-        "loc": "See Enemies"
+        "source": "Water Core, Marine Rumba, and more"
       },
       {
         "name": "Soothing Gem",
-        "source": "Marine Rumba, Sea Sprite (Rainbow), and more",
-        "loc": "See Enemies"
+        "source": "Marine Rumba, Sea Sprite (Rainbow), and more"
       },
       {
         "name": "Soothing Crystal",
-        "source": "Spear Lizard",
-        "loc": "See Enemies"
+        "source": "Spear Lizard"
       },
       {
         "name": "Wellspring Shard",
-        "source": "Soldier, Large Body, and more",
-        "loc": "See Enemies"
+        "source": "Soldier, Large Body, and more"
       },
       {
         "name": "Wellspring Stone",
-        "source": "Neoshadow, Large Body, and more",
-        "loc": "See Enemies"
+        "source": "Neoshadow, Large Body, and more"
       },
       {
         "name": "Wellspring Gem",
-        "source": "Rock Troll, Metal Troll, and more",
-        "loc": "See Enemies"
+        "source": "Rock Troll, Metal Troll, and more"
       },
       {
         "name": "Wellspring Crystal",
-        "source": "High Soldier, Helmed Body, Anchor Raider",
-        "loc": "See Enemies"
+        "source": "High Soldier, Helmed Body, Anchor Raider"
       },
       {
         "name": "Hungry Shard",
-        "source": "Large Body, Popcat, and more",
-        "loc": "See Enemies"
+        "source": "Large Body, Popcat, and more"
       },
       {
         "name": "Hungry Stone",
-        "source": "Earth Core (Tower), Popcat, and more",
-        "loc": "See Enemies"
+        "source": "Earth Core (Tower), Popcat, and more"
       },
       {
         "name": "Hungry Gem",
-        "source": "Frost Serpent (Tail)",
-        "loc": "See Enemies"
+        "source": "Frost Serpent (Tail)"
       },
       {
         "name": "Hungry Crystal",
-        "source": "Mechanitaur, Frost Serpent (Tail), and more",
-        "loc": "See Enemies"
+        "source": "Mechanitaur, Frost Serpent (Tail), and more"
       },
       {
         "name": "Fluorite",
-        "source": "Treasures",
-        "loc": "See Treasures"
+        "source": "Treasure chests, gummi asteroids; later the Moogle Shop"
       },
       {
         "name": "Damascus",
-        "source": "Treasures",
-        "loc": "See Treasures"
+        "source": "Treasure chests, gummi asteroids; later the Moogle Shop"
       },
       {
         "name": "Adamantite",
-        "source": "Treasures",
-        "loc": "See Treasures"
+        "source": "Treasure chests, asteroids in The Eclipse"
       },
       {
         "name": "Electrum",
-        "source": "Treasures",
-        "loc": "See Treasures"
+        "source": "Treasure chests"
       },
       {
         "name": "Evanescent Crystal",
-        "source": "Berserker",
-        "loc": "See Enemies"
+        "source": "Berserker"
       },
       {
         "name": "Illusory Crystal",
-        "source": "Demon Tower",
-        "loc": "See Enemies"
+        "source": "Demon Tower"
       },
       {
         "name": "Orichalcum",
-        "source": "Treasures",
-        "loc": "See Treasures"
+        "source": "Treasure chests"
       },
       {
         "name": "Orichalcum+",
-        "source": "Treasures",
-        "loc": "See Treasures"
+        "source": "7 fixed sources (Keyblades tab)"
       }
     ],
     "collector": [
@@ -4409,19 +4437,19 @@
         "reward": "Orichalcum"
       },
       {
-        "name": "Obtain all  materials",
+        "name": "Obtain every shard-type material",
         "reward": "Hungry Stone"
       },
       {
-        "name": "Obtain all  materials",
+        "name": "Obtain every stone-type material",
         "reward": "Hungry Gem"
       },
       {
-        "name": "Obtain all  materials",
+        "name": "Obtain every gem-type material",
         "reward": "Hungry Crystal"
       },
       {
-        "name": "Obtain all  materials",
+        "name": "Obtain every crystal-type material",
         "reward": "Orichalcum"
       },
       {
@@ -4478,123 +4506,123 @@
       },
       {
         "name": "Obtain 30 Blazing Shards",
-        "reward": "Available to buy in Moogle Shop"
+        "reward": "Becomes buyable at the Moogle Shop"
       },
       {
         "name": "Obtain 25 Blazing Stones",
-        "reward": "Available to buy in Moogle Shop"
+        "reward": "Becomes buyable at the Moogle Shop"
       },
       {
         "name": "Obtain 20 Blazing Gems",
-        "reward": "Available to buy in Moogle Shop"
+        "reward": "Becomes buyable at the Moogle Shop"
       },
       {
         "name": "Obtain 30 Frost Shards",
-        "reward": "Available to buy in Moogle Shop"
+        "reward": "Becomes buyable at the Moogle Shop"
       },
       {
         "name": "Obtain 25 Frost Stones",
-        "reward": "Available to buy in Moogle Shop"
+        "reward": "Becomes buyable at the Moogle Shop"
       },
       {
         "name": "Obtain 20 Frost Gems",
-        "reward": "Available to buy in Moogle Shop"
+        "reward": "Becomes buyable at the Moogle Shop"
       },
       {
         "name": "Obtain 30 Lightning Shards",
-        "reward": "Available to buy in Moogle Shop"
+        "reward": "Becomes buyable at the Moogle Shop"
       },
       {
         "name": "Obtain 25 Lightning Stones",
-        "reward": "Available to buy in Moogle Shop"
+        "reward": "Becomes buyable at the Moogle Shop"
       },
       {
         "name": "Obtain 20 Lightning Gems",
-        "reward": "Available to buy in Moogle Shop"
+        "reward": "Becomes buyable at the Moogle Shop"
       },
       {
         "name": "Obtain 30 Lucid Shards",
-        "reward": "Available to buy in Moogle Shop"
+        "reward": "Becomes buyable at the Moogle Shop"
       },
       {
         "name": "Obtain 25 Lucid Stones",
-        "reward": "Available to buy in Moogle Shop"
+        "reward": "Becomes buyable at the Moogle Shop"
       },
       {
         "name": "Obtain 20 Lucid Gems",
-        "reward": "Available to buy in Moogle Shop"
+        "reward": "Becomes buyable at the Moogle Shop"
       },
       {
         "name": "Obtain 30 Soothing Shards",
-        "reward": "Available to buy in Moogle Shop"
+        "reward": "Becomes buyable at the Moogle Shop"
       },
       {
         "name": "Obtain 25 Soothing Stones",
-        "reward": "Available to buy in Moogle Shop"
+        "reward": "Becomes buyable at the Moogle Shop"
       },
       {
         "name": "Obtain 20 Soothing Gems",
-        "reward": "Available to buy in Moogle Shop"
+        "reward": "Becomes buyable at the Moogle Shop"
       },
       {
         "name": "Obtain 30 Pulsing Shards",
-        "reward": "Available to buy in Moogle Shop"
+        "reward": "Becomes buyable at the Moogle Shop"
       },
       {
         "name": "Obtain 25 Pulsing Stones",
-        "reward": "Available to buy in Moogle Shop"
+        "reward": "Becomes buyable at the Moogle Shop"
       },
       {
         "name": "Obtain 20 Pulsing Gems",
-        "reward": "Available to buy in Moogle Shop"
+        "reward": "Becomes buyable at the Moogle Shop"
       },
       {
         "name": "Obtain 30 Writhing Shards",
-        "reward": "Available to buy in Moogle Shop"
+        "reward": "Becomes buyable at the Moogle Shop"
       },
       {
         "name": "Obtain 25 Writhing Stones",
-        "reward": "Available to buy in Moogle Shop"
+        "reward": "Becomes buyable at the Moogle Shop"
       },
       {
         "name": "Obtain 20 Writhing Gems",
-        "reward": "Available to buy in Moogle Shop"
+        "reward": "Becomes buyable at the Moogle Shop"
       },
       {
         "name": "Obtain 30 Betwixt Shards",
-        "reward": "Available to buy in Moogle Shop"
+        "reward": "Becomes buyable at the Moogle Shop"
       },
       {
         "name": "Obtain 25 Betwixt Stones",
-        "reward": "Available to buy in Moogle Shop"
+        "reward": "Becomes buyable at the Moogle Shop"
       },
       {
         "name": "Obtain 20 Betwixt Gems",
-        "reward": "Available to buy in Moogle Shop"
+        "reward": "Becomes buyable at the Moogle Shop"
       },
       {
         "name": "Obtain 30 Twilight Shards",
-        "reward": "Available to buy in Moogle Shop"
+        "reward": "Becomes buyable at the Moogle Shop"
       },
       {
         "name": "Obtain 25 Twilight Stones",
-        "reward": "Available to buy in Moogle Shop"
+        "reward": "Becomes buyable at the Moogle Shop"
       },
       {
         "name": "Obtain 20 Twilight Gems",
-        "reward": "Available to buy in Moogle Shop"
+        "reward": "Becomes buyable at the Moogle Shop"
       },
       {
         "name": "Obtain 30 Sinister Shards",
-        "reward": "Available to buy in Moogle Shop"
+        "reward": "Becomes buyable at the Moogle Shop"
       },
       {
         "name": "Obtain 25 Sinister Stones",
-        "reward": "Available to buy in Moogle Shop"
+        "reward": "Becomes buyable at the Moogle Shop"
       },
       {
         "name": "Obtain 20 Sinister Gems",
-        "reward": "Available to buy in Moogle Shop"
+        "reward": "Becomes buyable at the Moogle Shop"
       },
       {
         "name": "Obtain all rank C Materials",
@@ -4856,43 +4884,43 @@
         "name": "Cherry",
         "world": "Olympus",
         "area": "Overlook",
-        "reward": "10,000 or more: x1 Sour Cherry 20,000 or more: x3 Sour Cherry, Formchange Extender"
+        "reward": "10,000: 1 Sour Cherry · 20,000: 3 Sour Cherry + Formchange Extender"
       },
       {
         "name": "Strawberry",
         "world": "Toy Box",
         "area": "Rest Area",
-        "reward": "8,500 or more: x1 Strawberry 17,000 or more: x3 Strawberry, Attraction Extender"
+        "reward": "8,500: 1 Strawberry · 17,000: 3 Strawberry + Attraction Extender"
       },
       {
         "name": "Orange",
         "world": "Kingdom of Corona",
         "area": "Hills",
-        "reward": "10,000 or more: x1 Blood Orange 23,000 or more: x3 Blood Orange, Treasure Magnet"
+        "reward": "10,000: 1 Blood Orange · 23,000: 3 Blood Orange + Treasure Magnet"
       },
       {
         "name": "Banana",
         "world": "Monstropolis",
         "area": "Upper Level",
-        "reward": "10,000 or more: x1 Banana 20,000 or more: x3 Banana, Grand Magic Extender"
+        "reward": "10,000: 1 Banana · 20,000: 3 Banana + Grand Magic Extender"
       },
       {
         "name": "Grape",
         "world": "Arendelle",
         "area": "Mountain Ridge",
-        "reward": "10,000 or more: x1 Grape 20,000 or more: x3 Grape, Unison Blizzard"
+        "reward": "10,000: 1 Grape · 20,000: 3 Grape + Unison Blizzard"
       },
       {
         "name": "Honeydew",
-        "world": "San Fransokyo",
+        "world": "San Fransokyo",
         "area": "South District",
-        "reward": "7,500 or more: x1 Melon 15,000 or more: x3 Melon, Attraction Extender"
+        "reward": "7,500: 1 Melon · 15,000: 3 Melon + Attraction Extender"
       },
       {
         "name": "Watermelon",
         "world": "The Caribbean",
         "area": "Fort",
-        "reward": "14,000 or more: x1 Watermelon 28,000 or more: x3 Watermelon, Focus Syphon"
+        "reward": "14,000: 1 Watermelon · 28,000: 3 Watermelon + Focus Syphon"
       }
     ],
     "recipecol": [
@@ -5014,121 +5042,121 @@
         "num": "1",
         "name": "Firefighter Rosette",
         "cond": "Obtain Gummiphone",
-        "loc": "The moogle must want a picture of a Flame Core"
+        "loc": "A Flame Core"
       },
       {
         "num": "2",
         "name": "Umbrella Rosette",
         "cond": "Obtain Gummiphone",
-        "loc": "The moogle must want a picture of a Water Core"
+        "loc": "A Water Core"
       },
       {
         "num": "3",
         "name": "Mask Rosette",
         "cond": "Complete Twilight Town",
-        "loc": "The moogle must want a picture of a Chief Puff"
+        "loc": "A Chief Puff"
       },
       {
         "num": "4",
         "name": "Cosmic Ring",
         "cond": "Complete Twilight Town",
-        "loc": "The moogle must want a picture of the statue of Hercules (Olympus - Thebes)"
+        "loc": "The statue of Hercules (Olympus - Thebes)"
       },
       {
         "num": "5",
         "name": "Soldier's Earring",
         "cond": "Visit Galaxy Toys",
-        "loc": "The moogle must want a picture of the big Beasts & Bugs wall display (Toy Box - Galaxy Toys)"
+        "loc": "The big Beasts & Bugs wall display (Toy Box - Galaxy Toys)"
       },
       {
         "num": "6",
         "name": "Mage's Earring",
         "cond": "Look at the Tower",
-        "loc": "The moogle must want a picture of Rapunzel's tower (Kingdom of Corona - The Forest)"
+        "loc": "Rapunzel's tower (Kingdom of Corona - The Forest)"
       },
       {
         "num": "7",
         "name": "Moon Amulet",
         "cond": "Visit The Kingdom",
-        "loc": "The moogle must want a picture of the festival (Kingdom of Corona - The Kingdom)"
+        "loc": "The festival (Kingdom of Corona - The Kingdom)"
       },
       {
         "num": "8",
         "name": "Fire Chain",
         "cond": "Complete Toy Box and Kingdom of Corona",
-        "loc": "The moogle must want a picture of the fire in the secluded forge (Olympus - Realm of the Gods)"
+        "loc": "The fire in the secluded forge (Olympus - Realm of the Gods)"
       },
       {
         "num": "9",
         "name": "Thunder Chain",
         "cond": "Complete Toy Box and Kingdom of Corona",
-        "loc": "The moogle must want a picture of Zeus (Olympus)"
+        "loc": "Zeus (Olympus)"
       },
       {
         "num": "10",
         "name": "Draw Ring",
         "cond": "Complete Toy Box and Kingdom of Corona",
-        "loc": "The moogle must want a picture of the tram (Twilight Town - The Neighborhood)"
+        "loc": "The tram (Twilight Town - The Neighborhood)"
       },
       {
         "num": "11",
         "name": "Insulator Rosette",
         "cond": "See the CDA agents",
-        "loc": "The moogle must want a picture of a CDA agent (Monstropolis - The Power Plant)"
+        "loc": "A CDA agent (Monstropolis - The Power Plant)"
       },
       {
         "num": "12",
         "name": "Blizzard Chain",
         "cond": "Visit Arendelle",
-        "loc": "The moogle must want a picture of the ice palace (Arendelle - The North Mountain)"
+        "loc": "The ice palace (Arendelle - The North Mountain)"
       },
       {
         "num": "13",
         "name": "Snowman Rosette",
         "cond": "Meet Olaf, Anna, Kristoff, and Sven",
-        "loc": "The moogle must want a picture of Olaf (Arendelle)"
+        "loc": "Olaf (Arendelle)"
       },
       {
         "num": "14",
         "name": "Fencer's Earring",
         "cond": "Complete Monstropolis and Arendelle",
-        "loc": "The moogle must want a picture of the big green cactuar (Toy Box - Galaxy Toys)"
+        "loc": "The big green cactuar (Toy Box - Galaxy Toys)"
       },
       {
         "num": "15",
         "name": "Slayer's Earring",
         "cond": "Visit 100 Acre Wood",
-        "loc": "The moogle must want a picture of the scarecrow in the fields (The Hundred Acre Wood - Rabbit's House)"
+        "loc": "The scarecrow in the fields (The Hundred Acre Wood - Rabbit's House)"
       },
       {
         "num": "16",
         "name": "Star Charm",
         "cond": "Visit The City",
-        "loc": "The moogle must want a picture of the evening star. (San Fransokyo - The City)"
+        "loc": "The evening star. (San Fransokyo - The City)"
       },
       {
         "num": "17",
         "name": "Aero Armlet",
         "cond": "Visit The City",
-        "loc": "The moogle must want a picture of the fish-shaped wind socks in broad daylight (San Fransokyo - The City)"
+        "loc": "The fish-shaped wind socks in broad daylight (San Fransokyo - The City)"
       },
       {
         "num": "18",
         "name": "Aqua Chaplet",
         "cond": "Visit Port Royal",
-        "loc": "The moogle must want a picture of the waterfall in Port Royal (The Caribbean - Port Royal)"
+        "loc": "The waterfall in Port Royal (The Caribbean - Port Royal)"
       },
       {
         "num": "19",
         "name": "Dark Chain",
         "cond": "Complete The Caribbean and San Fransokyo",
-        "loc": "The moogle must want a picture of a Demon Tower"
+        "loc": "A Demon Tower"
       },
       {
         "num": "20",
         "name": "Petite Ribbon",
         "cond": "Complete The Caribbean and San Fransokyo",
-        "loc": "The moogle must want pictures of Sora's teammates"
+        "loc": "Sora's teammates"
       }
     ],
     "gummibattles": [
@@ -5304,7 +5332,8 @@
         "name": "Clash with the Schwarzgeist",
         "area": "Misty Stream",
         "score": "1,000,000",
-        "blueprint": "Golden Highwind - First clear"
+        "blueprint": "Golden Highwind - First clear",
+        "tip": "Inside the green tornado in Misty Stream; needs a ship with 200 Speed (Endymion)."
       },
       {
         "name": "Clash with the Colossus Pyramid",
@@ -5328,7 +5357,8 @@
         "name": "Clash with the Omega Machina",
         "area": "The Eclipse",
         "score": "100,000",
-        "blueprint": "No blueprint"
+        "blueprint": "No blueprint",
+        "tip": "Clear the other ships in The Eclipse's outer area first. Beating it earns an Orichalcum+."
       }
     ],
     "gummiblueprints": [
@@ -5406,7 +5436,7 @@
       },
       {
         "name": "Ghostabocky",
-        "how": "Speed Skirmish 1 (A-rank)"
+        "how": "Countdown 1 (A-rank)"
       },
       {
         "name": "Kooma Panda",
@@ -5902,60 +5932,506 @@
       {
         "name": "Cactuar Gazer",
         "obj": "Photograph the Cactuar constellation in Starlight Way",
-        "reward": "Cactuar"
+        "reward": "Cactuar",
+        "tip": "Starlight Way: right of the Kingdom of Corona world"
       },
       {
         "name": "Bomb Gazer",
         "obj": "Photograph the Bomb constellation in Starlight Way",
-        "reward": "Bomb"
+        "reward": "Bomb",
+        "tip": "Starlight Way: right of the Olympus world"
       },
       {
         "name": "Moogle Gazer",
         "obj": "Photograph the Moogle constellation in Starlight Way",
-        "reward": "Moogle"
+        "reward": "Moogle",
+        "tip": "Starlight Way: right of the Toy Box world"
       },
       {
         "name": "Endymion Gazer",
         "obj": "Photograph the Endymion constellation in Misty Stream",
-        "reward": "Endymion"
+        "reward": "Endymion",
+        "tip": "Misty Stream: right of The Caribbean world. Unlocks the 200-Speed Endymion ship"
       },
       {
         "name": "Tonberry Gazer",
         "obj": "Photograph the Tonberry constellation in Misty Stream",
-        "reward": "Tonberry"
+        "reward": "Tonberry",
+        "tip": "Misty Stream: from waypoint MST-01, turn around"
       },
       {
         "name": "Imp Gazer",
         "obj": "Photograph the Imp constellation in Misty Stream",
-        "reward": "Imp"
+        "reward": "Imp",
+        "tip": "Misty Stream: from waypoint MST-01, fly right"
       },
       {
-        "name": "Bismark Gazer",
-        "obj": "Photograph the Bismark constellation in The Eclipse",
-        "reward": "Bismark"
+        "name": "Bismarck Gazer",
+        "obj": "Photograph the Bismarck constellation in The Eclipse",
+        "reward": "Bismarck",
+        "tip": "The Eclipse: left of waypoint ECL-03"
       },
       {
         "name": "Ultros Gazer",
         "obj": "Photograph the Ultros constellation in The Eclipse",
-        "reward": "Ultros"
+        "reward": "Ultros",
+        "tip": "The Eclipse: above the Keyblade Graveyard entrance"
       },
       {
         "name": "Omega Gazer",
         "obj": "Photograph the Omega constellation in The Eclipse",
-        "reward": "Omega"
+        "reward": "Omega",
+        "tip": "The Eclipse: right of waypoint ECL-03"
       },
       {
         "name": "Gummi Ship Completionist",
         "obj": "Understand the true joy of gummi ships",
         "reward": "Crown/G"
       }
+    ],
+    "keyblades": [
+      {
+        "name": "Kingdom Key",
+        "how": "Sora's starting Keyblade",
+        "form": "Second Form"
+      },
+      {
+        "name": "Hero's Origin",
+        "how": "Olympus (story)",
+        "form": "Counter Shield"
+      },
+      {
+        "name": "Shooting Star",
+        "how": "Twilight Town (story)",
+        "form": "Double Arrowguns, Magic Launcher"
+      },
+      {
+        "name": "Favorite Deputy",
+        "how": "Toy Box (story)",
+        "form": "Hyper Hammer, Drill Punch"
+      },
+      {
+        "name": "Ever After",
+        "how": "Kingdom of Corona (story)",
+        "form": "Mirage Staff"
+      },
+      {
+        "name": "Happy Gear",
+        "how": "Monstropolis (story)",
+        "form": "Agile Claws, Twin Yo-Yos"
+      },
+      {
+        "name": "Crystal Snow",
+        "how": "Arendelle (story)",
+        "form": "Blizzard Claws, Blizzard Blades"
+      },
+      {
+        "name": "Wheel of Fate",
+        "how": "The Caribbean (story)",
+        "form": "Highwind, Storm Flag"
+      },
+      {
+        "name": "Nano Gear",
+        "how": "San Fransokyo (story)",
+        "form": "Nano Arms"
+      },
+      {
+        "name": "Hunny Spout",
+        "how": "The Hundred Acre Wood",
+        "form": "Hunny Blasters, Hunny Launcher"
+      },
+      {
+        "name": "Starlight",
+        "how": "Keyblade Graveyard (story)",
+        "form": "Second Form S"
+      },
+      {
+        "name": "Grand Chef",
+        "how": "Cooking: raise the Bistro to 5 stars",
+        "form": "Frying Pan"
+      },
+      {
+        "name": "Classic Tone",
+        "how": "High scores in all 23 Classic Kingdom games",
+        "form": "Boom Hammer, Clock Drill"
+      },
+      {
+        "name": "Ultima Weapon",
+        "how": "Synthesis: 7 Orichalcum+ and 3 crystal types",
+        "form": "Ultimate Form",
+        "tip": "Unlock the recipe by finding 58 material types (Synthesis tab)."
+      },
+      {
+        "name": "Oathkeeper",
+        "how": "All 90 Lucky Emblems → Proof of Promises → any Moogle Shop",
+        "form": "Light Form"
+      },
+      {
+        "name": "Oblivion",
+        "how": "Clear the game on Critical → Proof of Times Past → any Moogle Shop",
+        "form": "Dark Form"
+      }
+    ],
+    "oriplus": [
+      {
+        "name": "The Final World chest",
+        "src": "The Final World",
+        "how": "The only chest there, behind the red gate at the Keyblade Graveyard's Badlands"
+      },
+      {
+        "name": "Exile Island chest",
+        "src": "The Caribbean",
+        "how": "Middle of Exile Island"
+      },
+      {
+        "name": "80 Lucky Emblems",
+        "src": "Lucky Emblems",
+        "how": "Photograph 80 of the 90 emblems"
+      },
+      {
+        "name": "Flantastic Seven",
+        "src": "Flantastic Seven",
+        "how": "Score 3 fruits in all 7 Flan missions"
+      },
+      {
+        "name": "Frozen Slider crystals",
+        "src": "Arendelle",
+        "how": "Collect all 10 crystals on the Frozen Slider course, then finish a run"
+      },
+      {
+        "name": "Omega Machina",
+        "src": "Gummi Ship",
+        "how": "Beat the Omega Machina in The Eclipse"
+      },
+      {
+        "name": "Prize postcard",
+        "src": "Twilight Town",
+        "how": "Mail Moogle Shop postcards at the mailbox next to the shop. Random prize: save before mailing"
+      }
+    ],
+    "battlegates": [
+      {
+        "name": "Battlegate 1",
+        "area": "Courtyard",
+        "reward": "Secret Report 1 · Fire Cufflink",
+        "tip": "★ · Flame Core, Water Core, Air Soldier, Bizarre Archer, Satyr"
+      },
+      {
+        "name": "Battlegate 2",
+        "area": "Apex",
+        "reward": "Secret Report 2 · Cosmic Belt+",
+        "tip": "★★ · Rock Troll ×2, Soldier"
+      },
+      {
+        "name": "Battlegate 3",
+        "area": "The Old Mansion",
+        "reward": "Secret Report 3 · Evanescent Crystal",
+        "tip": "★★ · Dusk, Sniper, Sorcerer. A favourite spot to level up"
+      },
+      {
+        "name": "Battlegate 4",
+        "area": "Kid Korral",
+        "reward": "Secret Report 4 · Megalixir",
+        "tip": "★ · Toy Trooper, Pole Cannon, Tireblade"
+      },
+      {
+        "name": "Battlegate 5",
+        "area": "Main Floor: 1F",
+        "reward": "Secret Report 5 · Thunder Cufflink",
+        "tip": "★★ · Gigas, Supreme Smasher, Toy Trooper"
+      },
+      {
+        "name": "Battlegate 6",
+        "area": "Wetlands",
+        "reward": "Secret Report 6 · Illusory Crystal",
+        "tip": "★★ · Powerwild, Chaos Carriage ×2"
+      },
+      {
+        "name": "Battlegate 7",
+        "area": "Hills",
+        "reward": "Secret Report 7 · Aero Cufflink",
+        "tip": "★ · Malachite Bolero, Parasol Beauty, Chief Puff, Puffball"
+      },
+      {
+        "name": "Battlegate 8",
+        "area": "Tank Yard",
+        "reward": "Secret Report 8 · Illusory Crystal",
+        "tip": "★ · Demon Tower, Flame Core"
+      },
+      {
+        "name": "Battlegate 9",
+        "area": "Labyrinth of Ice: Middle Tier",
+        "reward": "Secret Report 9 · Evanescent Crystal",
+        "tip": "★★ · Nobodies, including a Berserker"
+      },
+      {
+        "name": "Battlegate 10",
+        "area": "Huddled Isles",
+        "reward": "Secret Report 10 · Water Cufflink",
+        "tip": "★ · Mixed Heartless, including Anchor Raiders"
+      },
+      {
+        "name": "Battlegate 11",
+        "area": "North District",
+        "reward": "Secret Report 11 · Yin-Yang Cufflink",
+        "tip": "★★ · Metal Troll, Helmed Body"
+      },
+      {
+        "name": "Battlegate 12",
+        "area": "Central District",
+        "reward": "Secret Report 12 · Blizzard Cufflink",
+        "tip": "★ · High Soldier, Mechanitaur, Tireblade"
+      },
+      {
+        "name": "Battlegate 13",
+        "area": "The Badlands",
+        "reward": "Secret Report 13 · Celestriad",
+        "tip": "★★ · Catastrochorus, Vermilion Samba, Gold Beat"
+      },
+      {
+        "name": "Battlegate 14",
+        "area": "The Badlands (north of the save point)",
+        "reward": "Crystal Regalia",
+        "tip": "★★★ · Dark Inferno"
+      },
+      {
+        "name": "Battlegate 0",
+        "area": "Trial of Valediction",
+        "reward": "None",
+        "tip": "★ · Shadow, Neoshadow, Fluttering. Open from your first visit"
+      }
+    ],
+    "databattles": [
+      {
+        "name": "Data Vanitas"
+      },
+      {
+        "name": "Data Dark Riku"
+      },
+      {
+        "name": "Data Xigbar"
+      },
+      {
+        "name": "Data Saïx"
+      },
+      {
+        "name": "Data Luxord"
+      },
+      {
+        "name": "Data Marluxia"
+      },
+      {
+        "name": "Data Larxene"
+      },
+      {
+        "name": "Data Terra-Xehanort"
+      },
+      {
+        "name": "Data Young Xehanort"
+      },
+      {
+        "name": "Data Ansem"
+      },
+      {
+        "name": "Data Xemnas"
+      },
+      {
+        "name": "Data Xion",
+        "tip": "Unlocks after the other 11"
+      },
+      {
+        "name": "Data Master Xehanort",
+        "tip": "Unlocks after the other 11; usually fought last"
+      },
+      {
+        "name": "Yozora",
+        "tip": "Unlocks after all 13 data battles"
+      }
+    ],
+    "ezmerits": [
+      {
+        "name": "Aerial Challenge",
+        "how": "Defeat 13 enemies in the air without landing",
+        "tip": "Physical hits only: magic, links, team attacks and attractions don't count. Deadly Blow makes it easy."
+      },
+      {
+        "name": "Rage Form Challenge",
+        "how": "Defeat 20 Shadows / Neoshadows at once in Rage Form",
+        "tip": "Battlegate 0 (Keyblade Graveyard). Deadly Blow + Overflow, PRO Zero Defense, allies set to hands-off."
+      },
+      {
+        "name": "Link Challenge",
+        "how": "Defeat 77 enemies at once with a Link",
+        "tip": "Deadly Blow + Everlink in a big crowd (e.g. Monstropolis' Banana Flan area)."
+      },
+      {
+        "name": "Icebreaker Challenge",
+        "how": "Freeze and shatter 30 enemies in one battle",
+        "tip": "Battlegate 0, spamming Blizzaga. MP Regen (and PRO Default Status) help."
+      },
+      {
+        "name": "Gigas Challenge",
+        "how": "Defeat 5 Gigas toys at once with an attraction",
+        "tip": "Toy Box, Galaxy Toys 1F. Deadly Blow + Attraction Pass."
+      },
+      {
+        "name": "Sky Walk Challenge",
+        "how": "Get from the forest tower to the kingdom without walking, landing 5 times at most",
+        "tip": "Kingdom of Corona. Chain Glide, Doubleflight, Air Slide, Wall Kick and Superjump."
+      },
+      {
+        "name": "Schwarzgeist Challenge",
+        "how": "Beat the Schwarzgeist with an A-rank",
+        "tip": "Misty Stream. An A-rank needs 1,000,000 pts; shoot its shield drones."
+      },
+      {
+        "name": "Bowling Challenge",
+        "how": "Defeat 10 enemies at once with Scream Strike",
+        "tip": "Monstropolis, with Mike's team attack (needs Team Effort). Deadly Blow helps."
+      },
+      {
+        "name": "Survival Challenge",
+        "how": "Clear a ★★ Battlegate with only the Survival code on",
+        "tip": "The one merit that needs its code ON — and no other Battle Code. Olympus' Apex (Battlegate 2) works."
+      }
+    ],
+    "promerits": [
+      {
+        "name": "Rock Titan",
+        "pts": "5,000"
+      },
+      {
+        "name": "Ice, Lava & Tornado Titans",
+        "pts": "10,000"
+      },
+      {
+        "name": "Demon Tide",
+        "pts": "5,000"
+      },
+      {
+        "name": "Angelic Amber",
+        "pts": "5,000"
+      },
+      {
+        "name": "King of Toys",
+        "pts": "10,000"
+      },
+      {
+        "name": "Chaos Carriage",
+        "pts": "5,000"
+      },
+      {
+        "name": "Grim Guardianess",
+        "pts": "10,000"
+      },
+      {
+        "name": "Lump of Horror",
+        "pts": "10,000"
+      },
+      {
+        "name": "Marshmallow",
+        "pts": "5,000"
+      },
+      {
+        "name": "Sköll",
+        "pts": "10,000"
+      },
+      {
+        "name": "Lightning Angler",
+        "pts": "5,000"
+      },
+      {
+        "name": "Davy Jones",
+        "pts": "10,000"
+      },
+      {
+        "name": "Darkubes",
+        "pts": "5,000"
+      },
+      {
+        "name": "Dark Baymax",
+        "pts": "10,000"
+      },
+      {
+        "name": "Demon Tide",
+        "pts": "10,000"
+      },
+      {
+        "name": "Young Xehanort, Ansem & Xemnas",
+        "pts": "10,000"
+      },
+      {
+        "name": "Dark Inferno",
+        "pts": "20,000"
+      },
+      {
+        "name": "Armored Xehanort",
+        "pts": "10,000"
+      },
+      {
+        "name": "Master Xehanort",
+        "pts": "10,000"
+      },
+      {
+        "name": "Armored Xehanort",
+        "pts": "10,000"
+      },
+      {
+        "name": "Data Vanitas",
+        "pts": "25,000"
+      },
+      {
+        "name": "Data Dark Riku",
+        "pts": "25,000"
+      },
+      {
+        "name": "Data Xigbar",
+        "pts": "25,000"
+      },
+      {
+        "name": "Data Saïx",
+        "pts": "25,000"
+      },
+      {
+        "name": "Data Luxord",
+        "pts": "25,000"
+      },
+      {
+        "name": "Data Marluxia",
+        "pts": "25,000"
+      },
+      {
+        "name": "Data Larxene",
+        "pts": "25,000"
+      },
+      {
+        "name": "Data Terra-Xehanort",
+        "pts": "25,000"
+      },
+      {
+        "name": "Data Young Xehanort",
+        "pts": "25,000"
+      },
+      {
+        "name": "Data Ansem",
+        "pts": "25,000"
+      },
+      {
+        "name": "Data Xemnas",
+        "pts": "25,000"
+      },
+      {
+        "name": "Data Xion",
+        "pts": "25,000"
+      },
+      {
+        "name": "Data Master Xehanort",
+        "pts": "25,000"
+      },
+      {
+        "name": "Yozora",
+        "pts": "30,000"
+      }
     ]
-  },
-  "gt-toast-trophy": "Trophy ready: %1",
-  "gt-toast-section": "%1 — 100% complete!",
-  "gt-toast-overall": "Everything is 100% complete! 🎉",
-  "tabbtn-flan": "Flantastic Seven",
-  "tabbtn-worlds": "Worlds",
-  "gt-worlds-title": "Collectibles by World",
-  "gt-world-complete": "✓ 100%"
+  }
 }

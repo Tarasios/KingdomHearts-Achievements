@@ -18,6 +18,12 @@
             { ..., variants: {sora: [...], riku: [...]} } — per character
    Items in a shared section may carry c: "sora"/"riku" — they share the
    section's progress store but only show for that character.
+   Other optional item fields: gives (cross-section cascade, applyGives),
+   st (story-granted, storyItemsFor), and anything a trophy ref filters on
+   (itemHas/itemNot/sum). A lang item row may carry "tip": hover/tap text
+   on the item name (nameHtml) for how-tos too small to deserve a column.
+   Section extras: groupsClosed (groups start folded), autoCount (count
+   milestones, js/kh-counting.js), journal, counter, checks.
 
    Collapsing (two independent, easy-to-flip knobs on a Section):
      collapsible: false   — drop the whole-section fold (the big header).
@@ -126,8 +132,10 @@ class GenericTrackerPage extends KH.Page {
   /* "Story completed" (opt-in via worldSummary.story): each world in the
      Worlds summary gets a per-character checkbox that, when ticked, SETS
      every collectible whose source text carries a
-     "Story progression (<world>…)" tag for the active character — same
-     set-only semantics as `gives`, so the items stay editable afterwards.
+     "Story progression (<world>…)" tag for the active character, or a data
+     tag st: true / st: "<world>" (see storyItemsFor), plus any rows listed
+     for that world in worldSummary.storyGives — same set-only semantics as
+     `gives`, so the items stay editable afterwards.
      The tick itself persists under the synthetic "storydone" store section
      (key "<world>::<char>"), which no completion count reads. */
   storyItemsFor(world) {
@@ -142,6 +150,12 @@ class GenericTrackerPage extends KH.Page {
       const view = this.resolveSection(section);
       view.items.forEach((item, index) => {
         if (!this.itemVisible(item, this.activeChar)) return;
+        // Data tag st: true (the item's own group world) or st: "<World>" —
+        // the item comes with finishing that world's story.
+        if (item.st) {
+          if (clean(this.aliasWorld(item.st === true ? item.g : item.st)) === worldLc) targets.push({ storeId: view.storeId, index });
+          return;
+        }
         const row = this.langRow(view.storeId, index);
         const text = Object.values(item).join(" ") + (row ? " " + Object.values(row).join(" ") : "");
         const m = /story progress\w*\s*\(([^)]*)\)/i.exec(text);
@@ -163,6 +177,10 @@ class GenericTrackerPage extends KH.Page {
     else {
       store[key] = true;
       this.storyItemsFor(world).forEach(target => { this.sectionStore(target.storeId)[target.index] = true; });
+      // worldSummary.storyGives: { "<World>": [{sec, name}] } — extra rows the
+      // story grants that the tag scan can't (e.g. its story trophy).
+      const extra = (this.game.worldSummary.storyGives || {})[world];
+      if (extra) this.applyGives({ gives: extra });
     }
     this.PROGRESS.save();
     this.render();
@@ -181,6 +199,12 @@ class GenericTrackerPage extends KH.Page {
   counterValue(store, index, item) { return this.counter.counterValue(store, index, item); }
   itemVisible(item, charId) { return this.counter.itemVisible(item, charId); }
   autoSource(section, item) { return this.counter.autoSource(section, item); }
+  /* Tooltip for an auto-completed row. A count milestone's source comes back
+     as "sec:<sectionId>" and is shown as that section's title. */
+  autoTip(auto) {
+    const source = String(auto).startsWith("sec:") ? this.translate('sec-' + String(auto).slice(4)) : auto;
+    return this.format('gt-auto-tip', source);
+  }
   entryCount(view) { return this.counter.entryCount(view); }
   overallCount() { return this.counter.overallCount(); }
   trophyProgress(ref) { return this.counter.trophyProgress(ref); }
@@ -202,6 +226,14 @@ class GenericTrackerPage extends KH.Page {
   cellText(storeId, index, key, item) {
     const row = this.langRow(storeId, index);
     return (row && Object.prototype.hasOwnProperty.call(row, key)) ? row[key] : item[key];
+  }
+  /* The name cell. A lang row may carry a "tip" (not a column): short
+     how-to text shown on hover / tap of the name (dotted underline), so the
+     simple cases need no extra column of text. */
+  nameHtml(storeId, index, value) {
+    const row = this.langRow(storeId, index), tip = row && row.tip;
+    if (!tip) return `<span class="itemname">${fmtText(value)}</span>`;
+    return `<span class="itemname hasinfo" data-tip="${esc(tip)}" tabindex="0">${fmtText(value)}</span>`;
   }
   /* Per-group note shown under a group header: lang "gnote-<storeId>" (per
      character) or "gnote-<section>" maps a group name -> note text (rendered
@@ -303,7 +335,7 @@ class GenericTrackerPage extends KH.Page {
       owned: (item, index) => !!store[index] || !!this.autoSource(section, item),
       readonly: (item, index) => {
         const auto = this.autoSource(section, item);
-        return (auto && !store[index]) ? this.format('gt-auto-tip', auto) : null;
+        return (auto && !store[index]) ? this.autoTip(auto) : null;
       },
       toggle: (item, index) => {
         if (item.gives) this.toggleWithGives(store, index, item);
@@ -318,6 +350,8 @@ class GenericTrackerPage extends KH.Page {
           if (!txt) return;
           tip += `<span class="${ci === 0 ? "kh-pop-area" : "kh-pop-where"}">${esc(txt)}</span>`;
         });
+        const row = this.langRow(view.storeId, index);
+        if (row && row.tip) tip += `<span class="kh-pop-where">${esc(row.tip)}</span>`;
         return tip;
       },
       haystack: (item, index) => {
@@ -356,7 +390,10 @@ class GenericTrackerPage extends KH.Page {
     const filtering = !!query;
     const openState = panelState.open || (panelState.open = {});
     const grpKey = name => "grp:" + view.storeId + ":" + name;
-    const grpIsOpen = key => filtering ? true : (key in openState ? openState[key] : true);
+    // groupsClosed: true — long by-world lists start folded to their per-group
+    // counts, so the tab opens as an overview; the user unfolds a world.
+    const groupDefault = !section.groupsClosed;
+    const grpIsOpen = key => filtering ? true : (key in openState ? openState[key] : groupDefault);
     const rowDone = (item, index) => section.counter ? this.counterValue(store, index, item) >= this.itemMax(item)
           : checks ? checks.every((check, ci) => !this.checkApplies(item, check) || store[this.checkKey(index, check.k, ci)])
           : (!!store[index] || !!this.autoSource(section, item));
@@ -400,7 +437,7 @@ class GenericTrackerPage extends KH.Page {
         if (collapse) {
           const key = curGrpKey;
           groupCell.addEventListener("click", () => {
-            const open = !(key in openState ? openState[key] : true);
+            const open = !(key in openState ? openState[key] : groupDefault);
             openState[key] = open;
             if (caret) caret.textContent = open ? "▾" : "▸";
             Array.from(tbody.children).forEach(r => { if (r.dataset.grp === key) r.style.display = open ? "" : "none"; });
@@ -456,7 +493,7 @@ class GenericTrackerPage extends KH.Page {
         const cell = el("td", "chkcell");
         const checkbox = el("input", "chk");
         checkbox.type = "checkbox"; checkbox.checked = done;
-        if (auto && !store[index]) { checkbox.disabled = true; checkbox.title = this.format('gt-auto-tip', auto); }
+        if (auto && !store[index]) { checkbox.disabled = true; checkbox.title = this.autoTip(auto); }
         else if (item.gives) checkbox.addEventListener("change", () => this.toggleWithGives(store, index, item));
         else checkbox.addEventListener("change", () => this.toggleCheck(store, index));
         cell.appendChild(checkbox);
@@ -466,14 +503,20 @@ class GenericTrackerPage extends KH.Page {
         const value = this.cellText(view.storeId, index, col.k, item) || "";
         let html;
         if (col.rarity && value) html = `<span class="rarity ${esc(value.toLowerCase())}">${esc(value)}</span>`;
-        else if (col.name) html = `<span class="itemname">${fmtText(value)}</span>${auto ? ` <span class="srcbadge" title="${this.format('gt-auto-tip', auto)}">${this.translate('gt-auto-badge')}</span>` : ""}`;
+        else if (col.name) html = this.nameHtml(view.storeId, index, value) + `${auto ? ` <span class="srcbadge" data-tip="${esc(this.autoTip(auto))}" tabindex="0">${this.translate('gt-auto-badge')}</span>` : ""}`;
         else html = fmtText(value);   // enables {{icon}} / [[text|tip]] / [text](url) in any column
         row.appendChild(el("td", null, html));
       });
       if (section.trophies && this.game.trophyAuto) {
         const ref = this.game.trophyAuto[item.name];
         let html = "";
-        if (ref) { const progress = this.trophyProgress(ref); if (progress) html = chip(progress[0], progress[1]); }
+        if (ref) {
+          const progress = this.trophyProgress(ref);
+          if (progress) {
+            html = chip(progress[0], progress[1]);
+            if (progress[1] >= 10000) html = html.replace(`${progress[0]} / ${progress[1]}`, `${progress[0].toLocaleString()} / ${progress[1].toLocaleString()}`);
+          }
+        }
         row.appendChild(el("td", null, html));
       }
       if (collapse && item.g) { row.dataset.grp = curGrpKey; if (!curGrpOpen) row.style.display = "none"; }
@@ -676,7 +719,7 @@ class GenericTrackerPage extends KH.Page {
             done, name,
             where: whereKeys.map(cell).filter(Boolean).join(" · "),
             swatch: swatchOf(sectionCfg, cell),
-            auto: auto ? { tip: this.format('gt-auto-tip', auto), label: this.translate('gt-auto-badge') } : null,
+            auto: auto ? { tip: this.autoTip(auto), label: this.translate('gt-auto-badge') } : null,
             onToggle: gives ? () => this.toggleWithGives(store, key, gives) : () => this.toggleCheck(store, key)
           });
         });
@@ -746,7 +789,22 @@ class GenericTrackerPage extends KH.Page {
     }
     if (panel.dash) {
       panel.dash.innerHTML = "";
-      panel.dash.appendChild(el("div", "grp-title", fmtText(this.translate('gt-dash-title'))));
+      // game.dashFold: the overview folds away (closed by default) behind a
+      // one-line summary — for games with many sections, so the trophy list
+      // isn't pushed below a long table. Open state lives in panel.state.
+      let dashBox = panel.dash;
+      if (this.game.dashFold) {
+        const [allDone, allTotal] = this.overallCount();
+        const fold = el("details", "dashfold");
+        fold.open = !!panel.state.dashOpen;
+        const summary = el("summary", "grp-title", fmtText(this.translate('gt-dash-title')) + " " + chip(allDone, allTotal));
+        summary.addEventListener("click", () => { panel.state.dashOpen = !fold.open; });
+        fold.appendChild(summary);
+        panel.dash.appendChild(fold);
+        dashBox = fold;
+      } else {
+        panel.dash.appendChild(el("div", "grp-title", fmtText(this.translate('gt-dash-title'))));
+      }
       const table = el("table", "dash-table");
       table.innerHTML = `<thead><tr><th>${this.translate('gt-dash-section')}</th><th>${this.translate('gt-dash-progress')}</th></tr></thead>`;
       const tbody = el("tbody");
@@ -765,7 +823,7 @@ class GenericTrackerPage extends KH.Page {
         tbody.appendChild(row);
       });
       table.appendChild(tbody);
-      panel.dash.appendChild(table);
+      dashBox.appendChild(table);
     }
     // Each section is a collapsible <details>; its open/closed state is
     // remembered per tab (panel.state.open). A search query force-opens every

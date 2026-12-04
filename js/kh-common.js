@@ -45,7 +45,8 @@ window.KH = (function () {
   /* Inline markup recognised in any lang string (everything else escaped),
      so an icon, tooltip or link can be added by editing the lang file only:
        {{name}}        -> small inline icon  images/icons/name.png
-       [[text|tip]]    -> <span title="tip"> (hover for more info)
+       [[text|tip]]    -> <span data-tip="tip"> (hover / tap for more info;
+                          shown by the shared tip popover in kh-widgets.js)
        [text](url)     -> external link (http(s)/root/anchor URLs only). */
   // Resolved via data-root so icons work from the root AND tools/ pages.
   const ICON_BASE = ((document.body && document.body.dataset.root) || "./") + "images/icons/";
@@ -58,7 +59,7 @@ window.KH = (function () {
       if (match[1] != null) {
         html += `<img class="hdricon" src="${ICON_BASE}${match[1]}.png" alt="">`;
       } else if (match[2] != null) {
-        html += `<span class="hasinfo" title="${esc(match[3].trim())}" tabindex="0">${esc(match[2].trim())}</span>`;
+        html += `<span class="hasinfo" data-tip="${esc(match[3].trim())}" tabindex="0">${esc(match[2].trim())}</span>`;
       } else {
         const url = match[5].trim();
         const safeUrl = /^(https?:\/\/|\/|#)/.test(url) ? url : "#";

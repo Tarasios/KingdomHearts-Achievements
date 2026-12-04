@@ -69,8 +69,41 @@
        game.autoChecks: [{from, check, to, map, toKey?}] — an item in the
        `to` section counts as done when the mapped `from` mission has its
        `check` set. Returns the source mission's name (for the tooltip),
-       or null. */
+       or null.
+       section.autoCount: {from, key} — a count milestone: an item whose
+       `key` field holds a number N (or "all", or a name pattern "Blazing *" /
+       "* Shard" meaning every matching item) counts as done once N items
+       of the `from` section are done (e.g. KH3 Collector's Goals "Obtain 12
+       material types" ← the Synthesis Materials list). Returns "sec:<from>"
+       (the engine turns it into the section's title). The `from` section
+       must not itself use autoCount. */
+    countMilestone(section, item) {
+      const rule = section && section.autoCount;
+      if (!rule || item[rule.key] == null) return null;
+      const source = this.findSec(rule.from);
+      if (!source || source.autoCount) return null;
+      const value = item[rule.key];
+      if (typeof value === "string" && value !== "all") {
+        // A name pattern: "Blazing *" (prefix) or "* Shard" (suffix) — every
+        // matching item of the source must be done.
+        const prefix = value.endsWith(" *") ? value.slice(0, -1) : null, suffix = value.startsWith("* ") ? value.slice(1) : null;
+        if (!prefix && !suffix) return null;
+        const store = this.stores()[rule.from] || {};
+        let matched = 0, done = 0;
+        source.items.forEach((sourceItem, index) => {
+          const name = String(sourceItem.name);
+          if (prefix ? !name.startsWith(prefix) : !name.endsWith(suffix)) return;
+          matched++; if (store[index]) done++;
+        });
+        return matched > 0 && done >= matched ? "sec:" + rule.from : null;
+      }
+      const need = value === "all" ? source.items.length : +value;
+      const [done] = this.entryCount({ section: source, storeId: rule.from, items: source.items });
+      return need > 0 && done >= need ? "sec:" + rule.from : null;
+    }
     autoSource(section, item) {
+      const milestone = this.countMilestone(section, item);
+      if (milestone) return milestone;
       if (!this.game.autoChecks) return null;
       for (const rule of this.game.autoChecks) {
         if (rule.to !== section.id) continue;
@@ -141,8 +174,18 @@
     /* Progress for a trophy: a whole section (string storeId), an array of
        those (summed), or a filtered subset
        { section, nameStartsWith?, nameEndsWith?, itemHas?, itemNot?,
-         match?:{field,value}, check?, perGroup? }. */
+         match?:{field,value}, check?, perGroup?, sum?, need? }.
+       sum:  "<field>" — weigh each item by its numeric field instead of 1
+             (e.g. KH3 PRO Code merit points per boss).
+       need: N — the trophy needs only N (of the weighed total): progress
+             becomes [min(done, N), N] (e.g. "first Classic Kingdom high
+             score" = need 1, "20 gummi treasures" = need 20). */
     trophyProgress(ref) {
+      const progress = this.trophyProgressRaw(ref);
+      if (!progress || !ref || typeof ref !== "object" || Array.isArray(ref) || !(ref.need > 0)) return progress;
+      return [Math.min(progress[0], ref.need), ref.need];
+    }
+    trophyProgressRaw(ref) {
       if (Array.isArray(ref)) {   // sum several sections (e.g. the whole Synthesis tab)
         let done = 0, total = 0;
         ref.forEach(part => { const progress = this.trophyProgress(part); if (progress) { done += progress[0]; total += progress[1]; } });
@@ -199,7 +242,8 @@
         if (ref.match && String(this.textOf(ref.section, index, ref.match.field, item) || "").indexOf(ref.match.value) < 0) return;
         if (ref.check !== undefined && checkIndex < 0) return;
         if (ref.check !== undefined && checkObj && !this.checkApplies(item, checkObj)) return;   // skip items that lack this form
-        total++; if (itemDone(item, index)) done++;
+        const weight = ref.sum ? (+item[ref.sum] || 0) : 1;
+        total += weight; if (itemDone(item, index)) done += weight;
       });
       return [done, total];
     }

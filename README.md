@@ -27,8 +27,9 @@ A dedicated tracker for each game, plus a Birth by Sleep command tool:
 
 - **Everything in checklists** — trophies/achievements, treasures, synthesis,
   journals & reports, minigames, and each game's special collectibles (KH2
-  Puzzles & Mushroom XIII, KH3 Lucky Emblems & Flantastic Seven, BBS stickers
-  & ice cream, CoM cards & sleights, DDD Dream Eaters & portals, and more).
+  Puzzles & Mushroom XIII, KH3 Lucky Emblems, Battlegates, Limitcut & PRO/EZ
+  Code merits, BBS stickers & ice cream, CoM cards & sleights, DDD Dream
+  Eaters & portals, and more).
 - **Achievements vs. 100%** — the landing page shows two bars per game: how
   close you are to all the platform trophies, and to true 100% completion. You
   don't need every gummi ship or max rank to earn all the achievements, and the
@@ -40,8 +41,9 @@ A dedicated tracker for each game, plus a Birth by Sleep command tool:
   fills its journal + records, arena ↔ records stay in sync, and so on.
 - **Per-character tracking** — where a game splits (Terra/Ventus/Aqua,
   Sora/Riku), each character keeps their own progress and signature accent colour.
-- **Where to find it** — location notes and hover tips for collectibles (e.g.
-  KH2 treasure locations, CoM map-card drop worlds).
+- **Where to find it** — location notes and hover/tap tips for collectibles
+  (e.g. KH2 treasure locations, CoM map-card drop worlds, how-tos on the
+  KH3 trophies).
 - **Save, export, import** — progress is stored in your browser; back it up or
   move it between devices as a JSON file.
 - **Completion toasts**, **day / night themes**, and **English / French**
