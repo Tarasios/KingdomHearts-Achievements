@@ -63,6 +63,11 @@ body {
    (inside nav / the footer) are unaffected — only direct children flex. */
 body > .container {
     flex: 1 0 auto;
+    /* A column flex item with auto side margins shrinks to fit its content
+       instead of stretching, so one wide unbreakable row (the mobile tab
+       strip, a wide table) would widen the whole page past the screen.
+       Pin it to the viewport width; max-width still caps it on desktop. */
+    width: 100%;
 }
 
 .container {
