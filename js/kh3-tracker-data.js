@@ -4852,6 +4852,117 @@ var TRACKER_GAME = {
         {
           "id": "promerits",
           "groupsClosed": true,
+          "score": {
+            "max": "pts",
+            "codes": [
+              {
+                "k": "default",
+                "stars": 5
+              },
+              {
+                "k": "zerodef",
+                "stars": 4
+              },
+              {
+                "k": "hpslip",
+                "stars": 3
+              },
+              {
+                "k": "mpslip",
+                "stars": 4
+              },
+              {
+                "k": "noshot",
+                "stars": 2
+              },
+              {
+                "k": "nocure",
+                "stars": 5
+              },
+              {
+                "k": "noitems",
+                "stars": 3
+              },
+              {
+                "k": "nolinks",
+                "stars": 2
+              },
+              {
+                "k": "noform",
+                "stars": 4
+              },
+              {
+                "k": "noattr",
+                "stars": 1
+              },
+              {
+                "k": "noteam",
+                "stars": 1
+              },
+              {
+                "k": "nokupo",
+                "stars": 2
+              },
+              {
+                "k": "ablimit",
+                "stars": 4
+              }
+            ],
+            "ranks": [
+              [
+                "M",
+                11250
+              ],
+              [
+                "L",
+                30000
+              ],
+              [
+                "K",
+                50000
+              ],
+              [
+                "J",
+                65000
+              ],
+              [
+                "I",
+                90000
+              ],
+              [
+                "H",
+                115000
+              ],
+              [
+                "G",
+                145000
+              ],
+              [
+                "F",
+                169000
+              ],
+              [
+                "E",
+                225000
+              ],
+              [
+                "D",
+                250000
+              ],
+              [
+                "C",
+                300000
+              ],
+              [
+                "B",
+                320000
+              ],
+              [
+                "A",
+                364125
+              ]
+            ]
+          },
           "cols": [
             {
               "k": "name",

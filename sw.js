@@ -9,7 +9,7 @@
 
    Bump VERSION to discard old caches.
    ===================================================================== */
-const VERSION = "kh-cache-v4";
+const VERSION = "kh-cache-v6";
 const HEAVY = /(?:-tracker-data|kh-melding-data)\.js$|\/images\//;
 
 self.addEventListener("install", () => self.skipWaiting());

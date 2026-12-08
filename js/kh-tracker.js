@@ -23,7 +23,8 @@
    (itemHas/itemNot/sum). A lang item row may carry "tip": hover/tap text
    on the item name (nameHtml) for how-tos too small to deserve a column.
    Section extras: groupsClosed (groups start folded), autoCount (count
-   milestones, js/kh-counting.js), journal, counter, checks.
+   milestones, js/kh-counting.js), journal, counter, checks, score (per-item
+   points earned + a code planner — see scorePlanner).
 
    Collapsing (two independent, easy-to-flip knobs on a Section):
      collapsible: false   — drop the whole-section fold (the big header).
@@ -309,6 +310,107 @@ class GenericTrackerPage extends KH.Page {
     this.PROGRESS.save();
     this.render();
   }
+  /* ---------- score sections (section.score) ----------
+     A boss list where each beaten boss records the points it actually
+     earned (blank = full marks), plus a planner: switch on the codes you
+     will fight with and every unbeaten boss shows what it would pay, with
+     a forecast against the top rank. Game data:
+       score: { max: "pts",                    // item field: full-marks points
+                codes: [{k, stars}],           // lang "code-<k>" names each
+                ranks: [[label, points], ...] }// ascending; the last is the goal
+     A boss pays max × (stars on ÷ all stars); KH3: base × 1.25 per star.
+     Store: index = beaten, "<i>::score" = points, plan = code keys on
+     (absent = every code on). Counting: KH.GameCounter.itemScore. */
+  scoreTotalStars(section) { return section.score.codes.reduce((sum, code) => sum + code.stars, 0); }
+  scorePlanOn(section, store, code) { return !Array.isArray(store.plan) || store.plan.includes(code.k); }
+  scoreStars(section, store) {
+    return section.score.codes.reduce((sum, code) => sum + (this.scorePlanOn(section, store, code) ? code.stars : 0), 0);
+  }
+  scoreFor(section, item, stars) { return Math.round((+item[section.score.max] || 0) * stars / this.scoreTotalStars(section)); }
+  scoreRank(section, points) {
+    let label = this.translate('gt-score-norank');
+    section.score.ranks.forEach(([rank, need]) => { if (points >= need) label = rank; });
+    return label;
+  }
+  setScorePlan(store, section, keys) { store.plan = keys; this.PROGRESS.save(); this.render(); }
+  toggleScored(store, index) {
+    if (store[index]) { delete store[index]; delete store[this.counter.scoreKey(index)]; }
+    else store[index] = true;
+    this.PROGRESS.save(); this.render();
+  }
+  /* Typing a score marks the boss beaten; clearing it falls back to full marks. */
+  setScore(store, index, item, section, text) {
+    const key = this.counter.scoreKey(index), digits = String(text).replace(/[^0-9]/g, "");
+    if (digits === "") delete store[key];
+    else { store[index] = true; store[key] = Math.min(+digits, +item[section.score.max] || 0); }
+    this.PROGRESS.save(); this.render();
+  }
+  scoreCells(row, section, store, index, item, planStars) {
+    const max = +item[section.score.max] || 0, beaten = !!store[index];
+    const raw = store[this.counter.scoreKey(index)], hasScore = typeof raw === "number";
+    const cell = el("td", "scorecell");
+    const input = el("input", "scorein");
+    input.type = "text"; input.inputMode = "numeric"; input.autocomplete = "off";
+    input.value = hasScore ? raw.toLocaleString() : "";
+    input.placeholder = beaten ? max.toLocaleString() : "";
+    input.setAttribute("aria-label", this.translate('th-' + section.id + '-earned'));
+    input.addEventListener("change", () => this.setScore(store, index, item, section, input.value));
+    input.addEventListener("keydown", ev => { if (ev.key === "Enter") input.blur(); });
+    cell.appendChild(input);
+    if (beaten) {
+      const earned = this.counter.itemScore(section, store, index, item);
+      const stars = max ? Math.round(earned * this.scoreTotalStars(section) / max) : 0;
+      cell.appendChild(el("span", "mx", ` ${stars}★`));
+    }
+    row.appendChild(cell);
+    row.appendChild(el("td", "mx", beaten ? "—" : this.scoreFor(section, item, planStars).toLocaleString()));
+  }
+  scorePlanner(section, view, store) {
+    const box = el("div", "scoreplan");
+    const total = this.scoreTotalStars(section), stars = this.scoreStars(section, store);
+    const codesRow = el("div", "sp-codes");
+    codesRow.appendChild(el("span", "sp-label", esc(this.translate('gt-score-codes'))));
+    section.score.codes.forEach(code => {
+      const on = this.scorePlanOn(section, store, code);
+      const btn = el("button", "spcode" + (on ? " on" : ""), `${esc(this.translate('code-' + code.k))} <span class="sp-star">${code.stars}★</span>`);
+      btn.type = "button"; btn.setAttribute("aria-pressed", on ? "true" : "false");
+      btn.onclick = () => {
+        const keys = section.score.codes.filter(c => c === code ? !on : this.scorePlanOn(section, store, c)).map(c => c.k);
+        this.setScorePlan(store, section, keys);
+      };
+      codesRow.appendChild(btn);
+    });
+    const allBtn = el("button", "grpbtn", esc(this.translate('gt-score-all')));
+    allBtn.type = "button"; allBtn.onclick = () => this.setScorePlan(store, section, section.score.codes.map(c => c.k));
+    const noneBtn = el("button", "grpbtn", esc(this.translate('gt-score-none')));
+    noneBtn.type = "button"; noneBtn.onclick = () => this.setScorePlan(store, section, []);
+    codesRow.appendChild(allBtn); codesRow.appendChild(noneBtn);
+    box.appendChild(codesRow);
+    box.appendChild(el("div", "sp-sum", this.format('gt-score-stars', stars, total, Math.round(100 * stars / total))));
+
+    let earned = 0, left = 0, leftMax = 0, planned = 0;
+    view.items.forEach((item, index) => {
+      if (store[index]) earned += this.counter.itemScore(section, store, index, item);
+      else { left++; leftMax += +item[section.score.max] || 0; planned += this.scoreFor(section, item, stars); }
+    });
+    const ranks = section.score.ranks, [goalRank, goal] = ranks[ranks.length - 1];
+    const fmt = n => n.toLocaleString();
+    const lines = [this.format('gt-score-earned', fmt(earned), this.scoreRank(section, earned), fmt(goal), goalRank)];
+    if (earned >= goal) lines.push(this.format('gt-score-done', goalRank));
+    else if (!left) lines.push(this.format('gt-score-short', fmt(goal - earned), goalRank));
+    else {
+      const forecast = earned + planned;
+      lines.push(this.format('gt-score-plan', left, fmt(planned), fmt(forecast), this.scoreRank(section, forecast)));
+      const minStars = Math.ceil((goal - earned) * total / leftMax);
+      if (minStars > total) lines.push(this.format('gt-score-out', goalRank, fmt(earned + leftMax)));
+      else lines.push(this.format('gt-score-need', minStars, goalRank, total));
+    }
+    const forecastEl = el("div", "sp-forecast");
+    lines.forEach((line, i) => { if (i) forecastEl.appendChild(el("br")); forecastEl.appendChild(document.createTextNode(line)); });
+    box.appendChild(forecastEl);
+    return box;
+  }
+
   /* In-game "journal" view: an ordered grid of treasure tiles (perRow wide),
      grouped by world, rendered by the shared KH.widgets.journalGrid.
      Owned tiles show a chest, unowned a "?"; hovering either shows the
@@ -373,7 +475,11 @@ class GenericTrackerPage extends KH.Page {
     const colHeaders = cols.map(col => `<th>${this.translate('th-' + section.id + '-' + col.k)}</th>`).join("");
     const checkHeaders = checks ? checks.map(check => `<th class="chkhead">${this.translate(check.th)}</th>`).join("") : "<th></th>";
     const table = el("table");
-    table.innerHTML = `<thead><tr>${checkHeaders}${colHeaders}${section.trophies && this.game.trophyAuto ? `<th>${this.translate('gt-th-progress')}</th>` : ""}</tr></thead>`;
+    const scoring = !!section.score;
+    const scoreHeaders = scoring ? `<th>${this.translate('th-' + section.id + '-earned')}</th><th>${this.translate('th-' + section.id + '-plan')}</th>` : "";
+    table.innerHTML = `<thead><tr>${checkHeaders}${colHeaders}${scoreHeaders}${section.trophies && this.game.trophyAuto ? `<th>${this.translate('gt-th-progress')}</th>` : ""}</tr></thead>`;
+    if (scoring) container.appendChild(this.scorePlanner(section, view, store));
+    const planStars = scoring ? this.scoreStars(section, store) : 0;
     const tbody = el("tbody");
     let shownCount = 0;
     const query = panelState.q.toLowerCase();
@@ -418,7 +524,7 @@ class GenericTrackerPage extends KH.Page {
         const groupName = item.g;
         const groupRow = el("tr");
         const groupCell = el("td", collapse ? "grp-title grp-collapsible" : "grp-title");
-        groupCell.colSpan = cols.length + leadCount + 1;
+        groupCell.colSpan = cols.length + leadCount + 1 + (scoring ? 2 : 0);
         groupCell.style.borderBottom = "1px solid var(--line)";
         let caret = null;
         if (collapse) {
@@ -448,7 +554,7 @@ class GenericTrackerPage extends KH.Page {
         const note = this.groupNote(view.storeId, section.id, groupName);
         if (note) {
           const noteRow = el("tr"), noteCell = el("td", "gnote");
-          noteCell.colSpan = cols.length + leadCount + 1;
+          noteCell.colSpan = cols.length + leadCount + 1 + (scoring ? 2 : 0);
           noteCell.style.borderBottom = "1px solid var(--line)";
           noteCell.innerHTML = fmtText(note);
           noteRow.appendChild(noteCell);
@@ -494,6 +600,7 @@ class GenericTrackerPage extends KH.Page {
         const checkbox = el("input", "chk");
         checkbox.type = "checkbox"; checkbox.checked = done;
         if (auto && !store[index]) { checkbox.disabled = true; checkbox.title = this.autoTip(auto); }
+        else if (scoring) checkbox.addEventListener("change", () => this.toggleScored(store, index));
         else if (item.gives) checkbox.addEventListener("change", () => this.toggleWithGives(store, index, item));
         else checkbox.addEventListener("change", () => this.toggleCheck(store, index));
         cell.appendChild(checkbox);
@@ -507,6 +614,7 @@ class GenericTrackerPage extends KH.Page {
         else html = fmtText(value);   // enables {{icon}} / [[text|tip]] / [text](url) in any column
         row.appendChild(el("td", null, html));
       });
+      if (scoring) this.scoreCells(row, section, store, index, item, planStars);
       if (section.trophies && this.game.trophyAuto) {
         const ref = this.game.trophyAuto[item.name];
         let html = "";
