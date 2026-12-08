@@ -7,9 +7,12 @@
    The value SHAPES are the site's save-file format and must stay
    backward compatible:
      TrackerStore  { <sectionId>: { <itemIndex>: true|number,
-                                    "<itemIndex>::<checkId>": true } }
+                                    "<itemIndex>::<checkId>": true,
+                                    "<itemIndex>::score": number,
+                                    plan: [codeKey...] } }
                    (numbers are counter values; a legacy `true` in a
-                   counter section means "full")
+                   counter section means "full"; ::score and plan
+                   belong to score sections, see section.score)
      BbsStore      { shared: {<section>: {i:true}},
                      missions: { done: {"i-char":true}, rank: {...} },
                      terra|ventus|aqua: {<section>: {i:true}} }

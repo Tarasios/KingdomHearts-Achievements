@@ -61,6 +61,17 @@
       if (raw === true) return this.itemMax(item);
       return Math.min(Math.max(+raw || 0, 0), this.itemMax(item));
     }
+    /* Score sections (section.score, e.g. KH3 PRO Code merits): an item's
+       index key means "beaten" and "<i>::score" holds the points actually
+       earned (a number; 0 is a real score). Beaten with no score recorded
+       counts as full marks (item[score.max]) — what a tick meant before
+       scores existed, so old saves keep their totals. */
+    scoreKey(index) { return index + "::score"; }
+    itemScore(section, store, index, item) {
+      if (!store[index]) return 0;
+      const max = +item[section.score.max] || 0, raw = store[this.scoreKey(index)];
+      return (typeof raw === "number" && isFinite(raw)) ? Math.min(Math.max(raw, 0), max) : max;
+    }
     /* Items tagged c only count/show for that character; with no charId
        filter (dashboard/overall totals) everything counts. */
     itemVisible(item, charId) { return !item.c || !charId || item.c === charId; }
@@ -243,7 +254,9 @@
         if (ref.check !== undefined && checkIndex < 0) return;
         if (ref.check !== undefined && checkObj && !this.checkApplies(item, checkObj)) return;   // skip items that lack this form
         const weight = ref.sum ? (+item[ref.sum] || 0) : 1;
-        total += weight; if (itemDone(item, index)) done += weight;
+        // Summing a score section's max field counts what was really earned.
+        const scored = ref.sum && section.score && section.score.max === ref.sum;
+        total += weight; if (itemDone(item, index)) done += scored ? this.itemScore(section, store, index, item) : weight;
       });
       return [done, total];
     }
