@@ -930,32 +930,32 @@
       {
         "name": "Potion",
         "area": "Mount Olympus: Cliff Ascent",
-        "where": "Break the column in the mountain to reveal a secret area"
+        "where": "In a hidden cave on the way up, 3 chests (break the column to open it)"
       },
       {
         "name": "Panacea",
         "area": "Mount Olympus: Cliff Ascent",
-        "where": "Break the column in the mountain to reveal a secret area"
+        "where": "In a hidden cave on the way up, 3 chests (break the column to open it)"
       },
       {
         "name": "Ability Ring",
         "area": "Mount Olympus: Cliff Ascent",
-        "where": "Break the column in the mountain to reveal a secret area"
+        "where": "In a hidden cave on the way up, 3 chests (break the column to open it)"
       },
       {
         "name": "Bronze Necklace",
         "area": "Mount Olympus: Cliff Ascent",
-        "where": "In the mountains, down from the lucky emblem"
+        "where": "On a ledge below Lucky Emblem #7"
       },
       {
         "name": "Potion",
         "area": "Mount Olympus: Cliff Ascent",
-        "where": "On a ledge in the upper side"
+        "where": "Drop left from the Bronze Necklace ledge and go through a small cave; on a hill"
       },
       {
         "name": "AP Boost",
         "area": "Mount Olympus: Cliff Ascent",
-        "where": "On a ledge near the Zeus statue"
+        "where": "Run up the wall left of the giant Zeus statue"
       },
       {
         "name": "Map: Mount Olympus",
@@ -965,47 +965,47 @@
       {
         "name": "AP Boost",
         "area": "Mount Olympus: Mountainside",
-        "where": "On a ledge near the wall that you climb during the Rock Titan battle"
+        "where": "Drop down the left side after climbing the wall in the first Rock Titan encounter"
       },
       {
         "name": "Fluorite",
         "area": "Mount Olympus: Summit",
-        "where": "In the area where you fight the Rock Titan, in the left side of a split path"
+        "where": "Take the left path where it splits after the Rock Titan fight"
       },
       {
         "name": "Hi-Ether",
         "area": "Mount Olympus: Mountainside",
-        "where": "In the area where you fight the Rock Titan, on a ledge"
+        "where": "Climb the wall on the left side of the cave after the first Rock Titan climb"
       },
       {
         "name": "AP Boost",
         "area": "Thebes: Alleyway",
-        "where": "On a ledge"
+        "where": "Run up a wall to a grassy patch above the alley"
       },
       {
         "name": "Potion",
         "area": "Thebes: Alleyway",
-        "where": "In a waterway"
+        "where": "Behind a cracked wall in the waterway below"
       },
       {
         "name": "Fluorite",
         "area": "Thebes: Agora",
-        "where": "Climb the stairs with the lucky emblem"
+        "where": "At the top of the stairs with Lucky Emblem #3"
       },
       {
         "name": "Ether",
         "area": "Thebes: The Big Olive",
-        "where": "Take the left path during the Trinity Sled section"
+        "where": "In the small herb garden next to Lucky Emblem #2"
       },
       {
         "name": "Mega-Potion",
         "area": "Thebes: The Big Olive",
-        "where": "In an area filled with Popcat Heartless"
+        "where": "On top of a Free Run wall, where the Popcat Heartless are"
       },
       {
         "name": "Magic Ring",
         "area": "Thebes: Gardens",
-        "where": "In a hidden section that can be accessed by taking down the gladiator statue"
+        "where": "Knock over the big Hercules statue to reveal it"
       },
       {
         "name": "Ether",
@@ -1030,7 +1030,7 @@
       {
         "name": "Potion",
         "area": "Thebes: Overlook",
-        "where": "After the Trinity Sled section"
+        "where": "Up on the rooftops"
       },
       {
         "name": "Map: Thebes",
@@ -1075,7 +1075,7 @@
       {
         "name": "Potion",
         "area": "Realm of the Gods: Corridors",
-        "where": "On a platform in the area where you use the Flowmotion to go upwards"
+        "where": "On the first platform you Airstep to"
       },
       {
         "name": "Map: The Neighborhood",
@@ -1090,17 +1090,17 @@
       {
         "name": "Fluorite",
         "area": "Tram Common",
-        "where": "Across the Underground Conduit entrance"
+        "where": "Break the boxes at a dead end by the Underground Conduit entrance"
       },
       {
         "name": "Fluorite",
         "area": "Tram Common",
-        "where": "On the roof of a building"
+        "where": "On the roof of the tallest building in the middle"
       },
       {
         "name": "Hi-Potion",
         "area": "Tram Common",
-        "where": "On a ledge near the restaurant"
+        "where": "Run up the wall left of the bistro; on a balcony"
       },
       {
         "name": "Refocuser",
@@ -1130,577 +1130,577 @@
       {
         "name": "Map: Andy's House",
         "area": "Andy's House",
-        "where": ""
+        "where": "Next to the Moogle Shop"
       },
       {
         "name": "Elixir",
         "area": "Andy's House",
-        "where": ""
+        "where": "Climb out the window to the garage roof; dive-attack the red toolbox below"
       },
       {
         "name": "Mythril Gem",
         "area": "Andy's House",
-        "where": ""
+        "where": "On the top shelf left of Andy's door, on a box of Building Bricks"
       },
       {
         "name": "Fluorite",
         "area": "Andy's House",
-        "where": ""
+        "where": "Under Andy's bed"
       },
       {
         "name": "Map: Galaxy Toys",
         "area": "Main Floor: 1F",
-        "where": ""
+        "where": "Inside the giant gumball machine, just past the prize slot"
       },
       {
         "name": "Petite Ribbon",
         "area": "Main Floor: 1F",
-        "where": ""
+        "where": "On the Exit sign balcony; drop onto it from the 3F railing"
       },
       {
         "name": "Potion",
         "area": "Main Floor: 3F",
-        "where": ""
+        "where": "Ride the green rail to the top; on your right as you land"
       },
       {
         "name": "Strength Boost",
         "area": "Action Figures",
-        "where": ""
+        "where": "Win the Rumblin' Time robot game on the counter"
       },
       {
         "name": "Ether",
         "area": "Action Figures",
-        "where": ""
+        "where": "On the shelf between the three AirDroid toys"
       },
       {
         "name": "Soldier's Earring",
         "area": "Action Figures",
-        "where": ""
+        "where": "On top of the big SALE display; jump from the spinning ceiling toy"
       },
       {
         "name": "Refocuser",
         "area": "Lower Vents",
-        "where": ""
+        "where": "At the first fan, float to the middle vent; side passage on the left"
       },
       {
         "name": "Ether",
         "area": "Lower Vents",
-        "where": ""
+        "where": "At the first fan, ride to the top vent on the right; in the room after the ambush"
       },
       {
         "name": "Taxi Troubles",
         "area": "Lower Vents",
-        "where": ""
+        "where": "Next to the save point at the bottom of the vent slide"
       },
       {
         "name": "Gold Amulet",
         "area": "Babies & Toddlers: Dolls",
-        "where": ""
+        "where": "From the Upper Vents exit, climb the next ledge; end of the corridor on the right"
       },
       {
         "name": "Mage's Staff+",
         "area": "Babies & Toddlers: Dolls",
-        "where": ""
+        "where": "Bounce on the frog toy by the registers; at the feet of the two Julia dolls"
       },
       {
         "name": "Fluorite",
         "area": "Babies & Toddlers: Dolls",
-        "where": ""
+        "where": "On the last hanging shelf above the room (bounce up from the Bouncy Pets display)"
       },
       {
         "name": "Fire Bangle",
         "area": "Babies & Toddlers: Dolls",
-        "where": ""
+        "where": "Inside the open dollhouse"
       },
       {
         "name": "Hi-Ether",
         "area": "Babies & Toddlers: Outdoors",
-        "where": ""
+        "where": "Run up the parents' viewing stand; at the base of the blue roof"
       },
       {
         "name": "Abas Chain",
         "area": "Babies & Toddlers: Outdoors",
-        "where": ""
+        "where": "Break the Wood Blocks display in the back-left corner"
       },
       {
         "name": "Ability Ring+",
         "area": "Video Games",
-        "where": ""
+        "where": "Behind the register counters"
       },
       {
         "name": "Fluorite",
         "area": "Kid Korral",
-        "where": ""
+        "where": "Through the patterned tubes; in a nook left of the second punching bag"
       },
       {
         "name": "Potion",
         "area": "Kid Korral",
-        "where": ""
+        "where": "Deep in the yellow area, behind the climbing ropes (on foot, not in a mech)"
       },
       {
         "name": "Buster Ring",
         "area": "Kid Korral",
-        "where": ""
+        "where": "In the walled-off robot room by the ball pit, back-right corner"
       },
       {
         "name": "The Barnyard Battle",
         "area": "Kid Korral",
-        "where": ""
+        "where": "Straight ahead as you exit the blue/white/yellow tube"
       },
       {
         "name": "Thunder Trinket",
         "area": "Kid Korral",
-        "where": ""
+        "where": "Buried in the ball pit (swing on the pole to clear the balls)"
       },
       {
         "name": "Fire Cufflink",
         "area": "Main Floor: 2F",
-        "where": ""
+        "where": "On top of the giant blender in the Drink Factory lounge"
       },
       {
         "name": "Hi-Refocuser",
         "area": "Main Floor: 1F",
-        "where": ""
+        "where": "On the back counter behind the registers, under the 1F directory"
       },
       {
         "name": "Mythril Stone",
         "area": "Babies & Toddlers: Outdoors",
-        "where": ""
+        "where": "On top of the slide play set left of the entrance"
       },
       {
         "name": "Mickey Cuts Up",
         "area": "Main Floor: 3F",
-        "where": ""
+        "where": "Ride the green rail to the top; on your left as you land"
       },
       {
         "name": "Mask Rosette",
         "area": "Tower",
-        "where": ""
+        "where": "Follow the river away from the waterfall to a small landing"
       },
       {
         "name": "Elven Bandanna",
         "area": "Hills",
-        "where": ""
+        "where": "Swing from the glowing branch to a hidden ledge (or use High Jump)"
       },
       {
         "name": "Wind Fan",
         "area": "Hills",
-        "where": ""
+        "where": "Hug the right edge of the tree area and climb the ledges"
       },
       {
         "name": "Bronze Amulet",
         "area": "Hills",
-        "where": ""
+        "where": "Follow the rabbits after saving them from the Heartless"
       },
       {
         "name": "Panacea",
         "area": "Hills",
-        "where": ""
+        "where": "Behind a thick tree with bushes, on the path toward Corona"
       },
       {
         "name": "Potion",
         "area": "Hills",
-        "where": ""
+        "where": "Behind a fallen tree trunk, left of the save point"
       },
       {
         "name": "Map: The Forest (1/2)",
         "area": "Hills",
-        "where": ""
+        "where": "At the base of the tree on your right at the start"
       },
       {
         "name": "Refocuser",
         "area": "Hills",
-        "where": ""
+        "where": "In the grass across the small lake"
       },
       {
         "name": "Camping Out",
         "area": "Hills",
-        "where": ""
+        "where": "In a cave behind some rocks, keeping left from the start"
       },
       {
         "name": "Map: The Forest (2/2)",
         "area": "Marsh",
-        "where": ""
+        "where": "Behind the rocky hill in the middle of the swamp"
       },
       {
         "name": "Potion",
         "area": "Marsh",
-        "where": ""
+        "where": "On a ledge behind the second big rock in the marsh"
       },
       {
         "name": "Shadow Anklet",
         "area": "Marsh",
-        "where": ""
+        "where": "Swim up a narrow side channel on the left; on a small landing"
       },
       {
         "name": "Mage's Earring",
         "area": "Wetlands",
-        "where": ""
+        "where": "Jump the gap from the wall top after the third Rapunzel swing (Aero/High Jump)"
       },
       {
         "name": "Aero Cufflink",
         "area": "Wetlands",
-        "where": ""
+        "where": "Dive-attack the big rock below the ledges past the glowing rock"
       },
       {
         "name": "Defense Belt",
         "area": "Wetlands",
-        "where": ""
+        "where": "Below the glowing rock after the second Rapunzel swing"
       },
       {
         "name": "Damascus",
         "area": "Wetlands",
-        "where": ""
+        "where": "In the cave, climb the right wall and drop to the ledge opposite"
       },
       {
         "name": "Mythril Stone",
         "area": "Wetlands",
-        "where": ""
+        "where": "In the cave, up the right-hand path to a dead end"
       },
       {
         "name": "Ether",
         "area": "Wetlands",
-        "where": ""
+        "where": "Up a side path left of the rock archway toward Corona"
       },
       {
         "name": "Damascus",
         "area": "Marsh",
-        "where": ""
+        "where": "Run up the wall by the sign pointing to Corona"
       },
       {
         "name": "AP Boost",
         "area": "Shore",
-        "where": ""
+        "where": "Straight ahead as you enter from the Thoroughfare"
       },
       {
         "name": "Hi-Ether",
         "area": "Wildflower Clearing",
-        "where": ""
+        "where": "Up the hill left of the big tree by the save point, through the bushes"
       },
       {
         "name": "The Wayward Canary",
         "area": "Wildflower Clearing",
-        "where": ""
+        "where": "Hug the left wall; at the base of the third tree"
       },
       {
         "name": "Magic Boost",
         "area": "Thoroughfare",
-        "where": ""
+        "where": "In a nook right of the royal mural; Perform at the barrel to move the crowd"
       },
       {
         "name": "The Karnival Kid",
         "area": "Thoroughfare",
-        "where": ""
+        "where": "Surrounded by a crowd near the save point; Perform at the barrel to move them"
       },
       {
         "name": "Ether",
         "area": "Thoroughfare",
-        "where": ""
+        "where": "At the top of the stairs just left of the save point archway"
       },
       {
         "name": "Sea Bass en Papillote+",
         "area": "Wharf",
-        "where": ""
+        "where": "At the end of the dock at the bottom of those stairs"
       },
       {
         "name": "Rune Ring",
         "area": "Wharf",
-        "where": ""
+        "where": "At the top of the spiral stairs around the small tower"
       },
       {
         "name": "Hi-Potion",
         "area": "Wharf",
-        "where": ""
+        "where": "Break the pile of boxes and barrels before the lighthouse"
       },
       {
-        "name": "Map: Monster's, Inc.",
+        "name": "Map: Monsters, Inc.",
         "area": "Lobby & Offices",
-        "where": ""
+        "where": "At the dead end of the hallway from the start"
       },
       {
         "name": "Hi-Potion",
         "area": "Lobby & Offices",
-        "where": ""
+        "where": "Left from the save room, behind tanks at the dead end"
       },
       {
         "name": "Technician's Ring+",
         "area": "Laugh Floor",
-        "where": ""
+        "where": "Behind the reception desk (jump in through the window)"
       },
       {
         "name": "Refocuser",
         "area": "Laugh Floor",
-        "where": ""
+        "where": "At the back left of the room full of desks and doors"
       },
       {
         "name": "Fencer's Earring",
         "area": "Upper Level",
-        "where": ""
+        "where": "Turn around from Lucky Emblem #4; against the far wall"
       },
       {
         "name": "Star Shield+",
         "area": "Lower Level",
-        "where": ""
+        "where": "On the blue storage units on the right at the start"
       },
       {
         "name": "Hi-Potion",
         "area": "Service Area",
-        "where": ""
+        "where": "Behind a gray crate in the Door Vault save room"
       },
       {
-        "name": "Thunder Cuffling",
+        "name": "Thunder Cufflink",
         "area": "Service Area",
-        "where": ""
+        "where": "Inside the elevator next to Lucky Emblem #3 (after the story)"
       },
       {
         "name": "Map: The Factory",
         "area": "Basement",
-        "where": ""
+        "where": "Straight ahead, just before the staircase"
       },
       {
         "name": "How to Play Golf",
         "area": "Ground Floor",
-        "where": ""
+        "where": "Take the path left of the stairs past the elevator (opens after the story)"
       },
       {
         "name": "Damascus",
         "area": "Ground Floor",
-        "where": ""
+        "where": "Where the first assembly line curves right, behind a big crate"
       },
       {
         "name": "Umbrella Rosette",
         "area": "Ground Floor",
-        "where": ""
+        "where": "On a short stack of boxes by the save point"
       },
       {
         "name": "Hi-Potion",
         "area": "Second Floor",
-        "where": ""
+        "where": "Go left at the arrow on the first assembly line; behind a crate"
       },
       {
         "name": "Valor Ring",
         "area": "Second Floor",
-        "where": ""
+        "where": "Between boxes on a stack by the storage room's exit"
       },
       {
         "name": "Firefighter Rosette",
         "area": "Accessway",
-        "where": ""
+        "where": "By the blue boxes next to the Moogle Shop"
       },
       {
         "name": "Fira Bangle",
         "area": "Accessway",
-        "where": ""
+        "where": "Behind a fire in the southwest of the burning yard (put it out with Water)"
       },
       {
         "name": "Damascus",
         "area": "Accessway",
-        "where": ""
+        "where": "Grind the pipe after the scaffold wall run; straight ahead, before the stairs"
       },
       {
         "name": "Ether",
         "area": "Tank Yard",
-        "where": ""
+        "where": "Climb the blue crates by the blue tarp in the save room"
       },
       {
         "name": "Mickey's Circus",
         "area": "Tank Yard",
-        "where": ""
+        "where": "Inside a crate in the save room; attack as you drop in (crane back up to retry)"
       },
       {
         "name": "Mega-Ether",
         "area": "Vault Passage",
-        "where": ""
+        "where": "Under the stairs by a big gas tank, before the green passage"
       },
       {
         "name": "Megalixir",
         "area": "Vault Passage",
-        "where": ""
+        "where": "In the nook by those stairs that was on fire (after the story)"
       },
       {
         "name": "Hi-Refocuser",
         "area": "Accessway",
-        "where": ""
+        "where": "By the doorway of the small office near Lucky Emblem #9"
       },
       {
         "name": "Map: The North Mountain",
         "area": "Treescape",
-        "where": ""
+        "where": "Behind the Moogle Shop at the start"
       },
       {
         "name": "Blizzard Choker",
         "area": "Treescape",
-        "where": ""
+        "where": "On a boulder north of the save point, before the path narrows"
       },
       {
         "name": "Damascus",
         "area": "Treescape",
-        "where": ""
+        "where": "Behind four snowy bushes along the narrow path"
       },
       {
         "name": "Elixir",
         "area": "Gorge",
-        "where": ""
+        "where": "Airstep across the icicles from the cliff above the Guardian's Belt"
       },
       {
         "name": "Guardian's Belt",
         "area": "Gorge",
-        "where": ""
+        "where": "Up two Free Run walls, behind the pot-like enemies in a nook"
       },
       {
         "name": "Force Ring",
         "area": "Snowfield",
-        "where": ""
+        "where": "Jump to the sloped ledge next to Lucky Emblem #9"
       },
       {
         "name": "Mickey's Kitten Catch",
         "area": "Snowfield",
-        "where": ""
+        "where": "In a nook behind a big rock, up the path right of the big clearing"
       },
       {
         "name": "The Klondike Kid",
         "area": "Treescape",
-        "where": ""
+        "where": "Drop off the edge on the way to the Gorge; dive-attack the ice block"
       },
       {
         "name": "Orichalcum",
         "area": "Snowfield",
-        "where": ""
+        "where": "Drop down three walls south of the save point; dive-attack the ice chunk"
       },
       {
         "name": "Map: The Labyrinth of Ice",
         "area": "Middle Tier",
-        "where": ""
+        "where": "Break the ice wall on the left and drop down"
       },
       {
         "name": "Dark Anklet",
         "area": "Upper Tier",
-        "where": ""
+        "where": "Take the south rail from the first Upper Tier room; left of 2 chests"
       },
       {
         "name": "Snowman Rosette",
         "area": "Middle Tier",
-        "where": ""
+        "where": "Break the ice wall right of the staircase; climb the rocks at the back"
       },
       {
         "name": "Damascus",
         "area": "Upper Tier",
-        "where": ""
+        "where": "Next to the Dark Anklet"
       },
       {
         "name": "Barnyard Sports",
         "area": "Lower Tier",
-        "where": ""
+        "where": "Spin both pillars in the save room, then go up the northeast path"
       },
       {
         "name": "Blizzard Cufflink",
         "area": "Middle Tier",
-        "where": ""
+        "where": "Jump to the upper rail midway along the rail past Lucky Emblem #4; drop to the ledge"
       },
       {
         "name": "Hi-Potion",
         "area": "Valley of Ice",
-        "where": ""
+        "where": "In a small nook up a path just north of the save point"
       },
       {
         "name": "Refocuser",
         "area": "Valley of Ice",
-        "where": ""
+        "where": "In the eastern part of the center area"
       },
       {
         "name": "Hi-Ether",
         "area": "Valley of Ice",
-        "where": ""
+        "where": "In a nook on the left of the southwest path"
       },
       {
         "name": "Blizzara Choker",
         "area": "Valley of Ice",
-        "where": ""
+        "where": "Climb the left path in the clearing and Doubleflight across the gap"
       },
       {
         "name": "AP Boost",
         "area": "Valley of Ice",
-        "where": ""
+        "where": "Doubleflight across the gap before heading west; around the corner"
       },
       {
         "name": "Mega-Ether",
         "area": "Frozen Wall",
-        "where": ""
+        "where": "Down a Free Run wall left of the gust clearing, on the southern cliff"
       },
       {
         "name": "Silver Amulet",
         "area": "Frozen Wall",
-        "where": ""
+        "where": "Up the rocks right of the gust clearing; in a cave above a Free Run wall"
       },
       {
         "name": "Magician's Wand+",
         "area": "Frozen Wall",
-        "where": ""
+        "where": "Run diagonally right up the big Free Run wall to a high ledge"
       },
       {
         "name": "Slayer's Earring",
         "area": "Foothills",
-        "where": ""
+        "where": "Up the rocks on the left in the blizzard area (easier after the story)"
       },
       {
         "name": "Damascus",
         "area": "Foothills",
-        "where": ""
+        "where": "Next to a rock at the end of the first blizzard area"
       },
       {
         "name": "Master's Ring",
         "area": "Huddled Isles",
-        "where": ""
+        "where": "In a caged room inside the broken sunken ship past the jellyfish (3 chests)"
       },
       {
         "name": "Adamantite",
         "area": "Undersea Cavern",
-        "where": ""
+        "where": "Break the crates past the orange coral (right-hand path)"
       },
       {
         "name": "Orichalcum",
         "area": "Undersea Cavern",
-        "where": ""
+        "where": "At the end of the jellyfish tunnel off the left wall"
       },
       {
         "name": "Fishin' Frenzy",
         "area": "Undersea Cavern",
-        "where": ""
+        "where": "Past the jellyfish tunnel, at the end of the narrow passage straight ahead"
       },
       {
         "name": "Damascus",
         "area": "Isla de los Mástiles",
-        "where": ""
+        "where": "Cross the island and swim to the end of the inlet (3 chests)"
       },
       {
         "name": "Silver Necklace",
         "area": "Isla de los Mástiles",
-        "where": ""
+        "where": "Dive-attack the X crate below the ledges right of the second wall"
       },
       {
         "name": "Cosmic Arts",
         "area": "Ship's End",
-        "where": ""
+        "where": "Inside the sunken ships below the upright stern (2 chests)"
       },
       {
         "name": "Mega-Ether",
         "area": "Ship's End",
-        "where": ""
+        "where": "Inside the sunken ships below the upright stern (2 chests)"
       },
       {
         "name": "Electrum",
         "area": "Isla Verdemontaña",
-        "where": ""
+        "where": "Run up the cliff face across the open area; at the top"
       },
       {
         "name": "Cast Out to Sea",
         "area": "Isla Verdemontaña",
-        "where": ""
+        "where": "Dive-attack the big crate on the beach from the end of the right-hand clifftop path"
       },
       {
         "name": "Electrum",
         "area": "Sandbar Isle",
-        "where": ""
+        "where": "On a mossy rock in the hidden spring behind the island (needs Doubleflight)"
       },
       {
         "name": "Orichalcum+",
@@ -1710,432 +1710,432 @@
       {
         "name": "Beach Party",
         "area": "Confinement Isle",
-        "where": ""
+        "where": "On the beach; opening it starts an ambush"
       },
       {
         "name": "Yin-Yang Cufflink",
         "area": "The Gateway of Regret",
-        "where": ""
+        "where": "On a rock at the base of the stone archway"
       },
       {
         "name": "Ocean Heartbinder",
         "area": "Undersea Cavern",
-        "where": ""
+        "where": "On the seabed where you beat the Lightning Angler"
       },
       {
         "name": "Acrisius",
         "area": "Horseshoe Island",
-        "where": ""
+        "where": "On the beach by the big central rock (5 chests)"
       },
       {
         "name": "Map: Isla de los Mástiles",
         "area": "Isla de los Mástiles",
-        "where": ""
+        "where": "At the dead end of the cave at the back of the beach"
       },
       {
         "name": "Map: Ship's End",
         "area": "Ship's End",
-        "where": ""
+        "where": "On a sunken ship to the right of the upright stern"
       },
       {
         "name": "Map: Sandbar Isle",
         "area": "Sandbar Isle",
-        "where": ""
+        "where": "On the big rock with three barrels"
       },
       {
         "name": "Map: Huddled Isles",
         "area": "Huddled Isles",
-        "where": ""
+        "where": "On your left at the start"
       },
       {
         "name": "Panacea",
         "area": "Huddled Isles",
-        "where": ""
+        "where": "In a caged room inside the broken sunken ship past the jellyfish (3 chests)"
       },
       {
         "name": "Mega-Potion",
         "area": "Huddled Isles",
-        "where": ""
+        "where": "In a caged room inside the broken sunken ship past the jellyfish (3 chests)"
       },
       {
         "name": "Insulator Rosette",
         "area": "Isla de los Mástiles",
-        "where": ""
+        "where": "Cross the island and swim to the end of the inlet (3 chests)"
       },
       {
         "name": "Adamantite",
         "area": "Isla de los Mástiles",
-        "where": ""
+        "where": "Cross the island and swim to the end of the inlet (3 chests)"
       },
       {
         "name": "Orichalcum",
         "area": "Isla Verdemontaña",
-        "where": ""
+        "where": "Up the big cliff with ledges, along the left wall before the path splits"
       },
       {
         "name": "Hungry Crystal",
         "area": "Sandbar Isle",
-        "where": ""
+        "where": "In the rowboat wreck past the sunken anchor"
       },
       {
         "name": "Adamantite",
         "area": "Sandbar Isle",
-        "where": ""
+        "where": "On a small rock in the water, off the end of the rock by the save point"
       },
       {
         "name": "Damascus",
         "area": "Sandbar Isle",
-        "where": ""
+        "where": "On the seabed past the rocks between the trees and the save point"
       },
       {
         "name": "Orichalcum",
         "area": "Sandbar Isle",
-        "where": ""
+        "where": "On the seabed beyond the barrel rock, facing the trees"
       },
       {
         "name": "Adamantite",
         "area": "Sandbar Isle",
-        "where": ""
+        "where": "On an underwater rock between the barrel rock and the trees"
       },
       {
         "name": "Electrum",
         "area": "Sandbar Isle",
-        "where": ""
+        "where": "In the Mickey-shaped cave in the hidden spring (2 chests)"
       },
       {
         "name": "Adamantite",
         "area": "Sandbar Isle",
-        "where": ""
+        "where": "In the Mickey-shaped cave in the hidden spring (2 chests)"
       },
       {
         "name": "Orichalcum",
         "area": "Sandbar Isle",
-        "where": ""
+        "where": "In the right-hand cave in the hidden spring (8 chests)"
       },
       {
         "name": "Storm Anchor+",
         "area": "Sandbar Isle",
-        "where": ""
+        "where": "In the right-hand cave in the hidden spring (8 chests)"
       },
       {
         "name": "Electrum",
         "area": "Sandbar Isle",
-        "where": ""
+        "where": "In the right-hand cave in the hidden spring (8 chests)"
       },
       {
         "name": "Orichalcum",
         "area": "Sandbar Isle",
-        "where": ""
+        "where": "In the right-hand cave in the hidden spring (8 chests)"
       },
       {
         "name": "Adamantite",
         "area": "Sandbar Isle",
-        "where": ""
+        "where": "In the right-hand cave in the hidden spring (8 chests)"
       },
       {
         "name": "Electrum",
         "area": "Sandbar Isle",
-        "where": ""
+        "where": "In the right-hand cave in the hidden spring (8 chests)"
       },
       {
         "name": "Adamantite",
         "area": "Sandbar Isle",
-        "where": ""
+        "where": "In the right-hand cave in the hidden spring (8 chests)"
       },
       {
         "name": "Hungry Crystal",
         "area": "Sandbar Isle",
-        "where": ""
+        "where": "In the right-hand cave in the hidden spring (8 chests)"
       },
       {
         "name": "Damascus",
         "area": "Horseshoe Island",
-        "where": ""
+        "where": "On the beach by the big central rock (5 chests)"
       },
       {
         "name": "Firaga Bangle",
         "area": "Horseshoe Island",
-        "where": ""
+        "where": "On the beach by the big central rock (5 chests)"
       },
       {
         "name": "Blizzaga Choker",
         "area": "Horseshoe Island",
-        "where": ""
+        "where": "On the beach by the big central rock (5 chests)"
       },
       {
         "name": "Chaos Anklet",
         "area": "Horseshoe Island",
-        "where": ""
+        "where": "On the beach by the big central rock (5 chests)"
       },
       {
         "name": "Celestriad",
         "area": "Docks",
-        "where": ""
+        "where": "In the Leviathan's crow's nest"
       },
       {
         "name": "Hi-Refocuser",
         "area": "Fort",
-        "where": ""
+        "where": "At the right end of the cannon balcony"
       },
       {
         "name": "Mickey's Prison Escape",
         "area": "Fort",
-        "where": ""
+        "where": "In the third prison cell"
       },
       {
         "name": "Sorcerer's Ring",
         "area": "Seaport",
-        "where": ""
+        "where": "Behind the waterfall up the stream (2 chests)"
       },
       {
         "name": "Hi-Potion",
         "area": "Seaport",
-        "where": ""
+        "where": "Left of the ramp down to the lower dock"
       },
       {
         "name": "Mega-Ether",
         "area": "Seaport",
-        "where": ""
+        "where": "Under the small bridge"
       },
       {
         "name": "Map: Port Royal Waters",
         "area": "Docks",
-        "where": ""
+        "where": "Ahead and to the right as you step off the dock"
       },
       {
         "name": "Tent",
         "area": "Settlement",
-        "where": ""
+        "where": "Across the rooftops from Couch & Breeches, on a pillar"
       },
       {
         "name": "Hi-Ether",
         "area": "Docks",
-        "where": ""
+        "where": "At the back of an alley at the end of the street left of the docks"
       },
       {
         "name": "Elixir",
         "area": "Docks",
-        "where": ""
+        "where": "In a rowboat wreck under the jellyfish, off the end of the dock"
       },
       {
         "name": "Mega-Potion",
         "area": "Settlement",
-        "where": ""
+        "where": "Break the boxes and barrels by a palm tree behind the buildings"
       },
       {
         "name": "Ether",
         "area": "Seaport",
-        "where": ""
+        "where": "Behind the waterfall up the stream (2 chests)"
       },
       {
         "name": "Aegis Chain",
         "area": "Central District",
-        "where": ""
+        "where": "On the rounded skyscraper's roof, by the pillar under the landing pads"
       },
       {
         "name": "Skill Ring+",
         "area": "South District",
-        "where": ""
+        "where": "In a gap high on a building's south face, just south of the parking lot"
       },
       {
         "name": "Map: The City",
         "area": "South District",
-        "where": ""
+        "where": "On your left as you arrive"
       },
       {
         "name": "Hi-Refocuser",
         "area": "South District",
-        "where": ""
+        "where": "Under the highway on-ramp at the far northwest"
       },
       {
         "name": "AP Boost",
         "area": "North District",
-        "where": ""
+        "where": "Behind cardboard boxes, east along the south side of the railway"
       },
       {
         "name": "Electrum",
         "area": "North District",
-        "where": ""
+        "where": "On the lattice of the narrow building the highway loops around"
       },
       {
         "name": "Phantom Ring",
         "area": "South District",
-        "where": ""
+        "where": "In a doorway just south of the map chest"
       },
       {
         "name": "AP Boost",
         "area": "Central District",
-        "where": ""
+        "where": "Between two AC units on the roof of the building between the two west exits"
       },
       {
         "name": "Mega-Ether",
         "area": "Central District",
-        "where": ""
+        "where": "On the lower roof on the north side of the large blue building"
       },
       {
         "name": "Adamantite",
         "area": "North District",
-        "where": ""
+        "where": "At the base of the monorail building, south side of the railway"
       },
       {
         "name": "Mega-Potion",
         "area": "South District",
-        "where": ""
+        "where": "Airstep to the top of the round billboard by the chef statue (3 chests)"
       },
       {
         "name": "Thundaga Trinket",
         "area": "South District",
-        "where": ""
+        "where": "Airstep to the top of the round billboard by the chef statue (3 chests)"
       },
       {
         "name": "Elixir",
         "area": "North District",
-        "where": ""
+        "where": "By a vending machine under the railway, far west"
       },
       {
         "name": "Storm Fan",
         "area": "North District",
-        "where": ""
+        "where": "On the roof of the farthest northwest building"
       },
       {
         "name": "AP Boost",
         "area": "North District",
-        "where": ""
+        "where": "On a roof just north across the railway"
       },
       {
         "name": "Magic Boost",
         "area": "Central District",
-        "where": ""
+        "where": "On a low overhang over the street, south of a short row of buildings"
       },
       {
         "name": "Hi-Ether",
         "area": "Central District",
-        "where": ""
+        "where": "On the north end of the lower roof of the eastern row of west-side buildings"
       },
       {
         "name": "Mega-Ether",
         "area": "South District",
-        "where": ""
+        "where": "Airstep to the top of the round billboard by the chef statue (3 chests)"
       },
       {
         "name": "Nirvana+",
         "area": "North District",
-        "where": ""
+        "where": "Airstep to the peak of the narrow building the highway loops around"
       },
       {
         "name": "AP Boost",
         "area": "South District",
-        "where": ""
+        "where": "At street level under the walkway at the far south"
       },
       {
         "name": "Damascus",
         "area": "South District",
-        "where": ""
+        "where": "On the right, just past the building south of the map chest"
       },
       {
         "name": "Adamantite",
         "area": "North District",
-        "where": ""
+        "where": "In the parking lot by the narrow building, southeast corner"
       },
       {
-        "name": "Divine Bandana",
+        "name": "Divine Bandanna",
         "area": "Central District",
-        "where": ""
+        "where": "Between two vending machines in the large blue building's dark entryway"
       },
       {
         "name": "Hi-Refocuser",
         "area": "Central District",
-        "where": ""
+        "where": "Behind two billboards on the large blue building's northwest ledge"
       },
       {
         "name": "Star Charm",
         "area": "Central District",
-        "where": ""
+        "where": "On the lowest crossbeam of a highway pillar, north end"
       },
       {
         "name": "Electrum",
         "area": "Central District",
-        "where": ""
+        "where": "Drop into a gap in the middle of a short row of buildings"
       },
       {
         "name": "Buster Band",
         "area": "South District",
-        "where": ""
+        "where": "On a beam under the chef statue"
       },
       {
         "name": "Magic Boost",
         "area": "North District",
-        "where": ""
+        "where": "On a narrow ledge just above the railway tunnel's west entrance"
       },
       {
         "name": "Strength Boost",
         "area": "North District",
-        "where": ""
+        "where": "Over some boxes and pallets in the alley by the Damascus"
       },
       {
         "name": "Midnight Anklet",
         "area": "Central District",
-        "where": ""
+        "where": "On the other side of the pillar from the Aegis Chain"
       },
       {
         "name": "Mega-Potion",
         "area": "South District",
-        "where": ""
+        "where": "On a roof walled in by billboards"
       },
       {
         "name": "Damascus",
         "area": "North District",
-        "where": ""
+        "where": "In a nook on the east side of an alley, near the railway"
       },
       {
         "name": "AP Boost",
         "area": "North District",
-        "where": ""
+        "where": "On a narrow ledge two roofs above the railway tunnel's west entrance"
       },
       {
         "name": "Mickey's Mechanical Man",
         "area": "Central District",
-        "where": ""
+        "where": "On a helipad"
       },
       {
         "name": "How to Play Baseball",
         "area": "South District",
-        "where": ""
+        "where": "On the roof above the billboard-walled roof"
       },
       {
         "name": "Mickey Steps Out",
         "area": "South District",
-        "where": ""
+        "where": "In the round ad under the highway's bend; dive-attack it from a street light"
       },
       {
         "name": "Map: The Badlands",
         "area": "The Badlands",
-        "where": "Ahead of first battleground"
+        "where": "At the entrance to the cave with the Badlands save point"
       },
       {
         "name": "Cosmic Belt",
         "area": "The Badlands",
-        "where": "Near the save point"
+        "where": "Inside the Badlands save point cave, behind a tall rock pillar"
       },
       {
         "name": "Map: The Skein of Severance",
         "area": "The Skein of Severance",
-        "where": "Near the save point"
+        "where": "Next to the Moogle Shop at the Trail of Valediction"
       },
       {
         "name": "Megalixir",
         "area": "The Skein of Severance",
-        "where": "Between battle areas"
+        "where": "From the Trail of Valediction, through the archway, then take two rights"
       },
       {
         "name": "Mega-Potion",
         "area": "The Skein of Severance",
-        "where": "Before Twist of Isolation"
+        "where": "In the corridor just before the Twist of Isolation save point"
       },
       {
         "name": "Mega-Ether",
         "area": "The Skein of Severance",
-        "where": "Between battle areas"
+        "where": "From the Twist of Isolation, through the archway, then take two lefts"
       },
       {
         "name": "Orichalcum+",
@@ -2155,12 +2155,12 @@
       {
         "name": "Megalixir",
         "area": "Breezy Quarter",
-        "where": "On a ledge in front of the chest with Map: Breezy Quarter, close to the railway mechanism"
+        "where": "On a ledge facing the Breezy Quarter map chest, by the railway mechanism"
       },
       {
         "name": "Tarte aux Fruits+",
         "area": "Breezy Quarter",
-        "where": "Go to the underground waterway, take the hallway that ends with a closed door and hit the chainweel to open it; go into that room and run up the wall until you the upper side of the tower, where the chest lies"
+        "where": "In the waterway, hit the chain wheel to open the closed door; run up the tower wall to the top"
       },
       {
         "name": "Wellspring Crystal",
