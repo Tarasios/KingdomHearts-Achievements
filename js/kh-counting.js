@@ -79,8 +79,8 @@
     /* ---------- cross-section auto-completion ----------
        game.autoChecks: [{from, check, to, map, toKey?}] — an item in the
        `to` section counts as done when the mapped `from` mission has its
-       `check` set. Returns the source mission's name (for the tooltip),
-       or null.
+       `check` set. Returns the source mission's name (for the tooltip) —
+       "src:<from>:<name>" when it has the same name as the item — or null.
        section.autoCount: {from, key} — a count milestone: an item whose
        `key` field holds a number N (or "all", or a name pattern "Blazing *" /
        "* Shard" meaning every matching item) counts as done once N items
@@ -132,7 +132,9 @@
             // A counter source (e.g. blueprint fragments per region) counts once maxed.
             const done = sourceSec.counter ? this.counterValue(sourceStore, sourceIndex, sourceItem) >= this.itemMax(sourceItem)
               : this.isChecked(sourceStore, sourceIndex, sourceSec, checkIndex);
-            if (done) return mission;
+            // Same-named source (e.g. a gummi treasure ticking the blueprint it
+            // is): tag the source section so the tooltip can name it.
+            if (done) return mission === item[rule.toKey || "name"] ? "src:" + rule.from + ":" + mission : mission;
           }
         }
       }

@@ -77,6 +77,13 @@ class GenericTrackerPage extends KH.Page {
       { textOf: (storeId, index, key, item) => this.cellText(storeId, index, key, item) });
 
     this.popover = new KH.Popover();
+    // In-page jump links ([text](#go:<section>:<index>), see fmtText).
+    document.addEventListener("click", event => {
+      const link = event.target.closest && event.target.closest("a.golink");
+      if (!link) return;
+      event.preventDefault();
+      this.goToRow(link.dataset.goSec, +link.dataset.goIndex);
+    });
     this.toaster = new KH.MilestoneToaster(() => this.currentMilestones());
     this.PANEL = {};
     this.activeTab = this.game.tabs[0].id;
@@ -215,7 +222,9 @@ class GenericTrackerPage extends KH.Page {
   /* Tooltip for an auto-completed row. A count milestone's source comes back
      as "sec:<sectionId>" and is shown as that section's title. */
   autoTip(auto) {
-    const source = String(auto).startsWith("sec:") ? this.translate('sec-' + String(auto).slice(4)) : auto;
+    const text = String(auto), src = /^src:([^:]+):(.*)$/.exec(text);
+    const source = text.startsWith("sec:") ? this.translate('sec-' + text.slice(4))
+      : src ? this.translate('sec-' + src[1]) + ": " + src[2] : auto;
     return this.format('gt-auto-tip', source);
   }
   entryCount(view) { return this.counter.entryCount(view); }
@@ -575,6 +584,7 @@ class GenericTrackerPage extends KH.Page {
         }
       }
       const row = el("tr", done ? "donerow" : null);
+      row.dataset.row = view.storeId + ":" + index;
       if (section.counter) {
         const max = this.itemMax(item), current = this.counterValue(store, index, item);
         const cell = el("td", "chkcell");
@@ -632,7 +642,7 @@ class GenericTrackerPage extends KH.Page {
         let html = "";
         if (ref) {
           const progress = this.trophyProgress(ref);
-          if (progress) {
+          if (progress && progress[1] > 1) {   // x / 1 says nothing the tick doesn't
             html = chip(progress[0], progress[1]);
             if (progress[1] >= 10000) html = html.replace(`${progress[0]} / ${progress[1]}`, `${progress[0].toLocaleString()} / ${progress[1].toLocaleString()}`);
           }
@@ -649,6 +659,62 @@ class GenericTrackerPage extends KH.Page {
   }
 
   /* ---------- page skeleton ---------- */
+  /* Jump to one row of a (non-variant) section: switch to its tab in the
+     Checklist view, unfold its section and group, clear the search, then
+     scroll to the row and flash it. A row hidden by "hide completed" is
+     still reached: that filter is lifted for the jump. */
+  goToRow(sectionId, index) {
+    const section = this.findSec(sectionId), tabId = this.tabOfSection(sectionId);
+    const item = section && (section.items || [])[index];
+    if (!item || !tabId) return;
+    const panel = this.PANEL[tabId];
+    if (panel) {
+      const state = panel.state, open = state.open || (state.open = {});
+      open["sec:" + sectionId] = true;
+      if (item.g) open["grp:" + sectionId + ":" + item.g] = true;
+      state.q = "";
+      const panelEl = document.getElementById("tab-" + tabId);
+      const search = panelEl && panelEl.querySelector('.toolbar input[type="text"]');
+      if (search) search.value = "";
+      if (state.hide && (this.sectionStore(sectionId)[index] || this.autoSource(section, item))) {
+        state.hide = false;
+        const hideBox = panelEl && panelEl.querySelector('.toolbar .hidelbl input');
+        if (hideBox) hideBox.checked = false;
+      }
+    }
+    if (this.tabJournalOn(tabId)) {
+      this.setTabJournal(tabId, false);
+      const seg = document.querySelectorAll(`#tab-${tabId} .viewseg .viewbtn`);
+      if (seg.length === 2) { seg[0].classList.add("on"); seg[1].classList.remove("on"); }
+    }
+    this.selectTab(tabId);
+    const row = document.querySelector(`#tab-${tabId} tr[data-row="${sectionId}:${index}"]`);
+    if (!row) return;
+    row.scrollIntoView({ block: "center", behavior: "smooth" });
+    row.classList.remove("goflash"); void row.offsetWidth; row.classList.add("goflash");
+  }
+
+  /* game.dashTrophies: the overview lists the trophy list itself, then one
+     bar per trophy that has real progress to track (its trophyAuto ref) —
+     done/not-done trophies (x / 1) are left out. Each links to the tab
+     holding the list the trophy counts. */
+  trophyDashRows(addRow) {
+    const trophySec = this.game.tabs.flatMap(tab => tab.sections).find(section => section.trophies);
+    if (!trophySec) return;
+    const trophyItems = trophySec.items || [];
+    const [tDone, tTotal] = this.entryCount({ section: trophySec, storeId: trophySec.id, items: trophyItems });
+    addRow(this.translate('sec-' + trophySec.id), this.tabOfSection(trophySec.id), tDone, tTotal);
+    const nameCol = (trophySec.cols || []).find(col => col.name) || { k: "name" };
+    trophyItems.forEach((item, index) => {
+      const ref = (this.game.trophyAuto || {})[item.name];
+      const progress = ref && this.trophyProgress(ref);
+      if (!progress || progress[1] <= 1) return;
+      const first = Array.isArray(ref) ? ref[0] : ref;
+      const sectionId = typeof first === "string" ? first : first && first.section;
+      addRow(this.cellText(trophySec.id, index, nameCol.k, item) || item.name, sectionId ? this.tabOfSection(sectionId) : null, progress[0], progress[1]);
+    });
+  }
+
   /* Switch to a tab by id (used by the tab buttons and the dashboard links). */
   selectTab(tabId) {
     if (!this.gameTabs().some(tab => tab.id === tabId)) return;
@@ -912,12 +978,10 @@ class GenericTrackerPage extends KH.Page {
       const dashBox = panel.dash;
       panel.dash.appendChild(el("div", "grp-title", fmtText(this.translate('gt-dash-title'))));
       const table = el("table", "dash-table");
-      table.innerHTML = `<thead><tr><th>${this.translate('gt-dash-section')}</th><th>${this.translate('gt-dash-progress')}</th></tr></thead>`;
+      table.innerHTML = `<thead><tr><th>${this.translate(this.game.dashTrophies ? 'gt-dash-trophy' : 'gt-dash-section')}</th><th>${this.translate('gt-dash-progress')}</th></tr></thead>`;
       const tbody = el("tbody");
-      this.allLists().forEach(({ label, storeId, items, charId, section }) => {
-        const [done, total] = this.entryCount({ section, storeId, items, charId });
+      const addRow = (label, tabId, done, total) => {
         const row = el("tr"), labelCell = el("td");
-        const tabId = this.tabOfSection(section.id);
         if (tabId) {
           const link = el("a", "dashlink", esc(label));
           link.href = "#";
@@ -925,8 +989,15 @@ class GenericTrackerPage extends KH.Page {
           labelCell.appendChild(link);
         } else { labelCell.textContent = label; }
         row.appendChild(labelCell);
-        row.appendChild(el("td", null, bar(done, total)));
+        let html = bar(done, total);
+        if (total >= 10000) html = html.replace(`${done} / ${total}`, `${done.toLocaleString()} / ${total.toLocaleString()}`);
+        row.appendChild(el("td", null, html));
         tbody.appendChild(row);
+      };
+      if (this.game.dashTrophies) this.trophyDashRows(addRow);
+      else this.allLists().forEach(({ label, storeId, items, charId, section }) => {
+        const [done, total] = this.entryCount({ section, storeId, items, charId });
+        addRow(label, this.tabOfSection(section.id), done, total);
       });
       table.appendChild(tbody);
       dashBox.appendChild(table);

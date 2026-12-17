@@ -129,6 +129,10 @@
 .kh td.chkcell { width: 30px; text-align: center; }
 .kh tr.donerow td { color: var(--dim); }
 .kh tr.donerow .itemname { text-decoration: line-through; color: var(--dim); }
+/* In-page jump target ([text](#go:sec:i) links): a brief highlight. */
+.kh tr.goflash td { animation: goflash 2.4s ease-out; }
+@keyframes goflash { 0%, 35% { background: color-mix(in srgb, var(--accent, #6aa9ff) 28%, transparent); } 100% { background: transparent; } }
+a.golink { cursor: pointer; }
 .kh .itemname { font-weight: 600; color: var(--ink); }
 .kh .srcbadge { display: inline-block; margin-left: 6px; background: #15351f; border: 1px solid #2c5b3c; color: #6fe39a;
     border-radius: 6px; padding: 0 6px; font-size: 11px; font-weight: 700; vertical-align: 1px; }
