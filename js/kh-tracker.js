@@ -94,6 +94,18 @@ class GenericTrackerPage extends KH.Page {
   /* ---------- persistence shorthands ---------- */
   sectionStore(storeId) { return this.PROGRESS.section(storeId); }
   toggleCheck(store, key) { this.PROGRESS.toggle(store, key); this.render(); }
+  /* A check may list `sets: [checkId, ...]`: turning it ON also sets those
+     checks on the same row (set-only, e.g. a gummi Rank A implies Rank C and
+     Cleared). Checks the row opts out of are skipped. */
+  toggleCheckSets(store, key, item, checks, check) {
+    if (!store[key] && check.sets) {
+      [].concat(check.sets).forEach(id => {
+        const ci = checks.findIndex(c => c.k === id);
+        if (ci >= 0 && this.checkApplies(item, checks[ci])) store[this.checkKey(key.split("::")[0], id, ci)] = true;
+      });
+    }
+    this.toggleCheck(store, key);
+  }
   /* Counter sections store a number per item (0..max); 0 is removed so the
      store stays sparse (see KH.TrackerStore.setCount). */
   setItemCount(store, index, value, max) { this.PROGRESS.setCount(store, index, value, max); this.render(); }
@@ -591,7 +603,7 @@ class GenericTrackerPage extends KH.Page {
           const cell = el("td", "chkcell");
           const checkbox = el("input", "chk");
           checkbox.type = "checkbox"; checkbox.checked = !!store[key];
-          checkbox.addEventListener("change", () => this.toggleCheck(store, key));
+          checkbox.addEventListener("change", () => this.toggleCheckSets(store, key, item, checks, check));
           cell.appendChild(checkbox);
           row.appendChild(cell);
         });
@@ -897,22 +909,8 @@ class GenericTrackerPage extends KH.Page {
     }
     if (panel.dash) {
       panel.dash.innerHTML = "";
-      // game.dashFold: the overview folds away (closed by default) behind a
-      // one-line summary — for games with many sections, so the trophy list
-      // isn't pushed below a long table. Open state lives in panel.state.
-      let dashBox = panel.dash;
-      if (this.game.dashFold) {
-        const [allDone, allTotal] = this.overallCount();
-        const fold = el("details", "dashfold");
-        fold.open = !!panel.state.dashOpen;
-        const summary = el("summary", "grp-title", fmtText(this.translate('gt-dash-title')) + " " + chip(allDone, allTotal));
-        summary.addEventListener("click", () => { panel.state.dashOpen = !fold.open; });
-        fold.appendChild(summary);
-        panel.dash.appendChild(fold);
-        dashBox = fold;
-      } else {
-        panel.dash.appendChild(el("div", "grp-title", fmtText(this.translate('gt-dash-title'))));
-      }
+      const dashBox = panel.dash;
+      panel.dash.appendChild(el("div", "grp-title", fmtText(this.translate('gt-dash-title'))));
       const table = el("table", "dash-table");
       table.innerHTML = `<thead><tr><th>${this.translate('gt-dash-section')}</th><th>${this.translate('gt-dash-progress')}</th></tr></thead>`;
       const tbody = el("tbody");
