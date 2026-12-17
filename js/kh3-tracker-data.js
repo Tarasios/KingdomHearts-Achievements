@@ -111,6 +111,7 @@ var TRACKER_GAME = {
       }
     }
   },
+  "dashTrophies": true,
   "tabs": [
     {
       "id": "trophies",
@@ -1925,27 +1926,33 @@ var TRACKER_GAME = {
             },
             {
               "name": "King of Toys",
-              "g": "Heartless"
+              "g": "Heartless",
+              "st": "Toy Box"
             },
             {
               "name": "Grim Guardianess",
-              "g": "Heartless"
+              "g": "Heartless",
+              "st": "Kingdom of Corona"
             },
             {
               "name": "Sköll",
-              "g": "Heartless"
+              "g": "Heartless",
+              "st": "Arendelle"
             },
             {
               "name": "Raging Vulture",
-              "g": "Heartless"
+              "g": "Heartless",
+              "st": "The Caribbean"
             },
             {
               "name": "Lightning Angler",
-              "g": "Heartless"
+              "g": "Heartless",
+              "st": "The Caribbean"
             },
             {
               "name": "Darkubes",
-              "g": "Heartless"
+              "g": "Heartless",
+              "st": "San Fransokyo"
             },
             {
               "name": "Lich",
@@ -2075,7 +2082,8 @@ var TRACKER_GAME = {
             },
             {
               "name": "Angelic Amber",
-              "g": "Others"
+              "g": "Others",
+              "st": "Toy Box"
             }
           ]
         },
@@ -2507,12 +2515,12 @@ var TRACKER_GAME = {
             {
               "name": "Vexen/Even",
               "g": "Main Characters",
-              "st": "Scala ad Caelum"
+              "st": "Toy Box"
             },
             {
               "name": "Saïx",
               "g": "Main Characters",
-              "st": "Scala ad Caelum"
+              "st": "Toy Box"
             },
             {
               "name": "Demyx",
@@ -2642,17 +2650,17 @@ var TRACKER_GAME = {
             {
               "name": "Wreck-It Ralph",
               "g": "Everyone Else",
-              "st": "Scala ad Caelum"
+              "st": "Toy Box"
             },
             {
               "name": "Simba",
               "g": "Everyone Else",
-              "st": "Scala ad Caelum"
+              "st": "Monstropolis"
             },
             {
               "name": "Stitch",
               "g": "Everyone Else",
-              "st": "Scala ad Caelum"
+              "st": "San Fransokyo"
             },
             {
               "name": "Ariel",
@@ -3132,7 +3140,7 @@ var TRACKER_GAME = {
             },
             {
               "name": "Unversed",
-              "st": "Scala ad Caelum"
+              "st": "Monstropolis"
             },
             {
               "name": "Dream Eaters",

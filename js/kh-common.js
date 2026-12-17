@@ -47,7 +47,9 @@ window.KH = (function () {
        {{name}}        -> small inline icon  images/icons/name.png
        [[text|tip]]    -> <span data-tip="tip"> (hover / tap for more info;
                           shown by the shared tip popover in kh-widgets.js)
-       [text](url)     -> external link (http(s)/root/anchor URLs only). */
+       [text](url)     -> external link (http(s)/root/anchor URLs only).
+       [text](#go:<section>:<index>) -> in-page jump to that row (handled by
+                          the tracker page: switches tab, unfolds, scrolls). */
   // Resolved via data-root so icons work from the root AND tools/ pages.
   const ICON_BASE = ((document.body && document.body.dataset.root) || "./") + "images/icons/";
   function fmtText(text) {
@@ -62,6 +64,12 @@ window.KH = (function () {
         html += `<span class="hasinfo" data-tip="${esc(match[3].trim())}" tabindex="0">${esc(match[2].trim())}</span>`;
       } else {
         const url = match[5].trim();
+        const go = /^#go:([\w-]+):(\d+)$/.exec(url);
+        if (go) {
+          html += `<a href="#" class="golink" data-go-sec="${esc(go[1])}" data-go-index="${go[2]}">${esc(match[4].trim())}</a>`;
+          lastIndex = markup.lastIndex;
+          continue;
+        }
         const safeUrl = /^(https?:\/\/|\/|#)/.test(url) ? url : "#";
         html += `<a href="${esc(safeUrl)}" target="_blank" rel="noopener noreferrer">${esc(match[4].trim())}</a>`;
       }

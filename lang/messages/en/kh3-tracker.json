@@ -16,6 +16,7 @@
   "gt-toggle-all": "toggle all",
   "gt-dash-title": "Progress overview",
   "gt-dash-section": "Section",
+  "gt-dash-trophy": "Trophy",
   "gt-dash-progress": "Progress",
   "gt-th-progress": "Tracked progress",
   "gt-th-clear": "Cleared",
@@ -3559,109 +3560,109 @@
         "name": "Mickey Cuts Up",
         "world": "Toy Box",
         "area": "Main Floor: 3F",
-        "loc": "Large chest"
+        "loc": "[Large chest in Toy Box](#go:treasures:70)"
       },
       {
         "name": "Taxi Troubles",
         "world": "Toy Box",
         "area": "Lower Vents",
-        "loc": "Large chest"
+        "loc": "[Large chest in Toy Box](#go:treasures:54)"
       },
       {
         "name": "The Barnyard Battle",
         "world": "Toy Box",
         "area": "Kid Korral",
-        "loc": "Large chest"
+        "loc": "[Large chest in Toy Box](#go:treasures:65)"
       },
       {
         "name": "The Wayward Canary",
         "world": "Kingdom of Corona",
         "area": "Wildflower Clearing",
-        "loc": "Large chest"
+        "loc": "[Large chest in Kingdom of Corona](#go:treasures:92)"
       },
       {
         "name": "Camping Out",
         "world": "Kingdom of Corona",
         "area": "Hills",
-        "loc": "Large chest"
+        "loc": "[Large chest in Kingdom of Corona](#go:treasures:79)"
       },
       {
         "name": "The Karnival Kid",
         "world": "Kingdom of Corona",
         "area": "Thoroughfare",
-        "loc": "Large chest"
+        "loc": "[Large chest in Kingdom of Corona](#go:treasures:94)"
       },
       {
         "name": "How to Play Golf",
         "world": "Monstropolis",
         "area": "Ground Floor",
-        "loc": "Large chest"
+        "loc": "[Large chest in Monstropolis](#go:treasures:108)"
       },
       {
         "name": "Mickey's Circus",
         "world": "Monstropolis",
         "area": "Tank Yard",
-        "loc": "Large chest"
+        "loc": "[Large chest in Monstropolis](#go:treasures:117)"
       },
       {
         "name": "Barnyard Sports",
         "world": "Arendelle",
-        "area": "Labyrinth of Ice",
-        "loc": "Large chest"
+        "area": "Labyrinth of Ice: Lower Tier",
+        "loc": "[Large chest in Arendelle](#go:treasures:134)"
       },
       {
         "name": "The Klondike Kid",
         "world": "Arendelle",
         "area": "Treescape",
-        "loc": "Large chest"
+        "loc": "[Large chest in Arendelle](#go:treasures:128)"
       },
       {
         "name": "Mickey's Kitten Catch",
         "world": "Arendelle",
         "area": "Snowfield",
-        "loc": "Large chest"
+        "loc": "[Large chest in Arendelle](#go:treasures:127)"
       },
       {
         "name": "Fishin' Frenzy",
         "world": "The Caribbean",
         "area": "Undersea Cavern",
-        "loc": "Large chest"
+        "loc": "[Large chest in The Caribbean](#go:treasures:149)"
       },
       {
         "name": "Beach Party",
         "world": "The Caribbean",
         "area": "Confinement Isle",
-        "loc": "Large chest"
+        "loc": "[Large chest in The Caribbean](#go:treasures:158)"
       },
       {
         "name": "Mickey's Prison Escape",
         "world": "The Caribbean",
         "area": "Fort",
-        "loc": "Large chest"
+        "loc": "[Large chest in The Caribbean](#go:treasures:192)"
       },
       {
         "name": "Cast Out to Sea",
         "world": "The Caribbean",
         "area": "Isla Verdemontaña",
-        "loc": "Large chest"
+        "loc": "[Large chest in The Caribbean](#go:treasures:155)"
       },
       {
         "name": "How to Play Baseball",
         "world": "San Fransokyo",
         "area": "South District",
-        "loc": "Large chest"
+        "loc": "[Large chest in San Fransokyo](#go:treasures:236)"
       },
       {
         "name": "Mickey's Mechanical Man",
         "world": "San Fransokyo",
         "area": "Central District",
-        "loc": "Large chest"
+        "loc": "[Large chest in San Fransokyo](#go:treasures:235)"
       },
       {
         "name": "Mickey Steps Out",
         "world": "San Fransokyo",
         "area": "South District",
-        "loc": "Large chest"
+        "loc": "[Large chest in San Fransokyo](#go:treasures:237)"
       }
     ],
     "synthrecipes": [
