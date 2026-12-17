@@ -215,7 +215,9 @@ class GenericTrackerPage extends KH.Page {
   /* Tooltip for an auto-completed row. A count milestone's source comes back
      as "sec:<sectionId>" and is shown as that section's title. */
   autoTip(auto) {
-    const source = String(auto).startsWith("sec:") ? this.translate('sec-' + String(auto).slice(4)) : auto;
+    const text = String(auto), src = /^src:([^:]+):(.*)$/.exec(text);
+    const source = text.startsWith("sec:") ? this.translate('sec-' + text.slice(4))
+      : src ? this.translate('sec-' + src[1]) + ": " + src[2] : auto;
     return this.format('gt-auto-tip', source);
   }
   entryCount(view) { return this.counter.entryCount(view); }
