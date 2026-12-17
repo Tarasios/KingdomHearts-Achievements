@@ -127,7 +127,12 @@
           // Any source row with this name being checked counts (a minigame can
           // have several challenge rows; clearing any of them completes it).
           for (let sourceIndex = 0; sourceIndex < (sourceSec.items || []).length; sourceIndex++) {
-            if (sourceSec.items[sourceIndex].name === mission && this.isChecked(sourceStore, sourceIndex, sourceSec, checkIndex)) return mission;
+            const sourceItem = sourceSec.items[sourceIndex];
+            if (sourceItem.name !== mission) continue;
+            // A counter source (e.g. blueprint fragments per region) counts once maxed.
+            const done = sourceSec.counter ? this.counterValue(sourceStore, sourceIndex, sourceItem) >= this.itemMax(sourceItem)
+              : this.isChecked(sourceStore, sourceIndex, sourceSec, checkIndex);
+            if (done) return mission;
           }
         }
       }

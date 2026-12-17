@@ -17,7 +17,6 @@ var TRACKER_GAME = {
   "id": "kh3",
   "storeKey": "kh3_progress_v1",
   "charKey": null,
-  "dashFold": true,
   "chars": [],
   "trophyAuto": {
     "Hidden Kings": "lucky",
@@ -2398,32 +2397,32 @@ var TRACKER_GAME = {
             {
               "name": "Sora",
               "g": "Main Characters",
-              "st": "Scala ad Caelum"
+              "st": "Olympus"
             },
             {
               "name": "Donald Duck",
               "g": "Main Characters",
-              "st": "Scala ad Caelum"
+              "st": "Olympus"
             },
             {
               "name": "Goofy",
               "g": "Main Characters",
-              "st": "Scala ad Caelum"
+              "st": "Olympus"
             },
             {
               "name": "Jiminy Cricket",
               "g": "Main Characters",
-              "st": "Scala ad Caelum"
+              "st": "Olympus"
             },
             {
               "name": "King Mickey",
               "g": "Main Characters",
-              "st": "Scala ad Caelum"
+              "st": "Olympus"
             },
             {
               "name": "Riku",
               "g": "Main Characters",
-              "st": "Scala ad Caelum"
+              "st": "Olympus"
             },
             {
               "name": "Kairi",
@@ -2478,7 +2477,7 @@ var TRACKER_GAME = {
             {
               "name": "Young Xehanort",
               "g": "Main Characters",
-              "st": "Scala ad Caelum"
+              "st": "Toy Box"
             },
             {
               "name": "Terra-Xehanort",
@@ -2598,7 +2597,7 @@ var TRACKER_GAME = {
             {
               "name": "Yen Sid",
               "g": "Everyone Else",
-              "st": "Scala ad Caelum"
+              "st": "Olympus"
             },
             {
               "name": "Chip",
@@ -2767,7 +2766,7 @@ var TRACKER_GAME = {
             {
               "name": "Merlin",
               "g": "Twilight Town",
-              "st": true
+              "st": "The Hundred Acre Wood"
             },
             {
               "name": "Sora",
@@ -3157,7 +3156,7 @@ var TRACKER_GAME = {
             },
             {
               "name": "Order",
-              "st": "Scala ad Caelum"
+              "st": "Toy Box"
             },
             {
               "name": "The Power of Waking",
@@ -5169,103 +5168,158 @@ var TRACKER_GAME = {
           ],
           "items": [
             {
-              "name": "Countdown 1"
+              "name": "Countdown 1",
+              "c": false
             },
             {
-              "name": "Countdown 2"
+              "name": "Countdown 2",
+              "c": false
             },
             {
-              "name": "Countdown 3"
+              "name": "Countdown 3",
+              "c": false
             },
             {
-              "name": "Countdown 4"
+              "name": "Countdown 4",
+              "c": false
             },
             {
-              "name": "Countdown 5"
+              "name": "Countdown 5",
+              "c": false
             },
             {
-              "name": "Countdown 6"
+              "name": "Countdown 6",
+              "c": false
             },
             {
-              "name": "Countdown 7"
+              "name": "Countdown 7",
+              "c": false
             },
             {
-              "name": "Countdown 8"
+              "name": "Countdown 8",
+              "c": false
             },
             {
-              "name": "Countdown 9"
+              "name": "Countdown 9",
+              "c": false
             },
             {
-              "name": "Countdown 10"
+              "name": "Countdown 10",
+              "c": false
             },
             {
-              "name": "Countdown 11"
+              "name": "Countdown 11",
+              "c": false
             },
             {
-              "name": "Speed Skirmish 1"
+              "name": "Speed Skirmish 1",
+              "c": false
             },
             {
-              "name": "Speed Skirmish 2"
+              "name": "Speed Skirmish 2",
+              "c": false
             },
             {
-              "name": "Speed Skirmish 3"
+              "name": "Speed Skirmish 3",
+              "c": false
             },
             {
-              "name": "Speed Skirmish 4"
+              "name": "Speed Skirmish 4",
+              "c": false
             },
             {
-              "name": "Speed Skirmish 5"
+              "name": "Speed Skirmish 5",
+              "c": false
             },
             {
-              "name": "Speed Skirmish 6"
+              "name": "Speed Skirmish 6",
+              "c": false
             },
             {
-              "name": "Speed Skirmish 7"
+              "name": "Speed Skirmish 7",
+              "c": false
             },
             {
-              "name": "Speed Skirmish 8"
+              "name": "Speed Skirmish 8",
+              "c": false
             },
             {
-              "name": "Speed Skirmish 9"
+              "name": "Speed Skirmish 9",
+              "c": false
             },
             {
-              "name": "Speed Skirmish 10"
+              "name": "Speed Skirmish 10",
+              "c": false
             },
             {
-              "name": "Speed Skirmish 11"
+              "name": "Speed Skirmish 11",
+              "c": false
             },
             {
-              "name": "Clash with the Astrowarrior"
+              "name": "Clash with the Astrowarrior",
+              "a": false
             },
             {
-              "name": "Clash with the Flower Guardian"
+              "name": "Clash with the Flower Guardian",
+              "a": false
             },
             {
-              "name": "Clash with the Comet Crawlers"
+              "name": "Clash with the Comet Crawlers",
+              "c": false
             },
             {
-              "name": "Clash with the Dreadshark"
+              "name": "Clash with the Dreadshark",
+              "a": false
             },
             {
               "name": "Clash with the Glacial Fortress"
             },
             {
-              "name": "Clash with the Space Worm"
+              "name": "Clash with the Space Worm",
+              "c": false,
+              "a": false
             },
             {
-              "name": "Clash with the Schwarzgeist"
+              "name": "Clash with the Schwarzgeist",
+              "a": false
             },
             {
-              "name": "Clash with the Colossus Pyramid"
+              "name": "Clash with the Colossus Pyramid",
+              "c": false,
+              "a": false
             },
             {
-              "name": "Clash with the Supreme Warrior"
+              "name": "Clash with the Supreme Warrior",
+              "c": false,
+              "a": false
             },
             {
               "name": "Clash with the Scarlet Shark"
             },
             {
-              "name": "Clash with the Omega Machina"
+              "name": "Clash with the Omega Machina",
+              "c": false
+            }
+          ],
+          "checks": [
+            {
+              "k": "clear",
+              "th": "th-gummibattles-clear"
+            },
+            {
+              "k": "c",
+              "th": "th-gummibattles-c",
+              "sets": [
+                "clear"
+              ]
+            },
+            {
+              "k": "a",
+              "th": "th-gummibattles-a",
+              "sets": [
+                "c",
+                "clear"
+              ]
             }
           ]
         },
@@ -5565,6 +5619,86 @@ var TRACKER_GAME = {
           ]
         },
         {
+          "id": "gummispheres",
+          "cols": [
+            {
+              "k": "name",
+              "name": true
+            },
+            {
+              "k": "area"
+            }
+          ],
+          "items": [
+            {
+              "name": "Treasure Sphere α",
+              "area": "Starlight Way"
+            },
+            {
+              "name": "Treasure Sphere β",
+              "area": "Starlight Way"
+            },
+            {
+              "name": "Treasure Sphere γ",
+              "area": "Starlight Way"
+            },
+            {
+              "name": "Treasure Sphere δ",
+              "area": "Misty Stream"
+            },
+            {
+              "name": "Treasure Sphere ε",
+              "area": "Misty Stream"
+            },
+            {
+              "name": "Treasure Sphere ζ",
+              "area": "Misty Stream"
+            },
+            {
+              "name": "Treasure Sphere η",
+              "area": "The Eclipse"
+            },
+            {
+              "name": "Treasure Sphere θ",
+              "area": "The Eclipse"
+            },
+            {
+              "name": "Treasure Sphere ι",
+              "area": "The Eclipse"
+            }
+          ]
+        },
+        {
+          "id": "gummifragments",
+          "counter": true,
+          "cols": [
+            {
+              "k": "name",
+              "name": true
+            },
+            {
+              "k": "reward"
+            }
+          ],
+          "items": [
+            {
+              "name": "Starlight Way",
+              "max": 15,
+              "reward": "Vega"
+            },
+            {
+              "name": "Misty Stream",
+              "max": 15,
+              "reward": "Sirius"
+            },
+            {
+              "name": "The Eclipse",
+              "max": 15,
+              "reward": "Shooting Star"
+            }
+          ]
+        },
+        {
           "id": "gummimissions",
           "cols": [
             {
@@ -5661,19 +5795,24 @@ var TRACKER_GAME = {
               "name": "Special Weapon Authority"
             },
             {
-              "name": "Junior Treasure Hunter"
+              "name": "Junior Treasure Hunter",
+              "spheres": 1
             },
             {
-              "name": "Authorized Treasure Hunter"
+              "name": "Authorized Treasure Hunter",
+              "spheres": 3
             },
             {
-              "name": "Chief Treasure Hunter"
+              "name": "Chief Treasure Hunter",
+              "spheres": 5
             },
             {
-              "name": "Veteran Treasure Hunter"
+              "name": "Veteran Treasure Hunter",
+              "spheres": 7
             },
             {
-              "name": "Champion Treasure Hunter"
+              "name": "Champion Treasure Hunter",
+              "spheres": 9
             },
             {
               "name": "Pro Builder"
@@ -5714,7 +5853,11 @@ var TRACKER_GAME = {
             {
               "name": "Gummi Ship Completionist"
             }
-          ]
+          ],
+          "autoCount": {
+            "from": "gummispheres",
+            "key": "spheres"
+          }
         }
       ]
     }
@@ -5953,6 +6096,143 @@ var TRACKER_GAME = {
       "to": "charfiles",
       "map": {
         "Yozora": "Yozora"
+      }
+    },
+    {
+      "from": "gummibattles",
+      "check": "a",
+      "to": "gummiblueprints",
+      "map": {
+        "Countdown 1": "Ghostabocky",
+        "Countdown 2": "Supercar",
+        "Countdown 3": "Craft Airplane",
+        "Countdown 4": "Plush Sora",
+        "Countdown 5": "Wubber Ducky",
+        "Countdown 6": "Dino Soarer",
+        "Countdown 7": "Gigas",
+        "Countdown 8": "Galleon",
+        "Countdown 9": "Necho Cat",
+        "Countdown 10": "Locomotive",
+        "Countdown 11": "Stationery Squadron",
+        "Speed Skirmish 1": "Rhino Beetle",
+        "Speed Skirmish 2": "Red Nocturne",
+        "Speed Skirmish 3": "Question Mark",
+        "Speed Skirmish 4": "Kooma Panda",
+        "Speed Skirmish 5": "Submarine",
+        "Speed Skirmish 6": "Cardboard Warrior",
+        "Speed Skirmish 7": "Home Sweet Home",
+        "Speed Skirmish 8": "Hot Rod",
+        "Speed Skirmish 9": "Pavilion",
+        "Speed Skirmish 10": "Palanquin",
+        "Speed Skirmish 11": "Sweet Wheels"
+      }
+    },
+    {
+      "from": "gummibattles",
+      "check": "a",
+      "to": "gummitreasures",
+      "map": {
+        "Countdown 1": "Ghostabocky",
+        "Countdown 2": "Supercar",
+        "Countdown 3": "Craft Airplane",
+        "Countdown 4": "Plush Sora",
+        "Countdown 5": "Wubber Ducky",
+        "Countdown 6": "Dino Soarer",
+        "Countdown 7": "Gigas",
+        "Countdown 8": "Galleon",
+        "Countdown 9": "Necho Cat",
+        "Countdown 10": "Locomotive",
+        "Countdown 11": "Stationery Squadron",
+        "Speed Skirmish 1": "Rhino Beetle",
+        "Speed Skirmish 2": "Red Nocturne",
+        "Speed Skirmish 3": "Question Mark",
+        "Speed Skirmish 4": "Kooma Panda",
+        "Speed Skirmish 5": "Submarine",
+        "Speed Skirmish 6": "Cardboard Warrior",
+        "Speed Skirmish 7": "Home Sweet Home",
+        "Speed Skirmish 8": "Hot Rod",
+        "Speed Skirmish 9": "Pavilion",
+        "Speed Skirmish 10": "Palanquin",
+        "Speed Skirmish 11": "Sweet Wheels",
+        "Clash with the Comet Crawlers": "Darkness/G",
+        "Clash with the Glacial Fortress": "Angel/G",
+        "Clash with the Omega Machina": "Big Bridge/G",
+        "Clash with the Scarlet Shark": "Mast/G"
+      }
+    },
+    {
+      "from": "gummibattles",
+      "check": "c",
+      "to": "gummitreasures",
+      "map": {
+        "Clash with the Astrowarrior": "Mini-Helm/G",
+        "Clash with the Flower Guardian": "Mini-Helm/G",
+        "Clash with the Glacial Fortress": "Long Helm/G",
+        "Clash with the Dreadshark": "Beetle Horn/G",
+        "Clash with the Schwarzgeist": "Schwarzgeist",
+        "Clash with the Scarlet Shark": "Bridge/G"
+      }
+    },
+    {
+      "from": "gummibattles",
+      "to": "gummitreasures",
+      "map": {
+        "Clash with the Astrowarrior": "Flat Helm/G",
+        "Clash with the Dreadshark": "Solid Helm/G",
+        "Clash with the Space Worm": "Airship",
+        "Clash with the Schwarzgeist": "Golden Highwind",
+        "Clash with the Colossus Pyramid": "Sphere Helm/G"
+      }
+    },
+    {
+      "from": "gummibattles",
+      "to": "gummiblueprints",
+      "map": {
+        "Clash with the Space Worm": "Airship",
+        "Clash with the Schwarzgeist": "Golden Highwind"
+      }
+    },
+    {
+      "from": "gummibattles",
+      "check": "c",
+      "to": "gummiblueprints",
+      "map": {
+        "Clash with the Schwarzgeist": "Schwarzgeist"
+      }
+    },
+    {
+      "from": "gummibattles",
+      "to": "gummimissions",
+      "map": {
+        "Clash with the Astrowarrior": "Astrowarrior Slayer",
+        "Clash with the Flower Guardian": "Flower Guardian Slayer",
+        "Clash with the Comet Crawlers": "Comet Crawler Slayer",
+        "Clash with the Dreadshark": "Dreadshark Slayer",
+        "Clash with the Glacial Fortress": "Glacial Fortress Slayer",
+        "Clash with the Space Worm": "Space Worm Slayer",
+        "Clash with the Schwarzgeist": "Schwarzgeist Slayer",
+        "Clash with the Colossus Pyramid": "Colossus Pyramid Slayer",
+        "Clash with the Supreme Warrior": "Supreme Warrior Slayer",
+        "Clash with the Scarlet Shark": "Scarlet Shark Slayer",
+        "Clash with the Omega Machina": "Omega Machina Slayer"
+      }
+    },
+    {
+      "from": "gummifragments",
+      "to": "gummimissions",
+      "map": {
+        "Starlight Way": "Pro Builder",
+        "Misty Stream": "Elite Builder",
+        "The Eclipse": "Master Builder"
+      }
+    },
+    {
+      "from": "gummifragments",
+      "to": "gummiblueprints",
+      "map": {
+        "Starlight Way": "Vega",
+        "Misty Stream": "Sirius",
+        "The Eclipse": "Shooting Star"
       }
     }
   ]

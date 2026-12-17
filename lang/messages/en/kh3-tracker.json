@@ -52,6 +52,8 @@
   "sec-gummibattles": "Gummi Battles",
   "sec-gummiblueprints": "Gummi Ship Blueprints",
   "sec-gummitreasures": "Gummi Ship Treasures",
+  "sec-gummispheres": "Treasure Spheres",
+  "sec-gummifragments": "Blueprint Fragments",
   "sec-gummimissions": "Gummi Missions",
   "th-trophies-rarity": "Rarity",
   "th-trophies-name": "Trophy",
@@ -97,6 +99,9 @@
   "th-photo-cond": "Available after",
   "th-photo-loc": "Photo of",
   "th-gummibattles-name": "Battle",
+  "th-gummibattles-clear": "Cleared",
+  "th-gummibattles-c": "Rank C",
+  "th-gummibattles-a": "Rank A",
   "th-gummibattles-area": "Area",
   "th-gummibattles-score": "Rank A Score",
   "th-gummibattles-blueprint": "Blueprint Requirement",
@@ -105,6 +110,10 @@
   "th-gummitreasures-name": "Treasure",
   "th-gummitreasures-area": "Area",
   "th-gummitreasures-how": "How to get it",
+  "th-gummispheres-name": "Sphere",
+  "th-gummispheres-area": "Area",
+  "th-gummifragments-name": "Region",
+  "th-gummifragments-reward": "Blueprint",
   "th-gummimissions-name": "Mission",
   "th-gummimissions-obj": "Objective",
   "th-gummimissions-reward": "Reward",
@@ -134,6 +143,9 @@
   "note-flan": "Each mission appears after you finish its world's story. Playing it once counts (and ticks its Game Record and Adversary entry); 3-fruit scores in all 7 earn an Orichalcum+.",
   "note-photo": "The Moogle at any shop asks for one photo at a time; bring it to unlock the recipe reward.",
   "note-gummimissions": "Hover a “Gazer” mission for where its constellation is. Photographing it ticks its blueprint.",
+  "note-gummibattles": "Tick the best rank you got: lower ranks and Cleared tick themselves, and so do the blueprint, treasure and “Slayer” mission it earns. A dash means that rank gives no reward.",
+  "note-gummispheres": "Yellow orbs on the region map. Fly into one and shoot all its targets before time runs out. Hover a sphere for its rewards. Your count ticks the Treasure Hunter missions.",
+  "note-gummifragments": "15 per region, inside purple crystals (blue diamond on the mini-map). A full region ticks its Builder mission and blueprint.",
   "tabbtn-keyblades": "Keyblades",
   "sec-keyblades": "Keyblades (Blademaster)",
   "th-keyblades-got": "Got",
@@ -1401,7 +1413,7 @@
       {
         "name": "Hi-Ether",
         "area": "Wildflower Clearing",
-        "where": "Up the hill left of the big tree by the save point, through the bushes"
+        "where": "Southwest from the save point: up the hill left of the big tree, through the bushes"
       },
       {
         "name": "The Wayward Canary",
@@ -5394,15 +5406,15 @@
       },
       {
         "name": "Highwind Lv.2",
-        "how": "Available for purchase (200 munny) after completing Toy Box and Kingdom of Corona"
+        "how": "Available for purchase (200 munny) after completing Kingdom of Corona"
       },
       {
         "name": "Highwind Lv.3",
-        "how": "Available for purchase (300 munny) after completing Monstropolis and Arendelle"
+        "how": "Available for purchase (300 munny) after completing Arendelle"
       },
       {
         "name": "Highwind Lv.4",
-        "how": "Available for purchase (400 munny) after completing The Caribbean and San Fransokyo"
+        "how": "Available for purchase (400 munny) after completing San Fransokyo"
       },
       {
         "name": "Highwind Peak",
@@ -5414,15 +5426,15 @@
       },
       {
         "name": "Invincible Lv.2",
-        "how": "Available for purchase (200 munny) after completing Toy Box and Kingdom of Corona"
+        "how": "Available for purchase (200 munny) after completing Kingdom of Corona"
       },
       {
         "name": "Invincible Lv.3",
-        "how": "Available for purchase (300 munny) after completing Monstropolis and Arendelle"
+        "how": "Available for purchase (300 munny) after completing Arendelle"
       },
       {
         "name": "Invincible Lv.4",
-        "how": "Available for purchase (400 munny) after completing The Caribbean and San Fransokyo"
+        "how": "Available for purchase (400 munny) after completing San Fransokyo"
       },
       {
         "name": "Invincible Peak",
@@ -5434,15 +5446,15 @@
       },
       {
         "name": "Falcon Lv.2",
-        "how": "Available for purchase (200 munny) after completing Toy Box and Kingdom of Corona"
+        "how": "Available for purchase (200 munny) after completing Kingdom of Corona"
       },
       {
         "name": "Falcon Lv.3",
-        "how": "Available for purchase (300 munny) after completing Monstropolis and Arendelle"
+        "how": "Available for purchase (300 munny) after completing Arendelle"
       },
       {
         "name": "Falcon Lv.4",
-        "how": "Available for purchase (400 munny) after completing The Caribbean and San Fransokyo"
+        "how": "Available for purchase (400 munny) after completing San Fransokyo"
       },
       {
         "name": "Falcon Peak",
@@ -5777,6 +5789,67 @@
         "name": "Stationery Squadron",
         "area": "The Eclipse",
         "how": "Countdown 11 Rank A Reward"
+      }
+    ],
+    "gummispheres": [
+      {
+        "name": "Treasure Sphere α",
+        "area": "Starlight Way",
+        "tip": "Rewards: Fira/G ×4, Blizzara/G ×4, Water/G ×4, Booster/G ×2, Propeller/G, Roman One/S"
+      },
+      {
+        "name": "Treasure Sphere β",
+        "area": "Starlight Way",
+        "tip": "Rewards: Laser Blade/G ×2, Cyclone/G ×10, Storm/G ×10, Roman Two/S, Fluorite ×3"
+      },
+      {
+        "name": "Treasure Sphere γ",
+        "area": "Starlight Way",
+        "tip": "Rewards: Gravity/G ×4, Comet/G ×2, Roman Three/S, Mythril Shard ×5, Mythril Stone ×5"
+      },
+      {
+        "name": "Treasure Sphere δ",
+        "area": "Misty Stream",
+        "tip": "Rewards: Firaga/G-01 ×4, Blizzaga/G-01 ×4, Watera/G ×4, Excalibur/G, Roman Four/S, Mythril Gem ×5"
+      },
+      {
+        "name": "Treasure Sphere ε",
+        "area": "Misty Stream",
+        "tip": "Rewards: Firaga/G-02 ×4, Thundara/G ×4, Tempest/G ×10, Typhoon/G ×10, Wall/G ×2, Shield/G ×2, Roman Five/S, Damascus ×3"
+      },
+      {
+        "name": "Treasure Sphere ζ",
+        "area": "Misty Stream",
+        "tip": "Rewards: Gravira/G ×4, Meteor/G, Saw/G ×2, Sonic Turbo/G ×2, Roman Six/S, Mythril Crystal ×5, Fluorite ×5"
+      },
+      {
+        "name": "Treasure Sphere η",
+        "area": "The Eclipse",
+        "tip": "Rewards: Graviga/G-01 ×4, Meteor/G, Thundaga/G ×4, Waterga/G-01 ×4, Roman Seven/S, Adamant ×3, Damascus ×5"
+      },
+      {
+        "name": "Treasure Sphere θ",
+        "area": "The Eclipse",
+        "tip": "Rewards: Masamune/G ×2, Drill/G ×2, Hurricane/G ×10, Vortex/G ×10, Roman Eight/S, Orichalcum"
+      },
+      {
+        "name": "Treasure Sphere ι",
+        "area": "The Eclipse",
+        "tip": "Rewards: Blizzaga/G-02 ×2, Graviga/G-02 ×2, Waterga/G-02 ×2, Large Wall/G ×2, Large Shield/G ×2, Roman Nine/S, Electrum ×2, Fluorite ×5"
+      }
+    ],
+    "gummifragments": [
+      {
+        "name": "Starlight Way",
+        "reward": "Vega"
+      },
+      {
+        "name": "Misty Stream",
+        "reward": "Sirius"
+      },
+      {
+        "name": "The Eclipse",
+        "reward": "Shooting Star"
       }
     ],
     "gummimissions": [
